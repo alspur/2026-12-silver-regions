@@ -301,10 +301,15 @@ map images and a Census API key.
 
 ## License
 
-The code, data files and documentation in this repository are released under
-the [MIT License](LICENSE): use them for anything, and keep the copyright
-notice if you redistribute them.
+- **Code** (everything in `R/`, `scripts/`, `tests/` and `load.R`) is released
+  under the [MIT License](LICENSE).
+- **Data and documentation** (the files in `data/` and `data-raw/`, and this
+  README) are released under
+  [Creative Commons Attribution 4.0 International](LICENSE-DATA) (CC BY 4.0).
+  Use and adapt them for anything, with credit. A suggested credit line:
+  "County crosswalk for Nate Silver's 18 regions of the United States, by Alex
+  Spurrier, https://github.com/alspur/2026-12-silver-regions".
 
-The license covers this repository's own work. It makes no claim on Nate
-Silver's article, his maps, or the regional scheme itself, which are his.
+Both licenses cover this repository's own work. Neither makes any claim on
+Nate Silver's article, his maps, or the regional scheme itself, which are his.
 Please credit him for the regions.
