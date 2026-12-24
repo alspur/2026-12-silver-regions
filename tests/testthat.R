@@ -4,5 +4,6 @@
 # this repository; tests that call the Census API need a CENSUS_API_KEY and
 # are skipped without one.
 library(testthat)
+options(tigris_use_cache = TRUE)
 source("load.R")
 test_dir("tests/testthat", stop_on_failure = TRUE)

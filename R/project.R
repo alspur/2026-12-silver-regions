@@ -44,6 +44,8 @@ read_regions <- function(path = file.path(project_root(), "data-raw", "regions.c
 load_county_frame <- function(cache_dir = file.path(project_root(), "source", "cache")) {
   cache_file <- file.path(cache_dir, "counties_2024.rds")
   if (file.exists(cache_file)) {
+    # readRDS restores the classes but doesn't register sf's geometry and join methods.
+    loadNamespace("sf")
     return(readRDS(cache_file))
   }
   options(tigris_use_cache = TRUE)

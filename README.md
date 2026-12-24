@@ -51,15 +51,14 @@ more regions.
 
 Both files are in [`data/`](data/). You do not need to run any code to use them.
 
-| If your data is... | Use | Rows |
+| Task | Use | Rows |
 |---|---|---|
-| From 2022 or later, or you are mapping or counting counties | [`county_region_crosswalk.csv`](data/county_region_crosswalk.csv) | 3,235 |
-| From any year back to 2000, or a mix of years | [`county_region_crosswalk_all_years.csv`](data/county_region_crosswalk_all_years.csv) | 3,251 |
+| Join county data from 2000 onward, including recent data | [`county_region_crosswalk_all_years.csv`](data/county_region_crosswalk_all_years.csv) | 3,251 |
+| Draw a map or count counties using 2024 boundaries | [`county_region_crosswalk.csv`](data/county_region_crosswalk.csv) | 3,235 |
 
-The second file is the first plus 16 county codes that existed in earlier
-years and have since been retired (see [Older data](#older-data)). If you are
-unsure, use the all-years file for joining and the first file for anything
-that counts or draws counties, so no place appears twice.
+**Use the all-years file for joins.** It has one row per code and includes
+16 [retired codes](#older-data). Data sources can switch to new boundaries
+at different times. Counting rows in this file would count some places twice.
 
 ## How to use it
 
@@ -82,8 +81,11 @@ crosswalk <- read_csv(
 )
 
 # your_data needs a five-character county FIPS column, here called county_fips
-your_data |>
-  left_join(select(crosswalk, geoid, region_id, region_name), by = c("county_fips" = "geoid")) |>
+joined <- your_data |>
+  left_join(select(crosswalk, geoid, region_id, region_name), by = c("county_fips" = "geoid"))
+stopifnot(!anyNA(joined$region_id))
+
+joined |>
   summarise(total = sum(value), .by = c(region_id, region_name)) |>
   arrange(region_id)
 ```
@@ -98,17 +100,23 @@ crosswalk = pd.read_csv("data/county_region_crosswalk_all_years.csv", dtype={"ge
 # your_data needs a five-character county FIPS column, here called county_fips
 merged = your_data.merge(
     crosswalk[["geoid", "region_id", "region_name"]],
-    left_on="county_fips", right_on="geoid", how="left",
+    left_on="county_fips", right_on="geoid", how="left", validate="many_to_one",
 )
+if merged["region_id"].isna().any():
+    raise ValueError("Check unmatched county FIPS codes before summing.")
 by_region = merged.groupby(["region_id", "region_name"])["value"].sum()
 ```
 
 ### Adding things up by region
 
-Counts (people, households, dollars) can be summed across a region's counties.
-Medians, averages and rates cannot: a region's median household income is not
-the average of its counties' medians. Build those from counts instead, such as
-total income divided by total households.
+Sum counts and totals across counties within each year. If your data span
+multiple years, include the year in the grouping columns in the examples above.
+
+For a mean or rate, sum the numerator and denominator separately and then
+divide. For example, total household income divided by the number of
+households gives **mean** household income. Regional medians and quartiles
+require information about the underlying distribution. County medians and
+quartiles alone are insufficient.
 
 ## What the columns mean
 
@@ -122,9 +130,9 @@ total income divided by total households.
 | `group` | Which of Silver's six groups the region belongs to. |
 | `capital` | Silver's proposed capital city for the region. |
 | `method` | How this county's region was decided. See the next section. |
-| `confidence` | For `method = image` only: the share of the county's colored map pixels that match its region, from 0.9 to 1. Blank for every other method. It is not a general quality score, so do not filter on it across methods. |
+| `confidence` | For `method = image` only, the share of the county's colored map pixels that match its region, from 0.9 to 1. Recorded as `NA` for every other method. It is not a general quality score, so do not filter on it across methods. |
 | `retired` | All-years file only. TRUE for a county code that no longer exists. |
-| `last_year` | All-years file only. For a retired code, the last year it appears in Census data. |
+| `last_year` | All-years file only. The last year a retired code appears in the [Census extracts checked here](data-raw/census_county_codes_2000_2023.csv). Current codes have `NA`. |
 
 ## How reliable is it?
 
@@ -175,7 +183,9 @@ changed since 2000, and the all-years file adds the 16 that were retired:
 
 - **Connecticut (2022).** The Census Bureau replaced the state's eight
   counties with nine planning regions. The old Fairfield County is Empire and
-  the other seven are New England.
+  the other seven are New England. Some [2022 ACS tables combining metro
+  areas and counties](https://www.census.gov/programs-surveys/acs/technical-documentation/user-notes/2023-01.html)
+  still used the eight old counties.
 - **Alaska.** Five census areas were split or renamed between 2007 and 2019.
   All of Alaska is one region, so nothing moves.
 - **South Dakota (2015).** Shannon County became Oglala Lakota County.
@@ -189,9 +199,13 @@ from the Census Bureau's
 and its notice on the
 [Connecticut change](https://www2.census.gov/geo/pdfs/reference/ct_county_equiv_change.pdf).
 
-Every county code in the 2000, 2010 and 2020 censuses and in every American
-Community Survey 5-year file from 2005-2009 through 2020-2024 is in the
-all-years file.
+The [county code inventory](data-raw/census_county_codes_2000_2023.csv)
+covers the 2000, 2010 and 2020 censuses and every American Community Survey
+(ACS) 5-year release from 2005–2009 through 2019–2023. All its codes are in
+the all-years file, along with every county equivalent in the 2024 boundary
+file. The inventory skips 2001–2008. An Alaska code with `last_year = 2000`
+may therefore have remained in use for several more years. For the date a
+code changed, see `effective_date` in the retired counties file.
 
 Two limits:
 
@@ -199,7 +213,8 @@ Two limits:
   line up exactly, so three towns change region when data switches from one to
   the other: Shelton moves from Empire to New England, and New Milford and
   Bridgewater move from New England to Empire. The net effect is about 12,000
-  people leaving Empire, around 0.05 percent of its population.
+  fewer people counted in Empire, around 0.05 percent of its population,
+  solely from the change in boundaries.
   `scripts/ct_shift_map.R` draws a map of it.
 - **Nothing before 2000.** Codes retired in the 1990s are not included: Dade
   County, Florida (12025, renumbered as Miami-Dade 12086 in 1997); South
@@ -217,10 +232,10 @@ Islands in South Florida & Puerto Rico.
 
 ## R helpers
 
-For R users who want more than the CSV, `source("load.R")` from the project
-folder loads a few functions (needs `dplyr`, `readr`, `sf`, `tigris`,
-`tidycensus` and `ggplot2`; the Census functions need a free
-[Census API key](https://api.census.gov/data/key_signup.html)).
+Run `source("load.R")` from the project folder. The helpers use `dplyr`
+(1.1.0 or later), `readr`, `sf`, `tigris`, `tidycensus` and `ggplot2`.
+The map functions download public Census boundaries on first use.
+`get_region_acs()` needs a free [Census API key](https://api.census.gov/data/key_signup.html).
 
 ```r
 source("load.R")
@@ -235,10 +250,50 @@ plot_regions()    # the map, in Silver's colors
 get_region_acs("B01003_001")                 # 2020-2024 file
 get_region_acs("B01003_001", year = 2012)    # 2008-2012 file
 
-# Medians and rates are refused under the default summing. Pull county rows
-# and build the figure from counts:
+# Get county rows for aggregate household income and number of households.
 get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 ```
+
+By default, `get_region_acs()` sums county estimates and combines their
+margins of error with `tidycensus::moe_sum()`. It checks variable labels
+and rejects common statistics such as medians, quartiles, means and rates.
+Use `summary = "none"` to inspect county estimates without summing them.
+
+## Rebuilding the crosswalk
+
+The CSVs and R helpers work without Silver's maps. To reproduce the county
+assignments, you'll also need `png`, `purrr`, `terra`, `tibble`, `tidyr` and
+`withr`. Install `testthat` to run the tests.
+
+1. Open [Silver's article](https://www.natesilver.net/p/the-18-regions-of-the-united-states)
+   and save a PDF with all seven maps loaded. The original build used
+   Safari's print-to-PDF output. The article and images are excluded from
+   this repository.
+2. Save the PDF as `source/silver-18-regions.pdf`. From the project root,
+   extract the embedded images with Poppler's `pdfimages` utility.
+
+   ```sh
+   mkdir -p source/img
+   pdfimages -png source/silver-18-regions.pdf source/img/m
+   ```
+
+3. Check the extracted PNGs. Image numbering can vary across PDFs. The
+   six group maps in article order must be named `m-003.png` through
+   `m-008.png`, followed by the combined map as `m-009.png`. Groups 1 and 6
+   are 704 × 893 pixels, groups 2–5 are 1408 × 1786, and the combined map
+   is 1408 × 2499. If the dimensions differ, check the image settings in
+   [`R/georef.R`](R/georef.R) before proceeding.
+4. Rebuild and test from the project root. The build overwrites both CSVs
+   in `data/` and the review list in `data-raw/review.csv`.
+
+   ```sh
+   Rscript scripts/build_crosswalk.R --resample
+   Rscript tests/testthat.R
+   ```
+
+The first run downloads county boundaries and caches the map fits and pixel
+counts in `source/cache/`. Later builds can reuse the counts if you omit
+`--resample`. Live Census tests run when `CENSUS_API_KEY` is set.
 
 ## How to cite
 

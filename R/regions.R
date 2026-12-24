@@ -11,7 +11,8 @@
 #'   TRUE adds county codes that Census used in earlier years (old
 #'   Connecticut counties, Shannon County SD and so on), which is what you
 #'   want for joining data from any year back to 2000. Those rows have
-#'   `retired = TRUE` and `last_year`, the last data year the code appeared in.
+#'   `retired = TRUE` and `last_year`, the last year observed in the Census
+#'   extracts used to build the crosswalk.
 read_crosswalk <- function(path = NULL, all_years = FALSE) {
   if (is.null(path)) {
     file <- if (all_years) "county_region_crosswalk_all_years.csv" else "county_region_crosswalk.csv"
@@ -73,8 +74,8 @@ region_sf <- function(include_territories = FALSE, shift = TRUE) {
 
 #' Can each ACS variable be added up across counties?
 #'
-#' Counts and aggregates can. Medians, means, rates, ratios and per capita
-#' figures cannot: a region's median is not recoverable from county medians.
+#' Counts and aggregates can. Medians, quartiles, means, rates, ratios and
+#' per capita figures cannot be added across counties.
 #' @param labels variable metadata from tidycensus::load_variables()
 is_summable_acs <- function(variables, labels) {
   found <- match(variables, labels$name)
@@ -85,7 +86,7 @@ is_summable_acs <- function(variables, labels) {
   # caught. "ratio" and "percent" are deliberately absent: in the detailed
   # tables they name count buckets ("Ratio of Income to Poverty Level",
   # "50.0 percent or more"), while true ratios are published as medians.
-  statistic <- "\\b(median|mean|average|per capita|gini|quintiles?|rates?)\\b"
+  statistic <- "\\b(median|mean|average|per capita|gini|quartiles?|quintiles?|rates?)\\b"
   text <- paste(labels$label[found], labels$concept[found])
   !grepl(statistic, text, ignore.case = TRUE)
 }
@@ -99,8 +100,7 @@ is_summable_acs <- function(variables, labels) {
 #' @param summary "sum" adds counties up to regions (count variables only,
 #'   margins of error combined with tidycensus::moe_sum()); "none" returns
 #'   county rows with region columns so you can build your own ratios.
-#' @param allow_sum variables to sum even though the check below reads them
-#'   as a median, mean or rate. Use it when you know the check is wrong.
+#' @param allow_sum count variables incorrectly flagged by the metadata check.
 #' @param ... passed to tidycensus::get_acs()
 get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), allow_sum = character(), ...) {
   summary <- match.arg(summary)
@@ -110,9 +110,9 @@ get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), a
     summable <- is_summable_acs(variables, labels) | variables %in% allow_sum
     if (!all(summable)) {
       stop(
-        "These variables are medians, means or rates and cannot be summed across counties: ",
+        "These variables cannot be summed across counties: ",
         paste(variables[!summable], collapse = ", "),
-        ". Use summary = \"none\" and build the figure from count variables, ",
+        ". Use summary = \"none\" for county estimates, ",
         "or pass allow_sum if the check has misread a count."
       )
     }
@@ -143,13 +143,15 @@ get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), a
 
   county |>
     dplyr::summarise(
-      estimate = sum(estimate),
+      # Keep the county estimates available to moe_sum(), which handles repeated zeros.
+      region_estimate = sum(estimate),
       # A missing MOE on a present estimate means the figure is controlled to
       # population estimates (total population, for one) and has no sampling
       # error, so it contributes zero.
       moe = tidycensus::moe_sum(dplyr::if_else(is.na(moe) & !is.na(estimate), 0, moe), estimate),
       .by = c(region_id, region_name, variable)
     ) |>
+    dplyr::rename(estimate = region_estimate) |>
     dplyr::arrange(variable, region_id)
 }
 
