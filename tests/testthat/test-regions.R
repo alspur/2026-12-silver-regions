@@ -68,3 +68,27 @@ test_that("summary = 'none' returns county rows with their region", {
 test_that("plot_regions returns a ggplot", {
   expect_s3_class(plot_regions(), "ggplot")
 })
+
+test_that("is_summable_acs allows counts whose names merely contain a statistic word", {
+  labels <- tibble::tibble(
+    name = c("B08301_001", "C17002_002", "B12001_007", "B25070_010", "B19083_001", "B25010_001", "B19081_001"),
+    label = c(
+      "Estimate!!Total:", "Estimate!!Total:!!Under .50", "Estimate!!Total:!!Male:!!Now married:!!Married, spouse absent:!!Separated",
+      "Estimate!!Total:!!50.0 percent or more", "Estimate!!Gini Index", "Estimate!!Average household size --!!Total:",
+      "Estimate!!Quintile Means:!!Lowest Quintile"
+    ),
+    concept = c(
+      "Means of Transportation to Work", "Ratio of Income to Poverty Level in the Past 12 Months",
+      "Sex by Marital Status for the Population 15 Years and Over",
+      "Gross Rent as a Percentage of Household Income in the Past 12 Months", "Gini Index of Income Inequality",
+      "Average Household Size of Occupied Housing Units by Tenure", "Mean Household Income of Quintiles"
+    )
+  )
+  expect_equal(is_summable_acs(labels$name, labels), c(TRUE, TRUE, TRUE, TRUE, FALSE, FALSE, FALSE))
+})
+
+test_that("allow_sum lets a caller overrule the summable check", {
+  skip_if(Sys.getenv("CENSUS_API_KEY") == "", "no Census API key")
+  out <- suppressMessages(get_region_acs("B19013_001", allow_sum = "B19013_001"))
+  expect_equal(nrow(out), 18)
+})

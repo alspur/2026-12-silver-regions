@@ -32,7 +32,7 @@ if (anyNA(assembled$region_id)) {
 }
 
 assembled |>
-  select(geoid, county_name, state_abbr, region_id, region_name, group, capital, method, confidence) |>
+  select(geoid, county_name, state_abbr, region_id, region_name, group, capital, method, confidence, needs_confirmation) |>
   mutate(confidence = round(confidence, 3)) |>
   readr::write_csv(file.path("data", "county_region_crosswalk.csv"))
 

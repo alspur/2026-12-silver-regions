@@ -39,3 +39,10 @@ test_that("known county centroids land on the right fill color", {
   # Laurens County, GA (13175): central Georgia, clear of the Atlanta label
   expect_true(near(pixel_hex_at(4, "13175"), "#CCE970"))
 })
+
+test_that("a fresh fit, bypassing the cache, still clears the overlap bar", {
+  counties <- load_county_frame()
+  maps <- map_images()
+  georef <- fit_georef(maps$path[maps$group_id %in% 4], counties, use_cache = FALSE)
+  expect_gte(georef$iou, 0.97)
+})

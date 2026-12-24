@@ -5,7 +5,7 @@ read_crosswalk <- function(path = file.path(project_root(), "data", "county_regi
   readr::read_csv(
     path,
     col_types = readr::cols(
-      geoid = "c", region_id = "i", confidence = "d", .default = "c"
+      geoid = "c", region_id = "i", confidence = "d", needs_confirmation = "l", .default = "c"
     )
   )
 }
@@ -62,8 +62,13 @@ is_summable_acs <- function(variables, labels) {
   if (anyNA(found)) {
     stop("Not found in the ACS variable list: ", paste(variables[is.na(found)], collapse = ", "))
   }
+  # Whole words only, so "Means of Transportation" and "Separated" are not
+  # caught. "ratio" and "percent" are deliberately absent: in the detailed
+  # tables they name count buckets ("Ratio of Income to Poverty Level",
+  # "50.0 percent or more"), while true ratios are published as medians.
+  statistic <- "\\b(median|mean|average|per capita|gini|quintiles?|rates?)\\b"
   text <- paste(labels$label[found], labels$concept[found])
-  !grepl("median|mean|average|rate|ratio|percent|per capita|quartile|quintile|gini|index", text, ignore.case = TRUE)
+  !grepl(statistic, text, ignore.case = TRUE)
 }
 
 #' ACS 5-year estimates by region.
@@ -75,18 +80,21 @@ is_summable_acs <- function(variables, labels) {
 #' @param summary "sum" adds counties up to regions (count variables only,
 #'   margins of error combined with tidycensus::moe_sum()); "none" returns
 #'   county rows with region columns so you can build your own ratios.
+#' @param allow_sum variables to sum even though the check below reads them
+#'   as a median, mean or rate. Use it when you know the check is wrong.
 #' @param ... passed to tidycensus::get_acs()
-get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), ...) {
+get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), allow_sum = character(), ...) {
   summary <- match.arg(summary)
 
   if (summary == "sum") {
     labels <- tidycensus::load_variables(year, "acs5", cache = TRUE)
-    summable <- is_summable_acs(variables, labels)
+    summable <- is_summable_acs(variables, labels) | variables %in% allow_sum
     if (!all(summable)) {
       stop(
         "These variables are medians, means or rates and cannot be summed across counties: ",
         paste(variables[!summable], collapse = ", "),
-        ". Use summary = \"none\" and build the figure from count variables."
+        ". Use summary = \"none\" and build the figure from count variables, ",
+        "or pass allow_sum if the check has misread a count."
       )
     }
   }

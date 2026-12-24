@@ -47,3 +47,16 @@ test_that("counties already settled are left alone", {
   expect_equal(out$region_id[out$geoid == "A"], 17L)
   expect_equal(out$method[out$geoid == "A"], "text_rule")
 })
+
+test_that("a county with no read is not settled while any neighbor is unreadable", {
+  # D has no color read and is unsettled, so it could sit across a region line.
+  out <- resolve_by_neighbors(result(c(NA, 13, 13, NA), c(TRUE, FALSE, FALSE, TRUE)), tallies(c(NA, 13, 13, NA)), neighbors)
+  expect_true(out$needs_review[out$geoid == "A"])
+  expect_true(is.na(out$region_id[out$geoid == "A"]))
+})
+
+test_that("a county with its own agreeing read is settled despite an unreadable neighbor", {
+  out <- resolve_by_neighbors(result(c(13, 13, 13, NA), c(TRUE, FALSE, FALSE, TRUE)), tallies(c(13, 13, 13, NA)), neighbors)
+  expect_false(out$needs_review[out$geoid == "A"])
+  expect_equal(out$region_id[out$geoid == "A"], 13L)
+})

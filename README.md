@@ -20,13 +20,20 @@ plot_regions()                          # check map in Silver's colors
 # Population by region, ACS 5-year 2020-2024
 get_region_acs("B01003_001")
 
-# Medians and rates cannot be summed. Pull counties and build your own ratio:
+# Medians, means and rates are refused under the default summary = "sum".
+# Pull counties and build your own ratio from counts:
 get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 ```
 
 `data/county_region_crosswalk.csv` works on its own in any tool. Columns:
 `geoid`, `county_name`, `state_abbr`, `region_id` (1 to 18), `region_name`,
-`group`, `capital`, `method`, `confidence`.
+`group`, `capital`, `method`, `confidence`, `needs_confirmation`.
+
+- `confidence` is the share of a county's colored map pixels that agree with
+  its region. It is filled only where `method` is `image`, and blank elsewhere.
+  It is not a general quality score, so do not filter on it across methods.
+- `needs_confirmation` is TRUE for five by-eye calls made on almost no pixel
+  evidence (listed below).
 
 ## Vintage and coverage
 
@@ -46,11 +53,13 @@ The `method` column records which of these settled a county:
 |---|---|---|
 | `text_rule` | 719 | The article states it (whole states, Malheur OR, Clark NV, El Paso and Hudspeth TX, Union SD). Rules and citations are in `data-raw/text_rules.csv`. |
 | `image` | 2,228 | Fill color read off Silver's maps after fitting them to county boundaries. Trusted when the top color holds at least 90 percent of colored pixels, with at least 10 pixels, and labels hide no more than half the county. |
-| `image_neighbors` | 202 | A weak read (usually a tiny county) where every neighbor is one region and the county's own pixels do not disagree. |
-| `manual` | 86 | Resolved by eye from zoomed overlays. Reasons are in `data-raw/manual_overrides.csv`. |
+| `image_neighbors` | 191 | A weak read (usually a tiny county) where every readable neighbor is one region and the county's own pixels do not disagree. A county with no pixels of its own is only settled this way when all its neighbors are readable. |
+| `manual` | 97 | Resolved by eye from zoomed overlays. Reasons are in `data-raw/manual_overrides.csv`. |
 
-Five manual calls are marked LOW CONFIDENCE in that file and deserve a second
-look: Greater Bridgeport CT, Middlesex NJ, Fulton KY, Garrard KY, Sequatchie TN.
+All 97 manual calls were made by Claude and have not been checked by a person.
+Five are flagged `needs_confirmation` because the maps show almost nothing
+there: Greater Bridgeport CT, Middlesex NJ, Fulton KY, Garrard KY and
+Sequatchie TN. Confirm those before using the crosswalk in published work.
 
 Checks that the reconstruction matches the article: exactly seven Wisconsin
 counties are Rust Belt, the Kansas counties in the Mountain West are the four

@@ -1,5 +1,5 @@
 crosswalk_path <- proj_path("data", "county_region_crosswalk.csv")
-read_cw <- function() readr::read_csv(crosswalk_path, col_types = readr::cols(geoid = "c", region_id = "i", .default = "c", confidence = "d"))
+read_cw <- function() read_crosswalk(crosswalk_path)
 region_of <- function(cw, geoids) cw$region_name[match(geoids, cw$geoid)]
 
 test_that("every 2024 county equivalent appears exactly once with a region", {
@@ -75,12 +75,34 @@ test_that("each lower-48 region is one contiguous piece", {
 
 test_that("a manual override naming an unknown county stops the build", {
   counties <- tibble::tibble(geoid = c("06001", "06003"), state_abbr = "CA", county_name = c("A", "B"))
-  overrides <- tibble::tibble(geoid = "99999", region_id = 3L, note = "typo", decided_by = "test")
+  overrides <- tibble::tibble(geoid = "99999", region_id = 3L, note = "typo", decided_by = "test", low_confidence = FALSE)
   expect_error(validate_overrides(overrides, counties, read_regions()), "99999")
 })
 
 test_that("a manual override naming an unknown region stops the build", {
   counties <- tibble::tibble(geoid = "06001", state_abbr = "CA", county_name = "A")
-  overrides <- tibble::tibble(geoid = "06001", region_id = 19L, note = "typo", decided_by = "test")
+  overrides <- tibble::tibble(geoid = "06001", region_id = 19L, note = "typo", decided_by = "test", low_confidence = FALSE)
   expect_error(validate_overrides(overrides, counties, read_regions()), "19")
+})
+
+test_that("the committed crosswalk is what the build produces from its inputs", {
+  votes_cache <- proj_path("source", "cache", "votes.rds")
+  skip_if_not(file.exists(votes_cache), "no cached pixel votes")
+  rebuilt <- assemble_crosswalk(readRDS(votes_cache), load_county_frame(), read_regions(), read_text_rules(), read_manual_overrides())
+  cw <- read_cw()
+  expect_equal(rebuilt$region_id, cw$region_id[match(rebuilt$geoid, cw$geoid)])
+  expect_equal(rebuilt$method, cw$method[match(rebuilt$geoid, cw$geoid)])
+})
+
+test_that("confidence is the image read's share and is blank where the image did not decide", {
+  cw <- read_cw()
+  expect_true(all(is.na(cw$confidence[cw$method != "image"])))
+  expect_true(all(cw$confidence[cw$method == "image"] >= 0.9))
+})
+
+test_that("low-confidence manual calls are flagged in the crosswalk", {
+  cw <- readr::read_csv(crosswalk_path, show_col_types = FALSE, col_types = readr::cols(geoid = "c"))
+  expect_type(cw$needs_confirmation, "logical")
+  expect_true(all(cw$method[cw$needs_confirmation] == "manual"))
+  expect_true(all(c("09120", "34023", "21075", "21079", "47153") %in% cw$geoid[cw$needs_confirmation]))
 })

@@ -2,9 +2,12 @@
 
 read_manual_overrides <- function(path = file.path(project_root(), "data-raw", "manual_overrides.csv")) {
   if (!file.exists(path)) {
-    return(tibble::tibble(geoid = character(), region_id = integer(), note = character(), decided_by = character()))
+    return(tibble::tibble(
+      geoid = character(), region_id = integer(), note = character(),
+      decided_by = character(), low_confidence = logical()
+    ))
   }
-  readr::read_csv(path, col_types = "cicc")
+  readr::read_csv(path, col_types = "ciccl")
 }
 
 #' Stop if an override names a county or region that does not exist, or
@@ -33,13 +36,20 @@ assemble_crosswalk <- function(votes, counties, regions, rules, overrides) {
 
   apply_text_rules(classify_county(votes), frame, rules) |>
     resolve_by_neighbors(tally_votes(votes), county_neighbors(counties)) |>
-    dplyr::left_join(dplyr::select(overrides, geoid, manual_region = region_id), by = "geoid") |>
+    dplyr::left_join(
+      dplyr::select(overrides, geoid, manual_region = region_id, low_confidence),
+      by = "geoid"
+    ) |>
     dplyr::mutate(
       image_or_text_region = region_id,
       region_id = dplyr::coalesce(manual_region, region_id),
       method = dplyr::if_else(!is.na(manual_region), "manual", method),
       needs_review = needs_review & is.na(manual_region),
-      confidence = dplyr::if_else(!is.na(manual_region), 1, confidence)
+      # confidence is the share of the county's colored pixels that agree
+      # with its region. It only means something where those pixels decided.
+      confidence = dplyr::if_else(method == "image", confidence, NA_real_),
+      # A by-eye call made on almost no evidence, awaiting a second look.
+      needs_confirmation = dplyr::coalesce(low_confidence, FALSE)
     ) |>
     dplyr::left_join(dplyr::select(frame, geoid, county_name), by = "geoid") |>
     dplyr::left_join(dplyr::select(regions, region_id, region_name, group, capital), by = "region_id") |>

@@ -101,14 +101,14 @@ mask_lookup <- function(mask, px) {
 #'
 #' @return list(crs, affine, iou). `affine` is c(a, b, c, d, e, f) with
 #'   col = a * x + b * y + c and row = d * x + e * y + f.
-fit_georef <- function(img_path, counties, crs = "ESRI:102003") {
+fit_georef <- function(img_path, counties, crs = "ESRI:102003", use_cache = TRUE) {
   # Fits take ~20 seconds each, so they are cached on disk, keyed by the
   # image's contents. Delete source/cache/georef_*.rds to force a refit.
   cache_file <- file.path(
     project_root(), "source", "cache",
     sprintf("georef_%s_%s.rds", unname(tools::md5sum(img_path)), gsub("[^A-Za-z0-9]", "", crs))
   )
-  if (file.exists(cache_file)) {
+  if (use_cache && file.exists(cache_file)) {
     return(readRDS(cache_file))
   }
 
@@ -155,7 +155,7 @@ fit_georef <- function(img_path, counties, crs = "ESRI:102003") {
 
   georef <- list(crs = crs, affine = affine, iou = NA_real_)
   georef$iou <- georef_iou(outline, mask, georef, info$row_min, info$row_max)
-  saveRDS(georef, cache_file)
+  if (use_cache) saveRDS(georef, cache_file)
   georef
 }
 

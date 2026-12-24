@@ -1,87 +1,98 @@
-geoid,region_id,note,decided_by
-09120,9,"LOW CONFIDENCE: no usable pixels; article puts the Connecticut part of the NY-Newark CSA in Empire, Bridgeport is in that CSA, and neighboring Western Connecticut reads Empire",claude
-13035,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-13063,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude
-13085,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-13089,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude
-13151,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude
-13247,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude
-13255,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-13257,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-13313,11,few pixels but every colored pixel agrees; other group maps show gray,claude
-17003,13,brown on the Group 4 map; Cairo is named in the article as Gulf & Delta,claude
-17013,18,zoomed combined map: narrow county inside the orange side of the Prairie/Crossroads line,claude
-17119,18,"under the St. Louis label; 18 Crossroads pixels on the Group 6 map, none of any other color",claude
-17127,18,few pixels but every colored pixel agrees; other group maps show gray,claude
-17153,13,brown on the Group 4 map; Cairo is named in the article as Gulf & Delta,claude
-18061,18,under the Louisville star; surrounded by Crossroads,claude
-18161,15,"Rust Belt on the Group 5 map, gray on the Group 4 map",claude
-20109,17,under the Kansas City label on the combined map; east of the purple Mountain West line,claude
-20209,17,under the Kansas City star; Kansas City is the Prairie capital,claude
-21021,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21029,18,under the Louisville star; Louisville is the Crossroads capital,claude
-21039,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21049,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21053,11,blue on the Group 4 map,claude
-21075,18,LOW CONFIDENCE: no usable pixels; Hickman KY to the north reads Crossroads and the Gulf & Delta line appears to follow the KY/TN border here,claude
-21079,11,LOW CONFIDENCE: only 1 to 2 blue pixels on the Group 4 and combined maps; sits on the Appalachia/Crossroads line,claude
-21111,18,under the Louisville star; Louisville is the Crossroads capital,claude
-21113,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21161,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21163,18,under the Louisville star; Louisville is the Crossroads capital,claude
-21173,11,blue on the Group 4 map,claude
-21181,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-21197,11,blue on the Group 4 map,claude
-21215,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude
-29071,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude
-29073,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude
-29151,17,under the St. Louis label; Prairie on the Group 6 map with no other color,claude
-29219,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude
-34003,9,hidden under the New York star; surrounded by Empire,claude
-34013,9,hidden under the New York star; surrounded by Empire,claude
-34017,9,hidden under the New York star; surrounded by Empire,claude
-34021,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-34023,9,"LOW CONFIDENCE: hidden under the New York star; Monmouth, Somerset and Union around it read Empire, Mercer to the southwest reads Mid-Atlantic",claude
-34027,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,claude
-34029,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,claude
-36005,9,hidden under the New York star; New York is the Empire capital,claude
-36047,9,hidden under the New York star; New York is the Empire capital,claude
-36061,9,hidden under the New York star; New York is the Empire capital,claude
-36081,9,hidden under the New York star; New York is the Empire capital,claude
-36085,9,hidden under the New York star; New York is the Empire capital,claude
-37005,11,few pixels but every colored pixel agrees; other group maps show gray,claude
-37029,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude
-37053,14,zoomed combined map: the Mid-Atlantic/Southeast line follows the VA/NC border here; neighbor Camden reads Southeast,claude
-37169,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude
-37171,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude
-42067,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-46107,16,Upper Midwest on the Group 5 map (37 and 41 pixels); under the Minneapolis label on the combined map,claude
-46119,16,Upper Midwest on the Group 5 map (37 and 41 pixels); under the Minneapolis label on the combined map,claude
-47027,18,few pixels but every colored pixel agrees; other group maps show gray,claude
-47033,18,few pixels but every colored pixel agrees; other group maps show gray,claude
-47137,18,few pixels but every colored pixel agrees; other group maps show gray,claude
-47153,18,"LOW CONFIDENCE: 2 Crossroads pixels on the combined map, no blue; lies along the Crossroads/Appalachia line (Bledsoe, Marion, Hamilton read Appalachia)",claude
-51043,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51049,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-51075,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51079,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51081,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-51089,14,zoomed Group 4 map: east of the Appalachia line; Martinsville city inside it reads Southeast,claude
-51103,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51115,10,Mid-Atlantic on the Group 3 map; mostly coastline pixels,claude
-51119,10,Mid-Atlantic on the Group 3 map; mostly coastline pixels,claude
-51133,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51145,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51159,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51187,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51193,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51595,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-51600,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51610,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51620,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-51680,14,5 Southeast pixels on the combined map; stray single pixels of other colors are antialiasing,claude
-51683,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51685,10,few pixels but every colored pixel agrees; other group maps show gray,claude
-51690,14,few pixels but every colored pixel agrees; other group maps show gray,claude
-51720,11,few pixels but every colored pixel agrees; other group maps show gray,claude
-55089,15,Rust Belt on the Group 5 and combined maps; makes exactly the seven southeastern Wisconsin counties the article describes,claude
+geoid,region_id,note,decided_by,low_confidence
+09120,9,"no usable pixels; article puts the Connecticut part of the NY-Newark CSA in Empire, Bridgeport is in that CSA, and neighboring Western Connecticut reads Empire",claude,TRUE
+11001,10,hidden under the D.C. dot and label; the article places D.C. in the Mid-Atlantic and the Group 3 map labels it there,claude,FALSE
+13035,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+13063,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude,FALSE
+13085,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+13089,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude,FALSE
+13121,14,hidden under the Atlanta star; Atlanta is the Southeast capital,claude,FALSE
+13125,14,"no usable pixels; east-central Georgia, far from any region line, with Southeast on every side",claude,FALSE
+13151,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude,FALSE
+13247,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude,FALSE
+13255,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+13257,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+13265,14,"no usable pixels; east-central Georgia, far from any region line, with Southeast on every side",claude,FALSE
+13301,14,"no usable pixels; east-central Georgia, far from any region line, with Southeast on every side",claude,FALSE
+13313,11,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+17003,13,brown on the Group 4 map; Cairo is named in the article as Gulf & Delta,claude,FALSE
+17013,18,zoomed combined map: narrow county inside the orange side of the Prairie/Crossroads line,claude,FALSE
+17119,18,"under the St. Louis label; 18 Crossroads pixels on the Group 6 map, none of any other color",claude,FALSE
+17127,18,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+17153,13,brown on the Group 4 map; Cairo is named in the article as Gulf & Delta,claude,FALSE
+18043,18,"hidden under the Louisville star; directly across the Ohio River from Louisville, the Crossroads capital",claude,FALSE
+18061,18,under the Louisville star; surrounded by Crossroads,claude,FALSE
+18161,15,"Rust Belt on the Group 5 map, gray on the Group 4 map",claude,FALSE
+20091,17,hidden under the Kansas City star; Kansas City is the Prairie capital,claude,FALSE
+20109,17,under the Kansas City label on the combined map; east of the purple Mountain West line,claude,FALSE
+20209,17,under the Kansas City star; Kansas City is the Prairie capital,claude,FALSE
+21021,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21029,18,under the Louisville star; Louisville is the Crossroads capital,claude,FALSE
+21039,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21049,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21053,11,blue on the Group 4 map,claude,FALSE
+21075,18,no usable pixels; Hickman KY to the north reads Crossroads and the Gulf & Delta line appears to follow the KY/TN border here,claude,TRUE
+21079,11,only 1 to 2 blue pixels on the Group 4 and combined maps; sits on the Appalachia/Crossroads line,claude,TRUE
+21111,18,under the Louisville star; Louisville is the Crossroads capital,claude,FALSE
+21113,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21161,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21163,18,under the Louisville star; Louisville is the Crossroads capital,claude,FALSE
+21173,11,blue on the Group 4 map,claude,FALSE
+21181,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+21197,11,blue on the Group 4 map,claude,FALSE
+21215,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),claude,FALSE
+24003,10,hidden under the Baltimore star; Baltimore is the Mid-Atlantic capital,claude,FALSE
+24510,10,hidden under the Baltimore star; Baltimore is the Mid-Atlantic capital,claude,FALSE
+29071,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude,FALSE
+29073,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude,FALSE
+29151,17,under the St. Louis label; Prairie on the Group 6 map with no other color,claude,FALSE
+29219,18,under the St. Louis label; Crossroads on the Group 6 map with no other color,claude,FALSE
+34003,9,hidden under the New York star; surrounded by Empire,claude,FALSE
+34013,9,hidden under the New York star; surrounded by Empire,claude,FALSE
+34017,9,hidden under the New York star; surrounded by Empire,claude,FALSE
+34021,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+34023,9,"hidden under the New York star; Monmouth, Somerset and Union around it read Empire, Mercer to the southwest reads Mid-Atlantic",claude,TRUE
+34027,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,claude,FALSE
+34029,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,claude,FALSE
+36005,9,hidden under the New York star; New York is the Empire capital,claude,FALSE
+36047,9,hidden under the New York star; New York is the Empire capital,claude,FALSE
+36059,9,"hidden under the New York star; Long Island reads Empire on both sides (Queens to the west is under the same star, Suffolk to the east reads Empire)",claude,FALSE
+36061,9,hidden under the New York star; New York is the Empire capital,claude,FALSE
+36081,9,hidden under the New York star; New York is the Empire capital,claude,FALSE
+36085,9,hidden under the New York star; New York is the Empire capital,claude,FALSE
+37005,11,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+37029,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude,FALSE
+37053,14,zoomed combined map: the Mid-Atlantic/Southeast line follows the VA/NC border here; neighbor Camden reads Southeast,claude,FALSE
+37169,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude,FALSE
+37171,14,Southeast on the Group 4 map (29 to 31 pixels); hidden by a label on the combined map,claude,FALSE
+42067,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+46107,16,Upper Midwest on the Group 5 map (37 and 41 pixels); under the Minneapolis label on the combined map,claude,FALSE
+46119,16,Upper Midwest on the Group 5 map (37 and 41 pixels); under the Minneapolis label on the combined map,claude,FALSE
+47027,18,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+47033,18,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+47137,18,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+47153,18,"2 Crossroads pixels on the combined map, no blue; lies along the Crossroads/Appalachia line (Bledsoe, Marion, Hamilton read Appalachia)",claude,TRUE
+51013,10,hidden under the D.C. dot; surrounded by Mid-Atlantic,claude,FALSE
+51043,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51049,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51075,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51079,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51081,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51089,14,zoomed Group 4 map: east of the Appalachia line; Martinsville city inside it reads Southeast,claude,FALSE
+51103,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51115,10,Mid-Atlantic on the Group 3 map; mostly coastline pixels,claude,FALSE
+51119,10,Mid-Atlantic on the Group 3 map; mostly coastline pixels,claude,FALSE
+51133,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51145,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51159,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51187,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51193,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51595,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51600,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51610,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51620,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51680,14,5 Southeast pixels on the combined map; stray single pixels of other colors are antialiasing,claude,FALSE
+51683,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51685,10,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51690,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+51720,11,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
+55089,15,Rust Belt on the Group 5 and combined maps; makes exactly the seven southeastern Wisconsin counties the article describes,claude,FALSE

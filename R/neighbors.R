@@ -3,8 +3,10 @@
 # Silver's regions are contiguous blocks of whole counties. A county whose
 # every neighbor is in one region, and whose own pixels do not say otherwise,
 # cannot be anything else. That settles tiny counties and counties sitting
-# under a label or star without anyone having to look at them. Counties on a
-# region line are never settled this way.
+# under a label or star without anyone having to look at them.
+#
+# A neighbor with no color read could be hiding a region line, so a county
+# is only settled past an unreadable neighbor when its own pixels agree.
 
 #' Pairs of counties that share a border.
 #' @return tibble(geoid, neighbor), both directions.
@@ -36,6 +38,7 @@ resolve_by_neighbors <- function(result, tallies, neighbors) {
     dplyr::summarise(
       n_settled = sum(settled),
       n_regions = dplyr::n_distinct(vote[!is.na(vote)]),
+      n_unreadable = sum(is.na(vote)),
       neighbor_region = if (any(settled)) vote[settled][1] else NA_integer_,
       .by = geoid
     )
@@ -45,7 +48,8 @@ resolve_by_neighbors <- function(result, tallies, neighbors) {
     dplyr::mutate(
       resolvable = needs_review &
         !is.na(n_settled) & n_settled >= 1 & n_regions == 1 &
-        (is.na(top_region) | top_region == neighbor_region),
+        (is.na(top_region) | top_region == neighbor_region) &
+        (n_unreadable == 0 | !is.na(top_region)),
       resolvable = dplyr::coalesce(resolvable, FALSE),
       region_id = dplyr::if_else(resolvable, neighbor_region, region_id),
       method = dplyr::if_else(resolvable, "image_neighbors", method),

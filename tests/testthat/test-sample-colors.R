@@ -65,3 +65,23 @@ test_that("classify_county returns one row per county", {
   expect_equal(sort(out$geoid), c("A", "B"))
   expect_named(out, c("geoid", "region_id", "confidence", "needs_review"))
 })
+
+test_that("label pixels on maps where the county is gray do not count against it", {
+  votes <- tibble::tibble(
+    geoid = "A",
+    region_id = c(5L, -1L, NA, -1L),
+    n = c(100L, 5L, 100L, 400L),
+    map = c("own_group.png", "own_group.png", "other_group.png", "other_group.png")
+  )
+  tallies <- tally_votes(votes)
+  expect_equal(tallies$n_colored, 100L)
+  expect_equal(tallies$n_other, 5L)
+  expect_false(classify_county(votes)$needs_review)
+})
+
+test_that("a county gray on every map keeps all its pixels in the tally", {
+  votes <- tibble::tibble(geoid = "A", region_id = c(NA, -1L), n = c(50L, 7L), map = c("a.png", "b.png"))
+  tallies <- tally_votes(votes)
+  expect_true(is.na(tallies$top_region))
+  expect_equal(tallies$n_other, 7L)
+})
