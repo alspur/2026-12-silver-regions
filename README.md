@@ -13,6 +13,11 @@ published maps and checked against his text. Where it and his map disagree,
 his map is right. See [How reliable is it?](#how-reliable-is-it) before using
 it in published work.
 
+Built by Alex Spurrier with [Claude](https://claude.com/claude-code),
+Anthropic's AI model. Claude wrote the code and made the first pass at every
+county assignment; the judgment calls were reviewed by a person. The regional
+scheme itself is Nate Silver's.
+
 ## The 18 regions
 
 | # | Region | Group | Proposed capital | Counties |
