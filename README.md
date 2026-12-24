@@ -17,7 +17,7 @@ it in published work.
 
 This was built by Alex Spurrier with [Claude](https://claude.com/claude-code),
 Anthropic's AI model. Claude wrote the code and made the first pass at every
-county assignment; the judgment calls were reviewed by a Alex. The regional
+county assignment; the judgment calls were reviewed by Alex. The regional
 scheme itself is Nate Silver's.
 
 ## The 18 regions

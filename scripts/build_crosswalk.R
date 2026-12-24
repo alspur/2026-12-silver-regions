@@ -3,9 +3,9 @@
 #   Rscript scripts/build_crosswalk.R              reuse cached pixel votes
 #   Rscript scripts/build_crosswalk.R --resample   re-read the map images
 #
-# Reading the images needs the article's maps under source/img/ (see the
-# README). Without --resample the build only needs the cached votes, so
-# editing a rule or an override and rebuilding takes a few seconds.
+# Reading the images needs the article's maps under source/img/, which are
+# not in this repository. Without --resample the build only needs the cached
+# votes, so editing a rule or an override and rebuilding takes a few seconds.
 #
 # Writes:
 #   data/county_region_crosswalk.csv            2024 counties
