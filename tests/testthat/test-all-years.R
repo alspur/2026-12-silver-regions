@@ -72,3 +72,12 @@ test_that("the 2000 census joins to regions with nothing left over", {
   expect_false(anyNA(joined$region_id))
   expect_equal(nrow(joined), nrow(counties))
 })
+
+test_that("every retired county cites when it changed and where that is documented", {
+  retired <- read_retired_counties()
+  expect_true(all(grepl("^(19|20)[0-9]{2}", retired$effective_date)))
+  expect_true(all(grepl("^https://www2?\\.census\\.gov/", retired$source)))
+  # A code cannot appear in data long after it was retired (ACS 5-year files
+  # lag: the 2015-2019 file still carried Valdez-Cordova, retired January 2019).
+  expect_true(all(retired$last_year <= as.integer(substr(retired$effective_date, 1, 4))))
+})

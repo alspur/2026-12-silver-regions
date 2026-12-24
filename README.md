@@ -62,8 +62,14 @@ get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 - The crosswalk covers the 50 states, DC, Puerto Rico, Guam, the Northern
   Mariana Islands, American Samoa and the U.S. Virgin Islands. ACS covers only
   the states, DC and Puerto Rico, and `get_region_acs()` says so each time.
-- Before 2000 is not covered. Counties changed then too (Dade County FL was
-  renumbered in 1997, for one), and those codes are not in the file.
+- Before 2000 is not covered. Codes retired in the 1990s are not in the file:
+  Dade County FL (12025, renamed Miami-Dade 12086 in 1997), South Boston city
+  VA (51780, 1995), Yellowstone National Park MT (30113, 1997) and
+  Skagway-Yakutat-Angoon AK (02231, 1992).
+- Dates and reasons for each retired code are in `data-raw/retired_counties.csv`
+  with a source link, taken from the Census Bureau's "Substantial Changes to
+  Counties and County Equivalent Entities: 1970-Present" pages (last revised
+  October 8, 2021) and its Connecticut county-equivalent notice.
 
 ## How each county was decided
 

@@ -3,11 +3,20 @@
 # The crosswalk is built on 2024 counties. Data from earlier years carries a
 # few codes that have since been renamed, merged or replaced (16 between the
 # 2000 census and the 2019-2023 ACS). Each gets a region here so that older
-# data joins with nothing left over. No code was ever reused for a different
-# place in this period, so one lookup serves every year.
+# data joins with nothing left over.
+#
+# Effective dates and the nature of each change come from the Census Bureau's
+# "Substantial Changes to Counties and County Equivalent Entities: 1970-Present"
+# pages and, for Connecticut, its "Final Change to County Equivalents in
+# Connecticut" notice. Each row carries its source URL.
+#
+# One lookup serves every year because no code in this period moved to a
+# different region. One code was reused: 02195 was Petersburg Census Area from
+# 2008 and Petersburg Borough, with different boundaries, from 2013. Both are
+# in Alaska, so the region is the same.
 
 read_retired_counties <- function(path = file.path(project_root(), "data-raw", "retired_counties.csv")) {
-  readr::read_csv(path, col_types = "cccciic")
+  readr::read_csv(path, col_types = "cccciiccc")
 }
 
 #' Give each retired county a region.
