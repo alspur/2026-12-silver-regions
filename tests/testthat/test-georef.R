@@ -26,7 +26,7 @@ test_that("known county centroids land on the right fill color", {
   pixel_hex_at <- function(group_id, geoid) {
     path <- maps$path[match(group_id, maps$group_id)]
     georef <- fit_georef(path, counties)
-    pt <- sf::st_point_on_surface(sf::st_geometry(counties[counties$geoid == geoid, ]))
+    pt <- suppressWarnings(sf::st_point_on_surface(sf::st_geometry(counties[counties$geoid == geoid, ])))
     px <- sf::st_coordinates(project_to_pixels(sf::st_sf(geometry = pt), georef))
     img <- png::readPNG(path)
     rgb_px <- img[round(px[, "Y"]), round(px[, "X"]), 1:3] * 255
