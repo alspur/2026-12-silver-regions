@@ -104,5 +104,7 @@ test_that("low-confidence manual calls are flagged in the crosswalk", {
   cw <- readr::read_csv(crosswalk_path, show_col_types = FALSE, col_types = readr::cols(geoid = "c"))
   expect_type(cw$needs_confirmation, "logical")
   expect_true(all(cw$method[cw$needs_confirmation] == "manual"))
-  expect_true(all(c("09120", "34023", "21075", "21079", "47153") %in% cw$geoid[cw$needs_confirmation]))
+  # Greater Bridgeport (09120) was confirmed by Alex and is no longer flagged.
+  expect_setequal(cw$geoid[cw$needs_confirmation], c("34023", "21075", "21079", "47153"))
+  expect_equal(cw$region_name[cw$geoid == "09120"], "Empire")
 })

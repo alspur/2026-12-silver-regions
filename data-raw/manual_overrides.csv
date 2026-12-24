@@ -1,5 +1,5 @@
 geoid,region_id,note,decided_by,low_confidence
-09120,9,"no usable pixels; article puts the Connecticut part of the NY-Newark CSA in Empire, Bridgeport is in that CSA, and neighboring Western Connecticut reads Empire",claude,TRUE
+09120,9,"Alex confirmed 2026-12-24 that the old Fairfield County, which contains Bridgeport, is Empire. No usable pixels on the maps; the article puts the Connecticut part of the NY-Newark CSA in Empire and neighboring Western Connecticut reads Empire.",alex,FALSE
 11001,10,hidden under the D.C. dot and label; the article places D.C. in the Mid-Atlantic and the Group 3 map labels it there,claude,FALSE
 13035,14,few pixels but every colored pixel agrees; other group maps show gray,claude,FALSE
 13063,14,hidden under the Atlanta star; Atlanta is the Southeast capital and all surroundings are Southeast,claude,FALSE

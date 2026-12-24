@@ -309,7 +309,7 @@ geoid,county_name,state_abbr,region_id,region_name,group,capital,method,confiden
 08123,Weld County,CO,5,Mountain West,The Interior West,Denver,text_rule,NA,FALSE
 08125,Yuma County,CO,5,Mountain West,The Interior West,Denver,text_rule,NA,FALSE
 09110,Capitol Planning Region,CT,8,New England,The East,Boston,image,1,FALSE
-09120,Greater Bridgeport Planning Region,CT,9,Empire,The East,New York,manual,NA,TRUE
+09120,Greater Bridgeport Planning Region,CT,9,Empire,The East,New York,manual,NA,FALSE
 09130,Lower Connecticut River Valley Planning Region,CT,8,New England,The East,Boston,image,1,FALSE
 09140,Naugatuck Valley Planning Region,CT,8,New England,The East,Boston,image,1,FALSE
 09150,Northeastern Connecticut Planning Region,CT,8,New England,The East,Boston,image,1,FALSE

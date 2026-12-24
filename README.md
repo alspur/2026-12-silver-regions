@@ -32,7 +32,7 @@ get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 - `confidence` is the share of a county's colored map pixels that agree with
   its region. It is filled only where `method` is `image`, and blank elsewhere.
   It is not a general quality score, so do not filter on it across methods.
-- `needs_confirmation` is TRUE for five by-eye calls made on almost no pixel
+- `needs_confirmation` is TRUE for four by-eye calls made on almost no pixel
   evidence (listed below).
 
 ## Vintage and coverage
@@ -56,10 +56,11 @@ The `method` column records which of these settled a county:
 | `image_neighbors` | 191 | A weak read (usually a tiny county) where every readable neighbor is one region and the county's own pixels do not disagree. A county with no pixels of its own is only settled this way when all its neighbors are readable. |
 | `manual` | 97 | Resolved by eye from zoomed overlays. Reasons are in `data-raw/manual_overrides.csv`. |
 
-All 97 manual calls were made by Claude and have not been checked by a person.
-Five are flagged `needs_confirmation` because the maps show almost nothing
-there: Greater Bridgeport CT, Middlesex NJ, Fulton KY, Garrard KY and
-Sequatchie TN. Confirm those before using the crosswalk in published work.
+Of the 97 manual calls, 96 were made by Claude and have not been checked by a
+person; Alex confirmed Greater Bridgeport CT as Empire. Four are flagged
+`needs_confirmation` because the maps show almost nothing there: Middlesex NJ,
+Fulton KY, Garrard KY and Sequatchie TN. Confirm those before using the
+crosswalk in published work.
 
 Checks that the reconstruction matches the article: exactly seven Wisconsin
 counties are Rust Belt, the Kansas counties in the Mountain West are the four
