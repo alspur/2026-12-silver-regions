@@ -1,0 +1,7 @@
+source/
+.superpowers/
+output/
+.Rhistory
+.RData
+.DS_Store
+.Rproj.user/
