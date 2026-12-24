@@ -8,6 +8,11 @@ read_regions <- function(path = file.path(project_root(), "data-raw", "regions.c
 PIXEL_GRAY <- NA_integer_ # region not shown on this map
 PIXEL_OTHER <- -1L # borders, labels, stars, antialiasing
 
+# When a county's color read is trusted without review.
+MIN_TOP_SHARE <- 0.9
+MIN_COLORED_PIXELS <- 10
+MAX_OTHER_SHARE <- 0.5
+
 #' Classify every pixel of an image as a region id, gray, or other.
 #'
 #' @param palette tibble(region_id, fill_hex) of the regions this map colors.
@@ -133,17 +138,17 @@ tally_votes <- function(votes) {
 classify_county <- function(votes) {
   tallies <- tally_votes(votes)
 
-  # TODO(human): decide when a county's color read can be trusted.
-  # `tallies` has one row per county with: top_region (NA if no colored
-  # pixels), n_top, n_second, n_colored (all region-colored pixels) and
-  # n_other (label/border pixels). Fill in `confidence` (0 to 1) and
-  # `needs_review` (TRUE/FALSE). See tests/testthat/test-sample-colors.R
-  # for the five cases the rule must handle.
+  # Cutoffs chosen by Alex (2026-12-24): a read is trusted when the top color
+  # holds at least 90 percent of the colored pixels, there are at least 10
+  # colored pixels, and labels or borders hide no more than half the county.
   tallies |>
     dplyr::mutate(
       region_id = top_region,
-      confidence = NA_real_,
-      needs_review = NA
+      confidence = dplyr::if_else(n_colored > 0, n_top / n_colored, 0),
+      needs_review = is.na(top_region) |
+        confidence < MIN_TOP_SHARE |
+        n_colored < MIN_COLORED_PIXELS |
+        n_other / pmax(n_colored + n_other, 1) > MAX_OTHER_SHARE
     ) |>
     dplyr::select(geoid, region_id, confidence, needs_review)
 }
