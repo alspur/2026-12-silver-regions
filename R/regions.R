@@ -19,7 +19,7 @@ read_crosswalk <- function(path = NULL, all_years = FALSE) {
   }
   # Only the all-years file has `retired` and `last_year`; naming a column
   # the file lacks makes readr warn, so the types are set per file.
-  types <- list(geoid = "c", region_id = "i", confidence = "d", needs_confirmation = "l", retired = "l", last_year = "i")
+  types <- list(geoid = "c", region_id = "i", confidence = "d", retired = "l", last_year = "i")
   header <- names(readr::read_csv(path, n_max = 0, show_col_types = FALSE))
   crosswalk <- readr::read_csv(
     path,

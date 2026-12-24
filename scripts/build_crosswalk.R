@@ -20,7 +20,7 @@ source("load.R")
 
 crosswalk_columns <- c(
   "geoid", "county_name", "state_abbr", "region_id", "region_name", "group",
-  "capital", "method", "confidence", "needs_confirmation"
+  "capital", "method", "confidence"
 )
 
 counties <- load_county_frame()
@@ -43,6 +43,13 @@ assembled <- assemble_crosswalk(votes, counties, regions, read_text_rules(), rea
 # no region at all stops the build, so an incomplete crosswalk is never written.
 review <- review_list(assembled, votes, regions)
 readr::write_csv(review, file.path("data-raw", "review.csv"))
+unconfirmed <- assembled$geoid[assembled$needs_confirmation]
+if (length(unconfirmed) > 0) {
+  message(
+    "Low-confidence manual calls not yet confirmed by a person: ", paste(unconfirmed, collapse = ", "),
+    ". Mark them reviewed in data-raw/manual_overrides.csv once checked."
+  )
+}
 if (anyNA(assembled$region_id)) {
   stop(
     sum(is.na(assembled$region_id)), " counties have no region. See data-raw/review.csv, ",
@@ -58,7 +65,7 @@ readr::write_csv(crosswalk, file.path("data", "county_region_crosswalk.csv"))
 # Step 6: add the county codes used in earlier years.
 retired <- resolve_retired_counties(read_retired_counties(), crosswalk, regions) |>
   left_join(select(regions, region_id, region_name, group, capital), by = "region_id") |>
-  mutate(method = "retired_code", confidence = NA_real_, needs_confirmation = FALSE, retired = TRUE)
+  mutate(method = "retired_code", confidence = NA_real_, retired = TRUE)
 crosswalk |>
   mutate(retired = FALSE, last_year = NA_integer_) |>
   bind_rows(retired) |>

@@ -30,8 +30,8 @@ geoid,region_id,note,reviewed,low_confidence
 21039,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),FALSE,FALSE
 21049,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),FALSE,FALSE
 21053,11,blue on the Group 4 map,FALSE,FALSE
-21075,18,no usable pixels; Hickman KY to the north reads Crossroads and the Gulf & Delta line appears to follow the KY/TN border here,FALSE,TRUE
-21079,11,only 1 to 2 blue pixels on the Group 4 and combined maps; sits on the Appalachia/Crossroads line,FALSE,TRUE
+21075,13,"A thick state-border line covers most of the county, so no pixel shows a clean fill. The 17 pixels that are plain gray on the Group 3 and Group 5 maps are all tinted brown on the Group 4 map, where a Crossroads county would be gray (as Hickman County next door is). The region outline runs along its northeast edge, on the Gulf & Delta side. Moderate confidence. Confirmed on review.",TRUE,TRUE
+21079,11,"Counting every pixel inside the county: 26 Appalachia on the Group 4 map and 36 on the combined map, none for Crossroads. Confirmed on review.",TRUE,TRUE
 21111,18,under the Louisville star; Louisville is the Crossroads capital,FALSE,FALSE
 21113,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),FALSE,FALSE
 21161,18,few pixels but every colored pixel agrees; other group maps show gray (gray on the Appalachia map),FALSE,FALSE
@@ -50,7 +50,7 @@ geoid,region_id,note,reviewed,low_confidence
 34013,9,hidden under the New York star; surrounded by Empire,FALSE,FALSE
 34017,9,hidden under the New York star; surrounded by Empire,FALSE,FALSE
 34021,10,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE
-34023,9,"hidden under the New York star; Monmouth, Somerset and Union around it read Empire, Mercer to the southwest reads Mid-Atlantic",FALSE,TRUE
+34023,9,"Mostly hidden under the New York star, but the visible part shows 9 Empire pixels on the Group 3 map and 7 on the combined map, and none for Mid-Atlantic. Monmouth and Ocean counties read Empire and connect to the rest of Empire by land only through Middlesex. Confirmed on review.",TRUE,TRUE
 34027,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,FALSE,FALSE
 34029,9,Empire on the Group 3 map (7 and 35 pixels); the rest is label,FALSE,FALSE
 36005,9,hidden under the New York star; New York is the Empire capital,FALSE,FALSE
@@ -70,7 +70,7 @@ geoid,region_id,note,reviewed,low_confidence
 47027,18,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE
 47033,18,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE
 47137,18,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE
-47153,18,"2 Crossroads pixels on the combined map, no blue; lies along the Crossroads/Appalachia line (Bledsoe, Marion, Hamilton read Appalachia)",FALSE,TRUE
+47153,18,"Counting every pixel inside the county: 21 Crossroads on the combined map and no Appalachia; gray on the Group 4 map, where Appalachia is the only nearby region drawn. Confirmed on review.",TRUE,TRUE
 51013,10,hidden under the D.C. dot; surrounded by Mid-Atlantic,FALSE,FALSE
 51043,10,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE
 51049,14,few pixels but every colored pixel agrees; other group maps show gray,FALSE,FALSE

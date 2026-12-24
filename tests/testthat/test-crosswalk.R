@@ -100,11 +100,17 @@ test_that("confidence is the image read's share and is blank where the image did
   expect_true(all(cw$confidence[cw$method == "image"] >= 0.9))
 })
 
-test_that("low-confidence manual calls are flagged in the crosswalk", {
+test_that("the four region-line judgment calls are as confirmed on review", {
   cw <- read_cw()
-  expect_type(cw$needs_confirmation, "logical")
-  expect_true(all(cw$method[cw$needs_confirmation] == "manual"))
-  # Greater Bridgeport (09120) was confirmed on review and is no longer flagged.
-  expect_setequal(cw$geoid[cw$needs_confirmation], c("34023", "21075", "21079", "47153"))
-  expect_equal(cw$region_name[cw$geoid == "09120"], "Empire")
+  expect_equal(region_of(cw, "34023"), "Empire") # Middlesex NJ
+  expect_equal(region_of(cw, "21075"), "Gulf & Delta") # Fulton KY
+  expect_equal(region_of(cw, "21079"), "Appalachia") # Garrard KY
+  expect_equal(region_of(cw, "47153"), "Crossroads") # Sequatchie TN
+  expect_equal(region_of(cw, "09120"), "Empire") # Greater Bridgeport CT
+})
+
+test_that("no low-confidence manual call ships without a person confirming it", {
+  overrides <- read_manual_overrides()
+  expect_false(any(overrides$low_confidence & !overrides$reviewed))
+  expect_false("needs_confirmation" %in% names(read_cw()))
 })

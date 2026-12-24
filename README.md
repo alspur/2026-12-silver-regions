@@ -29,12 +29,12 @@ it in published work.
 | 10 | Mid-Atlantic | The East | Baltimore | 137 |
 | 11 | Appalachia | The South | Charleston | 251 |
 | 12 | South Florida & Puerto Rico | The South | Miami | 85 |
-| 13 | Gulf & Delta | The South | New Orleans | 260 |
+| 13 | Gulf & Delta | The South | New Orleans | 261 |
 | 14 | Southeast | The South | Atlanta | 435 |
 | 15 | Rust Belt | The Great Lakes | Detroit | 189 |
 | 16 | Upper Midwest | The Great Lakes | Minneapolis | 294 |
 | 17 | Prairie | The Midwest/South Boundary Zone | Kansas City | 473 |
-| 18 | Crossroads | The Midwest/South Boundary Zone | Louisville | 237 |
+| 18 | Crossroads | The Midwest/South Boundary Zone | Louisville | 236 |
 
 Counts are 2024 county equivalents. Alaska and California are the only
 regions that match a single state exactly; 29 states are split between two or
@@ -77,7 +77,8 @@ crosswalk <- read_csv(
 # your_data needs a five-character county FIPS column, here called county_fips
 your_data |>
   left_join(select(crosswalk, geoid, region_id, region_name), by = c("county_fips" = "geoid")) |>
-  summarise(total = sum(value), .by = c(region_id, region_name))
+  summarise(total = sum(value), .by = c(region_id, region_name)) |>
+  arrange(region_id)
 ```
 
 ### Python
@@ -132,7 +133,6 @@ total income divided by total households.
 | `capital` | Silver's proposed capital city for the region. |
 | `method` | How this county's region was decided. See the next section. |
 | `confidence` | For `method = image` only: the share of the county's colored map pixels that match its region, from 0.9 to 1. Blank for every other method. It is not a general quality score, so do not filter on it across methods. |
-| `needs_confirmation` | TRUE for four counties where the maps show almost nothing and the assignment is a judgment call nobody has confirmed. |
 | `retired` | All-years file only. TRUE for a county code that no longer exists. |
 | `last_year` | All-years file only. For a retired code, the last year it appears in Census data. |
 
@@ -162,15 +162,18 @@ Reasons to trust it:
 
 Reasons for caution:
 
-- **The 97 manual decisions were made with AI assistance, and only one has
-  been confirmed by a person.** Most are not close calls: they are counties
-  under the star marking a region's own capital, such as the five boroughs of
-  New York. The reasoning for each is in
-  [`data-raw/manual_overrides.csv`](data-raw/manual_overrides.csv).
-- **Four are real judgment calls**, flagged `needs_confirmation = TRUE`:
-  Middlesex County, New Jersey; Fulton County, Kentucky; Garrard County,
-  Kentucky; and Sequatchie County, Tennessee. Each sits on a region line where
-  the maps are hard to read.
+- **The 97 manual decisions were made with AI assistance, and a person has
+  confirmed only five of them.** Most of the rest are not close calls: they
+  are counties under the star marking a region's own capital, such as the five
+  boroughs of New York. The reasoning for each is in
+  [`data-raw/manual_overrides.csv`](data-raw/manual_overrides.csv), where the
+  `reviewed` column marks the confirmed ones.
+- **Five were real judgment calls**, on region lines where the maps are hard
+  to read. All five have been reviewed against close-ups of the maps: Greater
+  Bridgeport, Connecticut (Empire); Middlesex County, New Jersey (Empire);
+  Garrard County, Kentucky (Appalachia); Sequatchie County, Tennessee
+  (Crossroads); and Fulton County, Kentucky (Gulf & Delta). Fulton is the
+  least certain, because a state-border line covers most of it on every map.
 - Counties along region lines carry the most risk generally. Silver's maps
   are about 3.4 km per pixel, so a small border county may be judged on a
   handful of pixels.

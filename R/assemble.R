@@ -46,8 +46,10 @@ validate_overrides <- function(overrides, counties, regions) {
 #'
 #' @param votes stacked pixel votes from sample_all_maps()
 #' @return tibble with one row per county. Besides the crosswalk columns it
-#'   carries needs_review (TRUE while a county is still unsettled) and
-#'   conflict (TRUE when a trusted color read contradicts a text rule).
+#'   carries needs_review (TRUE while a county is still unsettled), conflict
+#'   (TRUE when a trusted color read contradicts a text rule) and
+#'   needs_confirmation (TRUE for a low-confidence manual call that nobody
+#'   has confirmed yet). The build reports all three; none is published.
 assemble_crosswalk <- function(votes, counties, regions, rules, overrides) {
   validate_overrides(overrides, counties, regions)
   frame <- tibble::as_tibble(sf::st_drop_geometry(counties))
