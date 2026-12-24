@@ -298,3 +298,13 @@ Tests: `Rscript tests/testthat.R`. They check the crosswalk against the
 article's stated rules, confirm the committed files match what the build
 produces, and confirm every Census county code since 2000 joins. Some need the
 map images and a Census API key.
+
+## License
+
+The code, data files and documentation in this repository are released under
+the [MIT License](LICENSE): use them for anything, and keep the copyright
+notice if you redistribute them.
+
+The license covers this repository's own work. It makes no claim on Nate
+Silver's article, his maps, or the regional scheme itself, which are his.
+Please credit him for the regions.
