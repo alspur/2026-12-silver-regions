@@ -101,7 +101,7 @@ test_that("confidence is the image read's share and is blank where the image did
 })
 
 test_that("low-confidence manual calls are flagged in the crosswalk", {
-  cw <- readr::read_csv(crosswalk_path, show_col_types = FALSE, col_types = readr::cols(geoid = "c"))
+  cw <- read_cw()
   expect_type(cw$needs_confirmation, "logical")
   expect_true(all(cw$method[cw$needs_confirmation] == "manual"))
   # Greater Bridgeport (09120) was confirmed by Alex and is no longer flagged.

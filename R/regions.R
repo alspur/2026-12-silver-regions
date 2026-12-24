@@ -1,13 +1,32 @@
 # Working with the finished crosswalk: read it, get region shapes, pull ACS
 # data by region, and draw the map. Nothing here needs the article's images.
 
-read_crosswalk <- function(path = file.path(project_root(), "data", "county_region_crosswalk.csv")) {
-  readr::read_csv(
+#' Read the county-to-region crosswalk.
+#'
+#' @param all_years FALSE (default) returns the 2024 counties only, one row
+#'   per place, which is what you want for mapping or counting counties.
+#'   TRUE adds county codes that Census used in earlier years (old
+#'   Connecticut counties, Shannon County SD and so on), which is what you
+#'   want for joining data from any year back to 2000. Those rows have
+#'   `retired = TRUE` and `last_year`, the last data year the code appeared in.
+read_crosswalk <- function(path = NULL, all_years = FALSE) {
+  if (is.null(path)) {
+    file <- if (all_years) "county_region_crosswalk_all_years.csv" else "county_region_crosswalk.csv"
+    path <- file.path(project_root(), "data", file)
+  }
+  # Only the all-years file has `retired` and `last_year`; naming a column
+  # the file lacks makes readr warn, so the types are set per file.
+  types <- list(geoid = "c", region_id = "i", confidence = "d", needs_confirmation = "l", retired = "l", last_year = "i")
+  header <- names(readr::read_csv(path, n_max = 0, show_col_types = FALSE))
+  crosswalk <- readr::read_csv(
     path,
-    col_types = readr::cols(
-      geoid = "c", region_id = "i", confidence = "d", needs_confirmation = "l", .default = "c"
-    )
+    col_types = do.call(readr::cols, c(types[intersect(names(types), header)], list(.default = "c")))
   )
+  if (!"retired" %in% names(crosswalk)) {
+    crosswalk$retired <- FALSE
+    crosswalk$last_year <- NA_integer_
+  }
+  crosswalk
 }
 
 ISLAND_AREA_FIPS <- c("60", "66", "69", "78") # American Samoa, Guam, CNMI, USVI
@@ -74,9 +93,9 @@ is_summable_acs <- function(variables, labels) {
 #' ACS 5-year estimates by region.
 #'
 #' @param variables ACS detailed-table variable ids, e.g. "B01003_001".
-#' @param year end year of the 5-year file; 2024 is the 2020-2024 ACS and
-#'   matches the crosswalk's 2024 county vintage. Earlier years use older
-#'   county definitions (Connecticut before 2022) and will not join cleanly.
+#' @param year end year of the 5-year file; 2024 is the 2020-2024 ACS. Any
+#'   year from 2009 (the first 5-year file) works: county codes since retired
+#'   are mapped to their region.
 #' @param summary "sum" adds counties up to regions (count variables only,
 #'   margins of error combined with tidycensus::moe_sum()); "none" returns
 #'   county rows with region columns so you can build your own ratios.
@@ -103,7 +122,8 @@ get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), a
     "ACS covers the 50 states, DC and Puerto Rico. Guam, the Northern Mariana Islands, ",
     "American Samoa and the U.S. Virgin Islands are in the crosswalk but not in these estimates."
   )
-  crosswalk <- read_crosswalk() |> dplyr::select(geoid, region_id, region_name)
+  # All years, so county codes since retired still find their region.
+  crosswalk <- read_crosswalk(all_years = TRUE) |> dplyr::select(geoid, region_id, region_name)
   county <- suppressMessages(
     tidycensus::get_acs(geography = "county", variables = variables, year = year, survey = "acs5", ...)
   ) |>
@@ -114,7 +134,7 @@ get_region_acs <- function(variables, year = 2024, summary = c("sum", "none"), a
   if (length(unmatched) > 0) {
     stop(
       length(unmatched), " ACS counties are not in the crosswalk (first: ", unmatched[1],
-      "). The crosswalk uses 2024 county definitions; check `year`."
+      "). It covers county codes used from 2000 through 2024; add any others to data-raw/retired_counties.csv."
     )
   }
   if (summary == "none") {

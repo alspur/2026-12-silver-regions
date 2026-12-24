@@ -1,0 +1,3239 @@
+geoid,county_name,first_year,last_year
+01001,"Autauga County, Alabama",2000,2023
+01003,"Baldwin County, Alabama",2000,2023
+01005,"Barbour County, Alabama",2000,2023
+01007,"Bibb County, Alabama",2000,2023
+01009,"Blount County, Alabama",2000,2023
+01011,"Bullock County, Alabama",2000,2023
+01013,"Butler County, Alabama",2000,2023
+01015,"Calhoun County, Alabama",2000,2023
+01017,"Chambers County, Alabama",2000,2023
+01019,"Cherokee County, Alabama",2000,2023
+01021,"Chilton County, Alabama",2000,2023
+01023,"Choctaw County, Alabama",2000,2023
+01025,"Clarke County, Alabama",2000,2023
+01027,"Clay County, Alabama",2000,2023
+01029,"Cleburne County, Alabama",2000,2023
+01031,"Coffee County, Alabama",2000,2023
+01033,"Colbert County, Alabama",2000,2023
+01035,"Conecuh County, Alabama",2000,2023
+01037,"Coosa County, Alabama",2000,2023
+01039,"Covington County, Alabama",2000,2023
+01041,"Crenshaw County, Alabama",2000,2023
+01043,"Cullman County, Alabama",2000,2023
+01045,"Dale County, Alabama",2000,2023
+01047,"Dallas County, Alabama",2000,2023
+01049,"DeKalb County, Alabama",2000,2023
+01051,"Elmore County, Alabama",2000,2023
+01053,"Escambia County, Alabama",2000,2023
+01055,"Etowah County, Alabama",2000,2023
+01057,"Fayette County, Alabama",2000,2023
+01059,"Franklin County, Alabama",2000,2023
+01061,"Geneva County, Alabama",2000,2023
+01063,"Greene County, Alabama",2000,2023
+01065,"Hale County, Alabama",2000,2023
+01067,"Henry County, Alabama",2000,2023
+01069,"Houston County, Alabama",2000,2023
+01071,"Jackson County, Alabama",2000,2023
+01073,"Jefferson County, Alabama",2000,2023
+01075,"Lamar County, Alabama",2000,2023
+01077,"Lauderdale County, Alabama",2000,2023
+01079,"Lawrence County, Alabama",2000,2023
+01081,"Lee County, Alabama",2000,2023
+01083,"Limestone County, Alabama",2000,2023
+01085,"Lowndes County, Alabama",2000,2023
+01087,"Macon County, Alabama",2000,2023
+01089,"Madison County, Alabama",2000,2023
+01091,"Marengo County, Alabama",2000,2023
+01093,"Marion County, Alabama",2000,2023
+01095,"Marshall County, Alabama",2000,2023
+01097,"Mobile County, Alabama",2000,2023
+01099,"Monroe County, Alabama",2000,2023
+01101,"Montgomery County, Alabama",2000,2023
+01103,"Morgan County, Alabama",2000,2023
+01105,"Perry County, Alabama",2000,2023
+01107,"Pickens County, Alabama",2000,2023
+01109,"Pike County, Alabama",2000,2023
+01111,"Randolph County, Alabama",2000,2023
+01113,"Russell County, Alabama",2000,2023
+01115,"St. Clair County, Alabama",2000,2023
+01117,"Shelby County, Alabama",2000,2023
+01119,"Sumter County, Alabama",2000,2023
+01121,"Talladega County, Alabama",2000,2023
+01123,"Tallapoosa County, Alabama",2000,2023
+01125,"Tuscaloosa County, Alabama",2000,2023
+01127,"Walker County, Alabama",2000,2023
+01129,"Washington County, Alabama",2000,2023
+01131,"Wilcox County, Alabama",2000,2023
+01133,"Winston County, Alabama",2000,2023
+02013,"Aleutians East Borough, Alaska",2000,2023
+02016,"Aleutians West Census Area, Alaska",2000,2023
+02020,"Anchorage Municipality, Alaska",2000,2023
+02050,"Bethel Census Area, Alaska",2000,2023
+02060,"Bristol Bay Borough, Alaska",2000,2023
+02063,"Chugach Census Area, Alaska",2020,2023
+02066,"Copper River Census Area, Alaska",2020,2023
+02068,"Denali Borough, Alaska",2000,2023
+02070,"Dillingham Census Area, Alaska",2000,2023
+02090,"Fairbanks North Star Borough, Alaska",2000,2023
+02100,"Haines Borough, Alaska",2000,2023
+02105,"Hoonah-Angoon Census Area, Alaska",2009,2023
+02110,"Juneau City and Borough, Alaska",2000,2023
+02122,"Kenai Peninsula Borough, Alaska",2000,2023
+02130,"Ketchikan Gateway Borough, Alaska",2000,2023
+02150,"Kodiak Island Borough, Alaska",2000,2023
+02158,"Kusilvak Census Area, Alaska",2015,2023
+02164,"Lake and Peninsula Borough, Alaska",2000,2023
+02170,"Matanuska-Susitna Borough, Alaska",2000,2023
+02180,"Nome Census Area, Alaska",2000,2023
+02185,"North Slope Borough, Alaska",2000,2023
+02188,"Northwest Arctic Borough, Alaska",2000,2023
+02195,"Petersburg Borough, Alaska",2009,2023
+02198,"Prince of Wales-Hyder Census Area, Alaska",2009,2023
+02201,"Prince of Wales-Outer Ketchikan Census Area, Alaska",2000,2000
+02220,"Sitka City and Borough, Alaska",2000,2023
+02230,"Skagway Municipality, Alaska",2009,2023
+02232,"Skagway-Hoonah-Angoon Census Area, Alaska",2000,2000
+02240,"Southeast Fairbanks Census Area, Alaska",2000,2023
+02261,"Valdez-Cordova Census Area, Alaska",2000,2019
+02270,"Wade Hampton Census Area, Alaska",2000,2014
+02275,"Wrangell City and Borough, Alaska",2009,2023
+02280,"Wrangell-Petersburg Census Area, Alaska",2000,2000
+02282,"Yakutat City and Borough, Alaska",2000,2023
+02290,"Yukon-Koyukuk Census Area, Alaska",2000,2023
+04001,"Apache County, Arizona",2000,2023
+04003,"Cochise County, Arizona",2000,2023
+04005,"Coconino County, Arizona",2000,2023
+04007,"Gila County, Arizona",2000,2023
+04009,"Graham County, Arizona",2000,2023
+04011,"Greenlee County, Arizona",2000,2023
+04012,"La Paz County, Arizona",2000,2023
+04013,"Maricopa County, Arizona",2000,2023
+04015,"Mohave County, Arizona",2000,2023
+04017,"Navajo County, Arizona",2000,2023
+04019,"Pima County, Arizona",2000,2023
+04021,"Pinal County, Arizona",2000,2023
+04023,"Santa Cruz County, Arizona",2000,2023
+04025,"Yavapai County, Arizona",2000,2023
+04027,"Yuma County, Arizona",2000,2023
+05001,"Arkansas County, Arkansas",2000,2023
+05003,"Ashley County, Arkansas",2000,2023
+05005,"Baxter County, Arkansas",2000,2023
+05007,"Benton County, Arkansas",2000,2023
+05009,"Boone County, Arkansas",2000,2023
+05011,"Bradley County, Arkansas",2000,2023
+05013,"Calhoun County, Arkansas",2000,2023
+05015,"Carroll County, Arkansas",2000,2023
+05017,"Chicot County, Arkansas",2000,2023
+05019,"Clark County, Arkansas",2000,2023
+05021,"Clay County, Arkansas",2000,2023
+05023,"Cleburne County, Arkansas",2000,2023
+05025,"Cleveland County, Arkansas",2000,2023
+05027,"Columbia County, Arkansas",2000,2023
+05029,"Conway County, Arkansas",2000,2023
+05031,"Craighead County, Arkansas",2000,2023
+05033,"Crawford County, Arkansas",2000,2023
+05035,"Crittenden County, Arkansas",2000,2023
+05037,"Cross County, Arkansas",2000,2023
+05039,"Dallas County, Arkansas",2000,2023
+05041,"Desha County, Arkansas",2000,2023
+05043,"Drew County, Arkansas",2000,2023
+05045,"Faulkner County, Arkansas",2000,2023
+05047,"Franklin County, Arkansas",2000,2023
+05049,"Fulton County, Arkansas",2000,2023
+05051,"Garland County, Arkansas",2000,2023
+05053,"Grant County, Arkansas",2000,2023
+05055,"Greene County, Arkansas",2000,2023
+05057,"Hempstead County, Arkansas",2000,2023
+05059,"Hot Spring County, Arkansas",2000,2023
+05061,"Howard County, Arkansas",2000,2023
+05063,"Independence County, Arkansas",2000,2023
+05065,"Izard County, Arkansas",2000,2023
+05067,"Jackson County, Arkansas",2000,2023
+05069,"Jefferson County, Arkansas",2000,2023
+05071,"Johnson County, Arkansas",2000,2023
+05073,"Lafayette County, Arkansas",2000,2023
+05075,"Lawrence County, Arkansas",2000,2023
+05077,"Lee County, Arkansas",2000,2023
+05079,"Lincoln County, Arkansas",2000,2023
+05081,"Little River County, Arkansas",2000,2023
+05083,"Logan County, Arkansas",2000,2023
+05085,"Lonoke County, Arkansas",2000,2023
+05087,"Madison County, Arkansas",2000,2023
+05089,"Marion County, Arkansas",2000,2023
+05091,"Miller County, Arkansas",2000,2023
+05093,"Mississippi County, Arkansas",2000,2023
+05095,"Monroe County, Arkansas",2000,2023
+05097,"Montgomery County, Arkansas",2000,2023
+05099,"Nevada County, Arkansas",2000,2023
+05101,"Newton County, Arkansas",2000,2023
+05103,"Ouachita County, Arkansas",2000,2023
+05105,"Perry County, Arkansas",2000,2023
+05107,"Phillips County, Arkansas",2000,2023
+05109,"Pike County, Arkansas",2000,2023
+05111,"Poinsett County, Arkansas",2000,2023
+05113,"Polk County, Arkansas",2000,2023
+05115,"Pope County, Arkansas",2000,2023
+05117,"Prairie County, Arkansas",2000,2023
+05119,"Pulaski County, Arkansas",2000,2023
+05121,"Randolph County, Arkansas",2000,2023
+05123,"St. Francis County, Arkansas",2000,2023
+05125,"Saline County, Arkansas",2000,2023
+05127,"Scott County, Arkansas",2000,2023
+05129,"Searcy County, Arkansas",2000,2023
+05131,"Sebastian County, Arkansas",2000,2023
+05133,"Sevier County, Arkansas",2000,2023
+05135,"Sharp County, Arkansas",2000,2023
+05137,"Stone County, Arkansas",2000,2023
+05139,"Union County, Arkansas",2000,2023
+05141,"Van Buren County, Arkansas",2000,2023
+05143,"Washington County, Arkansas",2000,2023
+05145,"White County, Arkansas",2000,2023
+05147,"Woodruff County, Arkansas",2000,2023
+05149,"Yell County, Arkansas",2000,2023
+06001,"Alameda County, California",2000,2023
+06003,"Alpine County, California",2000,2023
+06005,"Amador County, California",2000,2023
+06007,"Butte County, California",2000,2023
+06009,"Calaveras County, California",2000,2023
+06011,"Colusa County, California",2000,2023
+06013,"Contra Costa County, California",2000,2023
+06015,"Del Norte County, California",2000,2023
+06017,"El Dorado County, California",2000,2023
+06019,"Fresno County, California",2000,2023
+06021,"Glenn County, California",2000,2023
+06023,"Humboldt County, California",2000,2023
+06025,"Imperial County, California",2000,2023
+06027,"Inyo County, California",2000,2023
+06029,"Kern County, California",2000,2023
+06031,"Kings County, California",2000,2023
+06033,"Lake County, California",2000,2023
+06035,"Lassen County, California",2000,2023
+06037,"Los Angeles County, California",2000,2023
+06039,"Madera County, California",2000,2023
+06041,"Marin County, California",2000,2023
+06043,"Mariposa County, California",2000,2023
+06045,"Mendocino County, California",2000,2023
+06047,"Merced County, California",2000,2023
+06049,"Modoc County, California",2000,2023
+06051,"Mono County, California",2000,2023
+06053,"Monterey County, California",2000,2023
+06055,"Napa County, California",2000,2023
+06057,"Nevada County, California",2000,2023
+06059,"Orange County, California",2000,2023
+06061,"Placer County, California",2000,2023
+06063,"Plumas County, California",2000,2023
+06065,"Riverside County, California",2000,2023
+06067,"Sacramento County, California",2000,2023
+06069,"San Benito County, California",2000,2023
+06071,"San Bernardino County, California",2000,2023
+06073,"San Diego County, California",2000,2023
+06075,"San Francisco County, California",2000,2023
+06077,"San Joaquin County, California",2000,2023
+06079,"San Luis Obispo County, California",2000,2023
+06081,"San Mateo County, California",2000,2023
+06083,"Santa Barbara County, California",2000,2023
+06085,"Santa Clara County, California",2000,2023
+06087,"Santa Cruz County, California",2000,2023
+06089,"Shasta County, California",2000,2023
+06091,"Sierra County, California",2000,2023
+06093,"Siskiyou County, California",2000,2023
+06095,"Solano County, California",2000,2023
+06097,"Sonoma County, California",2000,2023
+06099,"Stanislaus County, California",2000,2023
+06101,"Sutter County, California",2000,2023
+06103,"Tehama County, California",2000,2023
+06105,"Trinity County, California",2000,2023
+06107,"Tulare County, California",2000,2023
+06109,"Tuolumne County, California",2000,2023
+06111,"Ventura County, California",2000,2023
+06113,"Yolo County, California",2000,2023
+06115,"Yuba County, California",2000,2023
+08001,"Adams County, Colorado",2000,2023
+08003,"Alamosa County, Colorado",2000,2023
+08005,"Arapahoe County, Colorado",2000,2023
+08007,"Archuleta County, Colorado",2000,2023
+08009,"Baca County, Colorado",2000,2023
+08011,"Bent County, Colorado",2000,2023
+08013,"Boulder County, Colorado",2000,2023
+08014,"Broomfield County, Colorado",2009,2023
+08015,"Chaffee County, Colorado",2000,2023
+08017,"Cheyenne County, Colorado",2000,2023
+08019,"Clear Creek County, Colorado",2000,2023
+08021,"Conejos County, Colorado",2000,2023
+08023,"Costilla County, Colorado",2000,2023
+08025,"Crowley County, Colorado",2000,2023
+08027,"Custer County, Colorado",2000,2023
+08029,"Delta County, Colorado",2000,2023
+08031,"Denver County, Colorado",2000,2023
+08033,"Dolores County, Colorado",2000,2023
+08035,"Douglas County, Colorado",2000,2023
+08037,"Eagle County, Colorado",2000,2023
+08039,"Elbert County, Colorado",2000,2023
+08041,"El Paso County, Colorado",2000,2023
+08043,"Fremont County, Colorado",2000,2023
+08045,"Garfield County, Colorado",2000,2023
+08047,"Gilpin County, Colorado",2000,2023
+08049,"Grand County, Colorado",2000,2023
+08051,"Gunnison County, Colorado",2000,2023
+08053,"Hinsdale County, Colorado",2000,2023
+08055,"Huerfano County, Colorado",2000,2023
+08057,"Jackson County, Colorado",2000,2023
+08059,"Jefferson County, Colorado",2000,2023
+08061,"Kiowa County, Colorado",2000,2023
+08063,"Kit Carson County, Colorado",2000,2023
+08065,"Lake County, Colorado",2000,2023
+08067,"La Plata County, Colorado",2000,2023
+08069,"Larimer County, Colorado",2000,2023
+08071,"Las Animas County, Colorado",2000,2023
+08073,"Lincoln County, Colorado",2000,2023
+08075,"Logan County, Colorado",2000,2023
+08077,"Mesa County, Colorado",2000,2023
+08079,"Mineral County, Colorado",2000,2023
+08081,"Moffat County, Colorado",2000,2023
+08083,"Montezuma County, Colorado",2000,2023
+08085,"Montrose County, Colorado",2000,2023
+08087,"Morgan County, Colorado",2000,2023
+08089,"Otero County, Colorado",2000,2023
+08091,"Ouray County, Colorado",2000,2023
+08093,"Park County, Colorado",2000,2023
+08095,"Phillips County, Colorado",2000,2023
+08097,"Pitkin County, Colorado",2000,2023
+08099,"Prowers County, Colorado",2000,2023
+08101,"Pueblo County, Colorado",2000,2023
+08103,"Rio Blanco County, Colorado",2000,2023
+08105,"Rio Grande County, Colorado",2000,2023
+08107,"Routt County, Colorado",2000,2023
+08109,"Saguache County, Colorado",2000,2023
+08111,"San Juan County, Colorado",2000,2023
+08113,"San Miguel County, Colorado",2000,2023
+08115,"Sedgwick County, Colorado",2000,2023
+08117,"Summit County, Colorado",2000,2023
+08119,"Teller County, Colorado",2000,2023
+08121,"Washington County, Colorado",2000,2023
+08123,"Weld County, Colorado",2000,2023
+08125,"Yuma County, Colorado",2000,2023
+09001,"Fairfield County, Connecticut",2000,2021
+09003,"Hartford County, Connecticut",2000,2021
+09005,"Litchfield County, Connecticut",2000,2021
+09007,"Middlesex County, Connecticut",2000,2021
+09009,"New Haven County, Connecticut",2000,2021
+09011,"New London County, Connecticut",2000,2021
+09013,"Tolland County, Connecticut",2000,2021
+09015,"Windham County, Connecticut",2000,2021
+09110,"Capitol Planning Region, Connecticut",2022,2023
+09120,"Greater Bridgeport Planning Region, Connecticut",2022,2023
+09130,"Lower Connecticut River Valley Planning Region, Connecticut",2022,2023
+09140,"Naugatuck Valley Planning Region, Connecticut",2022,2023
+09150,"Northeastern Connecticut Planning Region, Connecticut",2022,2023
+09160,"Northwest Hills Planning Region, Connecticut",2022,2023
+09170,"South Central Connecticut Planning Region, Connecticut",2022,2023
+09180,"Southeastern Connecticut Planning Region, Connecticut",2022,2023
+09190,"Western Connecticut Planning Region, Connecticut",2022,2023
+10001,"Kent County, Delaware",2000,2023
+10003,"New Castle County, Delaware",2000,2023
+10005,"Sussex County, Delaware",2000,2023
+11001,"District of Columbia, District of Columbia",2000,2023
+12001,"Alachua County, Florida",2000,2023
+12003,"Baker County, Florida",2000,2023
+12005,"Bay County, Florida",2000,2023
+12007,"Bradford County, Florida",2000,2023
+12009,"Brevard County, Florida",2000,2023
+12011,"Broward County, Florida",2000,2023
+12013,"Calhoun County, Florida",2000,2023
+12015,"Charlotte County, Florida",2000,2023
+12017,"Citrus County, Florida",2000,2023
+12019,"Clay County, Florida",2000,2023
+12021,"Collier County, Florida",2000,2023
+12023,"Columbia County, Florida",2000,2023
+12027,"DeSoto County, Florida",2000,2023
+12029,"Dixie County, Florida",2000,2023
+12031,"Duval County, Florida",2000,2023
+12033,"Escambia County, Florida",2000,2023
+12035,"Flagler County, Florida",2000,2023
+12037,"Franklin County, Florida",2000,2023
+12039,"Gadsden County, Florida",2000,2023
+12041,"Gilchrist County, Florida",2000,2023
+12043,"Glades County, Florida",2000,2023
+12045,"Gulf County, Florida",2000,2023
+12047,"Hamilton County, Florida",2000,2023
+12049,"Hardee County, Florida",2000,2023
+12051,"Hendry County, Florida",2000,2023
+12053,"Hernando County, Florida",2000,2023
+12055,"Highlands County, Florida",2000,2023
+12057,"Hillsborough County, Florida",2000,2023
+12059,"Holmes County, Florida",2000,2023
+12061,"Indian River County, Florida",2000,2023
+12063,"Jackson County, Florida",2000,2023
+12065,"Jefferson County, Florida",2000,2023
+12067,"Lafayette County, Florida",2000,2023
+12069,"Lake County, Florida",2000,2023
+12071,"Lee County, Florida",2000,2023
+12073,"Leon County, Florida",2000,2023
+12075,"Levy County, Florida",2000,2023
+12077,"Liberty County, Florida",2000,2023
+12079,"Madison County, Florida",2000,2023
+12081,"Manatee County, Florida",2000,2023
+12083,"Marion County, Florida",2000,2023
+12085,"Martin County, Florida",2000,2023
+12086,"Miami-Dade County, Florida",2000,2023
+12087,"Monroe County, Florida",2000,2023
+12089,"Nassau County, Florida",2000,2023
+12091,"Okaloosa County, Florida",2000,2023
+12093,"Okeechobee County, Florida",2000,2023
+12095,"Orange County, Florida",2000,2023
+12097,"Osceola County, Florida",2000,2023
+12099,"Palm Beach County, Florida",2000,2023
+12101,"Pasco County, Florida",2000,2023
+12103,"Pinellas County, Florida",2000,2023
+12105,"Polk County, Florida",2000,2023
+12107,"Putnam County, Florida",2000,2023
+12109,"St. Johns County, Florida",2000,2023
+12111,"St. Lucie County, Florida",2000,2023
+12113,"Santa Rosa County, Florida",2000,2023
+12115,"Sarasota County, Florida",2000,2023
+12117,"Seminole County, Florida",2000,2023
+12119,"Sumter County, Florida",2000,2023
+12121,"Suwannee County, Florida",2000,2023
+12123,"Taylor County, Florida",2000,2023
+12125,"Union County, Florida",2000,2023
+12127,"Volusia County, Florida",2000,2023
+12129,"Wakulla County, Florida",2000,2023
+12131,"Walton County, Florida",2000,2023
+12133,"Washington County, Florida",2000,2023
+13001,"Appling County, Georgia",2000,2023
+13003,"Atkinson County, Georgia",2000,2023
+13005,"Bacon County, Georgia",2000,2023
+13007,"Baker County, Georgia",2000,2023
+13009,"Baldwin County, Georgia",2000,2023
+13011,"Banks County, Georgia",2000,2023
+13013,"Barrow County, Georgia",2000,2023
+13015,"Bartow County, Georgia",2000,2023
+13017,"Ben Hill County, Georgia",2000,2023
+13019,"Berrien County, Georgia",2000,2023
+13021,"Bibb County, Georgia",2000,2023
+13023,"Bleckley County, Georgia",2000,2023
+13025,"Brantley County, Georgia",2000,2023
+13027,"Brooks County, Georgia",2000,2023
+13029,"Bryan County, Georgia",2000,2023
+13031,"Bulloch County, Georgia",2000,2023
+13033,"Burke County, Georgia",2000,2023
+13035,"Butts County, Georgia",2000,2023
+13037,"Calhoun County, Georgia",2000,2023
+13039,"Camden County, Georgia",2000,2023
+13043,"Candler County, Georgia",2000,2023
+13045,"Carroll County, Georgia",2000,2023
+13047,"Catoosa County, Georgia",2000,2023
+13049,"Charlton County, Georgia",2000,2023
+13051,"Chatham County, Georgia",2000,2023
+13053,"Chattahoochee County, Georgia",2000,2023
+13055,"Chattooga County, Georgia",2000,2023
+13057,"Cherokee County, Georgia",2000,2023
+13059,"Clarke County, Georgia",2000,2023
+13061,"Clay County, Georgia",2000,2023
+13063,"Clayton County, Georgia",2000,2023
+13065,"Clinch County, Georgia",2000,2023
+13067,"Cobb County, Georgia",2000,2023
+13069,"Coffee County, Georgia",2000,2023
+13071,"Colquitt County, Georgia",2000,2023
+13073,"Columbia County, Georgia",2000,2023
+13075,"Cook County, Georgia",2000,2023
+13077,"Coweta County, Georgia",2000,2023
+13079,"Crawford County, Georgia",2000,2023
+13081,"Crisp County, Georgia",2000,2023
+13083,"Dade County, Georgia",2000,2023
+13085,"Dawson County, Georgia",2000,2023
+13087,"Decatur County, Georgia",2000,2023
+13089,"DeKalb County, Georgia",2000,2023
+13091,"Dodge County, Georgia",2000,2023
+13093,"Dooly County, Georgia",2000,2023
+13095,"Dougherty County, Georgia",2000,2023
+13097,"Douglas County, Georgia",2000,2023
+13099,"Early County, Georgia",2000,2023
+13101,"Echols County, Georgia",2000,2023
+13103,"Effingham County, Georgia",2000,2023
+13105,"Elbert County, Georgia",2000,2023
+13107,"Emanuel County, Georgia",2000,2023
+13109,"Evans County, Georgia",2000,2023
+13111,"Fannin County, Georgia",2000,2023
+13113,"Fayette County, Georgia",2000,2023
+13115,"Floyd County, Georgia",2000,2023
+13117,"Forsyth County, Georgia",2000,2023
+13119,"Franklin County, Georgia",2000,2023
+13121,"Fulton County, Georgia",2000,2023
+13123,"Gilmer County, Georgia",2000,2023
+13125,"Glascock County, Georgia",2000,2023
+13127,"Glynn County, Georgia",2000,2023
+13129,"Gordon County, Georgia",2000,2023
+13131,"Grady County, Georgia",2000,2023
+13133,"Greene County, Georgia",2000,2023
+13135,"Gwinnett County, Georgia",2000,2023
+13137,"Habersham County, Georgia",2000,2023
+13139,"Hall County, Georgia",2000,2023
+13141,"Hancock County, Georgia",2000,2023
+13143,"Haralson County, Georgia",2000,2023
+13145,"Harris County, Georgia",2000,2023
+13147,"Hart County, Georgia",2000,2023
+13149,"Heard County, Georgia",2000,2023
+13151,"Henry County, Georgia",2000,2023
+13153,"Houston County, Georgia",2000,2023
+13155,"Irwin County, Georgia",2000,2023
+13157,"Jackson County, Georgia",2000,2023
+13159,"Jasper County, Georgia",2000,2023
+13161,"Jeff Davis County, Georgia",2000,2023
+13163,"Jefferson County, Georgia",2000,2023
+13165,"Jenkins County, Georgia",2000,2023
+13167,"Johnson County, Georgia",2000,2023
+13169,"Jones County, Georgia",2000,2023
+13171,"Lamar County, Georgia",2000,2023
+13173,"Lanier County, Georgia",2000,2023
+13175,"Laurens County, Georgia",2000,2023
+13177,"Lee County, Georgia",2000,2023
+13179,"Liberty County, Georgia",2000,2023
+13181,"Lincoln County, Georgia",2000,2023
+13183,"Long County, Georgia",2000,2023
+13185,"Lowndes County, Georgia",2000,2023
+13187,"Lumpkin County, Georgia",2000,2023
+13189,"McDuffie County, Georgia",2000,2023
+13191,"McIntosh County, Georgia",2000,2023
+13193,"Macon County, Georgia",2000,2023
+13195,"Madison County, Georgia",2000,2023
+13197,"Marion County, Georgia",2000,2023
+13199,"Meriwether County, Georgia",2000,2023
+13201,"Miller County, Georgia",2000,2023
+13205,"Mitchell County, Georgia",2000,2023
+13207,"Monroe County, Georgia",2000,2023
+13209,"Montgomery County, Georgia",2000,2023
+13211,"Morgan County, Georgia",2000,2023
+13213,"Murray County, Georgia",2000,2023
+13215,"Muscogee County, Georgia",2000,2023
+13217,"Newton County, Georgia",2000,2023
+13219,"Oconee County, Georgia",2000,2023
+13221,"Oglethorpe County, Georgia",2000,2023
+13223,"Paulding County, Georgia",2000,2023
+13225,"Peach County, Georgia",2000,2023
+13227,"Pickens County, Georgia",2000,2023
+13229,"Pierce County, Georgia",2000,2023
+13231,"Pike County, Georgia",2000,2023
+13233,"Polk County, Georgia",2000,2023
+13235,"Pulaski County, Georgia",2000,2023
+13237,"Putnam County, Georgia",2000,2023
+13239,"Quitman County, Georgia",2000,2023
+13241,"Rabun County, Georgia",2000,2023
+13243,"Randolph County, Georgia",2000,2023
+13245,"Richmond County, Georgia",2000,2023
+13247,"Rockdale County, Georgia",2000,2023
+13249,"Schley County, Georgia",2000,2023
+13251,"Screven County, Georgia",2000,2023
+13253,"Seminole County, Georgia",2000,2023
+13255,"Spalding County, Georgia",2000,2023
+13257,"Stephens County, Georgia",2000,2023
+13259,"Stewart County, Georgia",2000,2023
+13261,"Sumter County, Georgia",2000,2023
+13263,"Talbot County, Georgia",2000,2023
+13265,"Taliaferro County, Georgia",2000,2023
+13267,"Tattnall County, Georgia",2000,2023
+13269,"Taylor County, Georgia",2000,2023
+13271,"Telfair County, Georgia",2000,2023
+13273,"Terrell County, Georgia",2000,2023
+13275,"Thomas County, Georgia",2000,2023
+13277,"Tift County, Georgia",2000,2023
+13279,"Toombs County, Georgia",2000,2023
+13281,"Towns County, Georgia",2000,2023
+13283,"Treutlen County, Georgia",2000,2023
+13285,"Troup County, Georgia",2000,2023
+13287,"Turner County, Georgia",2000,2023
+13289,"Twiggs County, Georgia",2000,2023
+13291,"Union County, Georgia",2000,2023
+13293,"Upson County, Georgia",2000,2023
+13295,"Walker County, Georgia",2000,2023
+13297,"Walton County, Georgia",2000,2023
+13299,"Ware County, Georgia",2000,2023
+13301,"Warren County, Georgia",2000,2023
+13303,"Washington County, Georgia",2000,2023
+13305,"Wayne County, Georgia",2000,2023
+13307,"Webster County, Georgia",2000,2023
+13309,"Wheeler County, Georgia",2000,2023
+13311,"White County, Georgia",2000,2023
+13313,"Whitfield County, Georgia",2000,2023
+13315,"Wilcox County, Georgia",2000,2023
+13317,"Wilkes County, Georgia",2000,2023
+13319,"Wilkinson County, Georgia",2000,2023
+13321,"Worth County, Georgia",2000,2023
+15001,"Hawaii County, Hawaii",2000,2023
+15003,"Honolulu County, Hawaii",2000,2023
+15005,"Kalawao County, Hawaii",2000,2023
+15007,"Kauai County, Hawaii",2000,2023
+15009,"Maui County, Hawaii",2000,2023
+16001,"Ada County, Idaho",2000,2023
+16003,"Adams County, Idaho",2000,2023
+16005,"Bannock County, Idaho",2000,2023
+16007,"Bear Lake County, Idaho",2000,2023
+16009,"Benewah County, Idaho",2000,2023
+16011,"Bingham County, Idaho",2000,2023
+16013,"Blaine County, Idaho",2000,2023
+16015,"Boise County, Idaho",2000,2023
+16017,"Bonner County, Idaho",2000,2023
+16019,"Bonneville County, Idaho",2000,2023
+16021,"Boundary County, Idaho",2000,2023
+16023,"Butte County, Idaho",2000,2023
+16025,"Camas County, Idaho",2000,2023
+16027,"Canyon County, Idaho",2000,2023
+16029,"Caribou County, Idaho",2000,2023
+16031,"Cassia County, Idaho",2000,2023
+16033,"Clark County, Idaho",2000,2023
+16035,"Clearwater County, Idaho",2000,2023
+16037,"Custer County, Idaho",2000,2023
+16039,"Elmore County, Idaho",2000,2023
+16041,"Franklin County, Idaho",2000,2023
+16043,"Fremont County, Idaho",2000,2023
+16045,"Gem County, Idaho",2000,2023
+16047,"Gooding County, Idaho",2000,2023
+16049,"Idaho County, Idaho",2000,2023
+16051,"Jefferson County, Idaho",2000,2023
+16053,"Jerome County, Idaho",2000,2023
+16055,"Kootenai County, Idaho",2000,2023
+16057,"Latah County, Idaho",2000,2023
+16059,"Lemhi County, Idaho",2000,2023
+16061,"Lewis County, Idaho",2000,2023
+16063,"Lincoln County, Idaho",2000,2023
+16065,"Madison County, Idaho",2000,2023
+16067,"Minidoka County, Idaho",2000,2023
+16069,"Nez Perce County, Idaho",2000,2023
+16071,"Oneida County, Idaho",2000,2023
+16073,"Owyhee County, Idaho",2000,2023
+16075,"Payette County, Idaho",2000,2023
+16077,"Power County, Idaho",2000,2023
+16079,"Shoshone County, Idaho",2000,2023
+16081,"Teton County, Idaho",2000,2023
+16083,"Twin Falls County, Idaho",2000,2023
+16085,"Valley County, Idaho",2000,2023
+16087,"Washington County, Idaho",2000,2023
+17001,"Adams County, Illinois",2000,2023
+17003,"Alexander County, Illinois",2000,2023
+17005,"Bond County, Illinois",2000,2023
+17007,"Boone County, Illinois",2000,2023
+17009,"Brown County, Illinois",2000,2023
+17011,"Bureau County, Illinois",2000,2023
+17013,"Calhoun County, Illinois",2000,2023
+17015,"Carroll County, Illinois",2000,2023
+17017,"Cass County, Illinois",2000,2023
+17019,"Champaign County, Illinois",2000,2023
+17021,"Christian County, Illinois",2000,2023
+17023,"Clark County, Illinois",2000,2023
+17025,"Clay County, Illinois",2000,2023
+17027,"Clinton County, Illinois",2000,2023
+17029,"Coles County, Illinois",2000,2023
+17031,"Cook County, Illinois",2000,2023
+17033,"Crawford County, Illinois",2000,2023
+17035,"Cumberland County, Illinois",2000,2023
+17037,"DeKalb County, Illinois",2000,2023
+17039,"De Witt County, Illinois",2000,2023
+17041,"Douglas County, Illinois",2000,2023
+17043,"DuPage County, Illinois",2000,2023
+17045,"Edgar County, Illinois",2000,2023
+17047,"Edwards County, Illinois",2000,2023
+17049,"Effingham County, Illinois",2000,2023
+17051,"Fayette County, Illinois",2000,2023
+17053,"Ford County, Illinois",2000,2023
+17055,"Franklin County, Illinois",2000,2023
+17057,"Fulton County, Illinois",2000,2023
+17059,"Gallatin County, Illinois",2000,2023
+17061,"Greene County, Illinois",2000,2023
+17063,"Grundy County, Illinois",2000,2023
+17065,"Hamilton County, Illinois",2000,2023
+17067,"Hancock County, Illinois",2000,2023
+17069,"Hardin County, Illinois",2000,2023
+17071,"Henderson County, Illinois",2000,2023
+17073,"Henry County, Illinois",2000,2023
+17075,"Iroquois County, Illinois",2000,2023
+17077,"Jackson County, Illinois",2000,2023
+17079,"Jasper County, Illinois",2000,2023
+17081,"Jefferson County, Illinois",2000,2023
+17083,"Jersey County, Illinois",2000,2023
+17085,"Jo Daviess County, Illinois",2000,2023
+17087,"Johnson County, Illinois",2000,2023
+17089,"Kane County, Illinois",2000,2023
+17091,"Kankakee County, Illinois",2000,2023
+17093,"Kendall County, Illinois",2000,2023
+17095,"Knox County, Illinois",2000,2023
+17097,"Lake County, Illinois",2000,2023
+17099,"LaSalle County, Illinois",2000,2023
+17101,"Lawrence County, Illinois",2000,2023
+17103,"Lee County, Illinois",2000,2023
+17105,"Livingston County, Illinois",2000,2023
+17107,"Logan County, Illinois",2000,2023
+17109,"McDonough County, Illinois",2000,2023
+17111,"McHenry County, Illinois",2000,2023
+17113,"McLean County, Illinois",2000,2023
+17115,"Macon County, Illinois",2000,2023
+17117,"Macoupin County, Illinois",2000,2023
+17119,"Madison County, Illinois",2000,2023
+17121,"Marion County, Illinois",2000,2023
+17123,"Marshall County, Illinois",2000,2023
+17125,"Mason County, Illinois",2000,2023
+17127,"Massac County, Illinois",2000,2023
+17129,"Menard County, Illinois",2000,2023
+17131,"Mercer County, Illinois",2000,2023
+17133,"Monroe County, Illinois",2000,2023
+17135,"Montgomery County, Illinois",2000,2023
+17137,"Morgan County, Illinois",2000,2023
+17139,"Moultrie County, Illinois",2000,2023
+17141,"Ogle County, Illinois",2000,2023
+17143,"Peoria County, Illinois",2000,2023
+17145,"Perry County, Illinois",2000,2023
+17147,"Piatt County, Illinois",2000,2023
+17149,"Pike County, Illinois",2000,2023
+17151,"Pope County, Illinois",2000,2023
+17153,"Pulaski County, Illinois",2000,2023
+17155,"Putnam County, Illinois",2000,2023
+17157,"Randolph County, Illinois",2000,2023
+17159,"Richland County, Illinois",2000,2023
+17161,"Rock Island County, Illinois",2000,2023
+17163,"St. Clair County, Illinois",2000,2023
+17165,"Saline County, Illinois",2000,2023
+17167,"Sangamon County, Illinois",2000,2023
+17169,"Schuyler County, Illinois",2000,2023
+17171,"Scott County, Illinois",2000,2023
+17173,"Shelby County, Illinois",2000,2023
+17175,"Stark County, Illinois",2000,2023
+17177,"Stephenson County, Illinois",2000,2023
+17179,"Tazewell County, Illinois",2000,2023
+17181,"Union County, Illinois",2000,2023
+17183,"Vermilion County, Illinois",2000,2023
+17185,"Wabash County, Illinois",2000,2023
+17187,"Warren County, Illinois",2000,2023
+17189,"Washington County, Illinois",2000,2023
+17191,"Wayne County, Illinois",2000,2023
+17193,"White County, Illinois",2000,2023
+17195,"Whiteside County, Illinois",2000,2023
+17197,"Will County, Illinois",2000,2023
+17199,"Williamson County, Illinois",2000,2023
+17201,"Winnebago County, Illinois",2000,2023
+17203,"Woodford County, Illinois",2000,2023
+18001,"Adams County, Indiana",2000,2023
+18003,"Allen County, Indiana",2000,2023
+18005,"Bartholomew County, Indiana",2000,2023
+18007,"Benton County, Indiana",2000,2023
+18009,"Blackford County, Indiana",2000,2023
+18011,"Boone County, Indiana",2000,2023
+18013,"Brown County, Indiana",2000,2023
+18015,"Carroll County, Indiana",2000,2023
+18017,"Cass County, Indiana",2000,2023
+18019,"Clark County, Indiana",2000,2023
+18021,"Clay County, Indiana",2000,2023
+18023,"Clinton County, Indiana",2000,2023
+18025,"Crawford County, Indiana",2000,2023
+18027,"Daviess County, Indiana",2000,2023
+18029,"Dearborn County, Indiana",2000,2023
+18031,"Decatur County, Indiana",2000,2023
+18033,"DeKalb County, Indiana",2000,2023
+18035,"Delaware County, Indiana",2000,2023
+18037,"Dubois County, Indiana",2000,2023
+18039,"Elkhart County, Indiana",2000,2023
+18041,"Fayette County, Indiana",2000,2023
+18043,"Floyd County, Indiana",2000,2023
+18045,"Fountain County, Indiana",2000,2023
+18047,"Franklin County, Indiana",2000,2023
+18049,"Fulton County, Indiana",2000,2023
+18051,"Gibson County, Indiana",2000,2023
+18053,"Grant County, Indiana",2000,2023
+18055,"Greene County, Indiana",2000,2023
+18057,"Hamilton County, Indiana",2000,2023
+18059,"Hancock County, Indiana",2000,2023
+18061,"Harrison County, Indiana",2000,2023
+18063,"Hendricks County, Indiana",2000,2023
+18065,"Henry County, Indiana",2000,2023
+18067,"Howard County, Indiana",2000,2023
+18069,"Huntington County, Indiana",2000,2023
+18071,"Jackson County, Indiana",2000,2023
+18073,"Jasper County, Indiana",2000,2023
+18075,"Jay County, Indiana",2000,2023
+18077,"Jefferson County, Indiana",2000,2023
+18079,"Jennings County, Indiana",2000,2023
+18081,"Johnson County, Indiana",2000,2023
+18083,"Knox County, Indiana",2000,2023
+18085,"Kosciusko County, Indiana",2000,2023
+18087,"LaGrange County, Indiana",2000,2023
+18089,"Lake County, Indiana",2000,2023
+18091,"LaPorte County, Indiana",2000,2023
+18093,"Lawrence County, Indiana",2000,2023
+18095,"Madison County, Indiana",2000,2023
+18097,"Marion County, Indiana",2000,2023
+18099,"Marshall County, Indiana",2000,2023
+18101,"Martin County, Indiana",2000,2023
+18103,"Miami County, Indiana",2000,2023
+18105,"Monroe County, Indiana",2000,2023
+18107,"Montgomery County, Indiana",2000,2023
+18109,"Morgan County, Indiana",2000,2023
+18111,"Newton County, Indiana",2000,2023
+18113,"Noble County, Indiana",2000,2023
+18115,"Ohio County, Indiana",2000,2023
+18117,"Orange County, Indiana",2000,2023
+18119,"Owen County, Indiana",2000,2023
+18121,"Parke County, Indiana",2000,2023
+18123,"Perry County, Indiana",2000,2023
+18125,"Pike County, Indiana",2000,2023
+18127,"Porter County, Indiana",2000,2023
+18129,"Posey County, Indiana",2000,2023
+18131,"Pulaski County, Indiana",2000,2023
+18133,"Putnam County, Indiana",2000,2023
+18135,"Randolph County, Indiana",2000,2023
+18137,"Ripley County, Indiana",2000,2023
+18139,"Rush County, Indiana",2000,2023
+18141,"St. Joseph County, Indiana",2000,2023
+18143,"Scott County, Indiana",2000,2023
+18145,"Shelby County, Indiana",2000,2023
+18147,"Spencer County, Indiana",2000,2023
+18149,"Starke County, Indiana",2000,2023
+18151,"Steuben County, Indiana",2000,2023
+18153,"Sullivan County, Indiana",2000,2023
+18155,"Switzerland County, Indiana",2000,2023
+18157,"Tippecanoe County, Indiana",2000,2023
+18159,"Tipton County, Indiana",2000,2023
+18161,"Union County, Indiana",2000,2023
+18163,"Vanderburgh County, Indiana",2000,2023
+18165,"Vermillion County, Indiana",2000,2023
+18167,"Vigo County, Indiana",2000,2023
+18169,"Wabash County, Indiana",2000,2023
+18171,"Warren County, Indiana",2000,2023
+18173,"Warrick County, Indiana",2000,2023
+18175,"Washington County, Indiana",2000,2023
+18177,"Wayne County, Indiana",2000,2023
+18179,"Wells County, Indiana",2000,2023
+18181,"White County, Indiana",2000,2023
+18183,"Whitley County, Indiana",2000,2023
+19001,"Adair County, Iowa",2000,2023
+19003,"Adams County, Iowa",2000,2023
+19005,"Allamakee County, Iowa",2000,2023
+19007,"Appanoose County, Iowa",2000,2023
+19009,"Audubon County, Iowa",2000,2023
+19011,"Benton County, Iowa",2000,2023
+19013,"Black Hawk County, Iowa",2000,2023
+19015,"Boone County, Iowa",2000,2023
+19017,"Bremer County, Iowa",2000,2023
+19019,"Buchanan County, Iowa",2000,2023
+19021,"Buena Vista County, Iowa",2000,2023
+19023,"Butler County, Iowa",2000,2023
+19025,"Calhoun County, Iowa",2000,2023
+19027,"Carroll County, Iowa",2000,2023
+19029,"Cass County, Iowa",2000,2023
+19031,"Cedar County, Iowa",2000,2023
+19033,"Cerro Gordo County, Iowa",2000,2023
+19035,"Cherokee County, Iowa",2000,2023
+19037,"Chickasaw County, Iowa",2000,2023
+19039,"Clarke County, Iowa",2000,2023
+19041,"Clay County, Iowa",2000,2023
+19043,"Clayton County, Iowa",2000,2023
+19045,"Clinton County, Iowa",2000,2023
+19047,"Crawford County, Iowa",2000,2023
+19049,"Dallas County, Iowa",2000,2023
+19051,"Davis County, Iowa",2000,2023
+19053,"Decatur County, Iowa",2000,2023
+19055,"Delaware County, Iowa",2000,2023
+19057,"Des Moines County, Iowa",2000,2023
+19059,"Dickinson County, Iowa",2000,2023
+19061,"Dubuque County, Iowa",2000,2023
+19063,"Emmet County, Iowa",2000,2023
+19065,"Fayette County, Iowa",2000,2023
+19067,"Floyd County, Iowa",2000,2023
+19069,"Franklin County, Iowa",2000,2023
+19071,"Fremont County, Iowa",2000,2023
+19073,"Greene County, Iowa",2000,2023
+19075,"Grundy County, Iowa",2000,2023
+19077,"Guthrie County, Iowa",2000,2023
+19079,"Hamilton County, Iowa",2000,2023
+19081,"Hancock County, Iowa",2000,2023
+19083,"Hardin County, Iowa",2000,2023
+19085,"Harrison County, Iowa",2000,2023
+19087,"Henry County, Iowa",2000,2023
+19089,"Howard County, Iowa",2000,2023
+19091,"Humboldt County, Iowa",2000,2023
+19093,"Ida County, Iowa",2000,2023
+19095,"Iowa County, Iowa",2000,2023
+19097,"Jackson County, Iowa",2000,2023
+19099,"Jasper County, Iowa",2000,2023
+19101,"Jefferson County, Iowa",2000,2023
+19103,"Johnson County, Iowa",2000,2023
+19105,"Jones County, Iowa",2000,2023
+19107,"Keokuk County, Iowa",2000,2023
+19109,"Kossuth County, Iowa",2000,2023
+19111,"Lee County, Iowa",2000,2023
+19113,"Linn County, Iowa",2000,2023
+19115,"Louisa County, Iowa",2000,2023
+19117,"Lucas County, Iowa",2000,2023
+19119,"Lyon County, Iowa",2000,2023
+19121,"Madison County, Iowa",2000,2023
+19123,"Mahaska County, Iowa",2000,2023
+19125,"Marion County, Iowa",2000,2023
+19127,"Marshall County, Iowa",2000,2023
+19129,"Mills County, Iowa",2000,2023
+19131,"Mitchell County, Iowa",2000,2023
+19133,"Monona County, Iowa",2000,2023
+19135,"Monroe County, Iowa",2000,2023
+19137,"Montgomery County, Iowa",2000,2023
+19139,"Muscatine County, Iowa",2000,2023
+19141,"O'Brien County, Iowa",2000,2023
+19143,"Osceola County, Iowa",2000,2023
+19145,"Page County, Iowa",2000,2023
+19147,"Palo Alto County, Iowa",2000,2023
+19149,"Plymouth County, Iowa",2000,2023
+19151,"Pocahontas County, Iowa",2000,2023
+19153,"Polk County, Iowa",2000,2023
+19155,"Pottawattamie County, Iowa",2000,2023
+19157,"Poweshiek County, Iowa",2000,2023
+19159,"Ringgold County, Iowa",2000,2023
+19161,"Sac County, Iowa",2000,2023
+19163,"Scott County, Iowa",2000,2023
+19165,"Shelby County, Iowa",2000,2023
+19167,"Sioux County, Iowa",2000,2023
+19169,"Story County, Iowa",2000,2023
+19171,"Tama County, Iowa",2000,2023
+19173,"Taylor County, Iowa",2000,2023
+19175,"Union County, Iowa",2000,2023
+19177,"Van Buren County, Iowa",2000,2023
+19179,"Wapello County, Iowa",2000,2023
+19181,"Warren County, Iowa",2000,2023
+19183,"Washington County, Iowa",2000,2023
+19185,"Wayne County, Iowa",2000,2023
+19187,"Webster County, Iowa",2000,2023
+19189,"Winnebago County, Iowa",2000,2023
+19191,"Winneshiek County, Iowa",2000,2023
+19193,"Woodbury County, Iowa",2000,2023
+19195,"Worth County, Iowa",2000,2023
+19197,"Wright County, Iowa",2000,2023
+20001,"Allen County, Kansas",2000,2023
+20003,"Anderson County, Kansas",2000,2023
+20005,"Atchison County, Kansas",2000,2023
+20007,"Barber County, Kansas",2000,2023
+20009,"Barton County, Kansas",2000,2023
+20011,"Bourbon County, Kansas",2000,2023
+20013,"Brown County, Kansas",2000,2023
+20015,"Butler County, Kansas",2000,2023
+20017,"Chase County, Kansas",2000,2023
+20019,"Chautauqua County, Kansas",2000,2023
+20021,"Cherokee County, Kansas",2000,2023
+20023,"Cheyenne County, Kansas",2000,2023
+20025,"Clark County, Kansas",2000,2023
+20027,"Clay County, Kansas",2000,2023
+20029,"Cloud County, Kansas",2000,2023
+20031,"Coffey County, Kansas",2000,2023
+20033,"Comanche County, Kansas",2000,2023
+20035,"Cowley County, Kansas",2000,2023
+20037,"Crawford County, Kansas",2000,2023
+20039,"Decatur County, Kansas",2000,2023
+20041,"Dickinson County, Kansas",2000,2023
+20043,"Doniphan County, Kansas",2000,2023
+20045,"Douglas County, Kansas",2000,2023
+20047,"Edwards County, Kansas",2000,2023
+20049,"Elk County, Kansas",2000,2023
+20051,"Ellis County, Kansas",2000,2023
+20053,"Ellsworth County, Kansas",2000,2023
+20055,"Finney County, Kansas",2000,2023
+20057,"Ford County, Kansas",2000,2023
+20059,"Franklin County, Kansas",2000,2023
+20061,"Geary County, Kansas",2000,2023
+20063,"Gove County, Kansas",2000,2023
+20065,"Graham County, Kansas",2000,2023
+20067,"Grant County, Kansas",2000,2023
+20069,"Gray County, Kansas",2000,2023
+20071,"Greeley County, Kansas",2000,2023
+20073,"Greenwood County, Kansas",2000,2023
+20075,"Hamilton County, Kansas",2000,2023
+20077,"Harper County, Kansas",2000,2023
+20079,"Harvey County, Kansas",2000,2023
+20081,"Haskell County, Kansas",2000,2023
+20083,"Hodgeman County, Kansas",2000,2023
+20085,"Jackson County, Kansas",2000,2023
+20087,"Jefferson County, Kansas",2000,2023
+20089,"Jewell County, Kansas",2000,2023
+20091,"Johnson County, Kansas",2000,2023
+20093,"Kearny County, Kansas",2000,2023
+20095,"Kingman County, Kansas",2000,2023
+20097,"Kiowa County, Kansas",2000,2023
+20099,"Labette County, Kansas",2000,2023
+20101,"Lane County, Kansas",2000,2023
+20103,"Leavenworth County, Kansas",2000,2023
+20105,"Lincoln County, Kansas",2000,2023
+20107,"Linn County, Kansas",2000,2023
+20109,"Logan County, Kansas",2000,2023
+20111,"Lyon County, Kansas",2000,2023
+20113,"McPherson County, Kansas",2000,2023
+20115,"Marion County, Kansas",2000,2023
+20117,"Marshall County, Kansas",2000,2023
+20119,"Meade County, Kansas",2000,2023
+20121,"Miami County, Kansas",2000,2023
+20123,"Mitchell County, Kansas",2000,2023
+20125,"Montgomery County, Kansas",2000,2023
+20127,"Morris County, Kansas",2000,2023
+20129,"Morton County, Kansas",2000,2023
+20131,"Nemaha County, Kansas",2000,2023
+20133,"Neosho County, Kansas",2000,2023
+20135,"Ness County, Kansas",2000,2023
+20137,"Norton County, Kansas",2000,2023
+20139,"Osage County, Kansas",2000,2023
+20141,"Osborne County, Kansas",2000,2023
+20143,"Ottawa County, Kansas",2000,2023
+20145,"Pawnee County, Kansas",2000,2023
+20147,"Phillips County, Kansas",2000,2023
+20149,"Pottawatomie County, Kansas",2000,2023
+20151,"Pratt County, Kansas",2000,2023
+20153,"Rawlins County, Kansas",2000,2023
+20155,"Reno County, Kansas",2000,2023
+20157,"Republic County, Kansas",2000,2023
+20159,"Rice County, Kansas",2000,2023
+20161,"Riley County, Kansas",2000,2023
+20163,"Rooks County, Kansas",2000,2023
+20165,"Rush County, Kansas",2000,2023
+20167,"Russell County, Kansas",2000,2023
+20169,"Saline County, Kansas",2000,2023
+20171,"Scott County, Kansas",2000,2023
+20173,"Sedgwick County, Kansas",2000,2023
+20175,"Seward County, Kansas",2000,2023
+20177,"Shawnee County, Kansas",2000,2023
+20179,"Sheridan County, Kansas",2000,2023
+20181,"Sherman County, Kansas",2000,2023
+20183,"Smith County, Kansas",2000,2023
+20185,"Stafford County, Kansas",2000,2023
+20187,"Stanton County, Kansas",2000,2023
+20189,"Stevens County, Kansas",2000,2023
+20191,"Sumner County, Kansas",2000,2023
+20193,"Thomas County, Kansas",2000,2023
+20195,"Trego County, Kansas",2000,2023
+20197,"Wabaunsee County, Kansas",2000,2023
+20199,"Wallace County, Kansas",2000,2023
+20201,"Washington County, Kansas",2000,2023
+20203,"Wichita County, Kansas",2000,2023
+20205,"Wilson County, Kansas",2000,2023
+20207,"Woodson County, Kansas",2000,2023
+20209,"Wyandotte County, Kansas",2000,2023
+21001,"Adair County, Kentucky",2000,2023
+21003,"Allen County, Kentucky",2000,2023
+21005,"Anderson County, Kentucky",2000,2023
+21007,"Ballard County, Kentucky",2000,2023
+21009,"Barren County, Kentucky",2000,2023
+21011,"Bath County, Kentucky",2000,2023
+21013,"Bell County, Kentucky",2000,2023
+21015,"Boone County, Kentucky",2000,2023
+21017,"Bourbon County, Kentucky",2000,2023
+21019,"Boyd County, Kentucky",2000,2023
+21021,"Boyle County, Kentucky",2000,2023
+21023,"Bracken County, Kentucky",2000,2023
+21025,"Breathitt County, Kentucky",2000,2023
+21027,"Breckinridge County, Kentucky",2000,2023
+21029,"Bullitt County, Kentucky",2000,2023
+21031,"Butler County, Kentucky",2000,2023
+21033,"Caldwell County, Kentucky",2000,2023
+21035,"Calloway County, Kentucky",2000,2023
+21037,"Campbell County, Kentucky",2000,2023
+21039,"Carlisle County, Kentucky",2000,2023
+21041,"Carroll County, Kentucky",2000,2023
+21043,"Carter County, Kentucky",2000,2023
+21045,"Casey County, Kentucky",2000,2023
+21047,"Christian County, Kentucky",2000,2023
+21049,"Clark County, Kentucky",2000,2023
+21051,"Clay County, Kentucky",2000,2023
+21053,"Clinton County, Kentucky",2000,2023
+21055,"Crittenden County, Kentucky",2000,2023
+21057,"Cumberland County, Kentucky",2000,2023
+21059,"Daviess County, Kentucky",2000,2023
+21061,"Edmonson County, Kentucky",2000,2023
+21063,"Elliott County, Kentucky",2000,2023
+21065,"Estill County, Kentucky",2000,2023
+21067,"Fayette County, Kentucky",2000,2023
+21069,"Fleming County, Kentucky",2000,2023
+21071,"Floyd County, Kentucky",2000,2023
+21073,"Franklin County, Kentucky",2000,2023
+21075,"Fulton County, Kentucky",2000,2023
+21077,"Gallatin County, Kentucky",2000,2023
+21079,"Garrard County, Kentucky",2000,2023
+21081,"Grant County, Kentucky",2000,2023
+21083,"Graves County, Kentucky",2000,2023
+21085,"Grayson County, Kentucky",2000,2023
+21087,"Green County, Kentucky",2000,2023
+21089,"Greenup County, Kentucky",2000,2023
+21091,"Hancock County, Kentucky",2000,2023
+21093,"Hardin County, Kentucky",2000,2023
+21095,"Harlan County, Kentucky",2000,2023
+21097,"Harrison County, Kentucky",2000,2023
+21099,"Hart County, Kentucky",2000,2023
+21101,"Henderson County, Kentucky",2000,2023
+21103,"Henry County, Kentucky",2000,2023
+21105,"Hickman County, Kentucky",2000,2023
+21107,"Hopkins County, Kentucky",2000,2023
+21109,"Jackson County, Kentucky",2000,2023
+21111,"Jefferson County, Kentucky",2000,2023
+21113,"Jessamine County, Kentucky",2000,2023
+21115,"Johnson County, Kentucky",2000,2023
+21117,"Kenton County, Kentucky",2000,2023
+21119,"Knott County, Kentucky",2000,2023
+21121,"Knox County, Kentucky",2000,2023
+21123,"Larue County, Kentucky",2000,2023
+21125,"Laurel County, Kentucky",2000,2023
+21127,"Lawrence County, Kentucky",2000,2023
+21129,"Lee County, Kentucky",2000,2023
+21131,"Leslie County, Kentucky",2000,2023
+21133,"Letcher County, Kentucky",2000,2023
+21135,"Lewis County, Kentucky",2000,2023
+21137,"Lincoln County, Kentucky",2000,2023
+21139,"Livingston County, Kentucky",2000,2023
+21141,"Logan County, Kentucky",2000,2023
+21143,"Lyon County, Kentucky",2000,2023
+21145,"McCracken County, Kentucky",2000,2023
+21147,"McCreary County, Kentucky",2000,2023
+21149,"McLean County, Kentucky",2000,2023
+21151,"Madison County, Kentucky",2000,2023
+21153,"Magoffin County, Kentucky",2000,2023
+21155,"Marion County, Kentucky",2000,2023
+21157,"Marshall County, Kentucky",2000,2023
+21159,"Martin County, Kentucky",2000,2023
+21161,"Mason County, Kentucky",2000,2023
+21163,"Meade County, Kentucky",2000,2023
+21165,"Menifee County, Kentucky",2000,2023
+21167,"Mercer County, Kentucky",2000,2023
+21169,"Metcalfe County, Kentucky",2000,2023
+21171,"Monroe County, Kentucky",2000,2023
+21173,"Montgomery County, Kentucky",2000,2023
+21175,"Morgan County, Kentucky",2000,2023
+21177,"Muhlenberg County, Kentucky",2000,2023
+21179,"Nelson County, Kentucky",2000,2023
+21181,"Nicholas County, Kentucky",2000,2023
+21183,"Ohio County, Kentucky",2000,2023
+21185,"Oldham County, Kentucky",2000,2023
+21187,"Owen County, Kentucky",2000,2023
+21189,"Owsley County, Kentucky",2000,2023
+21191,"Pendleton County, Kentucky",2000,2023
+21193,"Perry County, Kentucky",2000,2023
+21195,"Pike County, Kentucky",2000,2023
+21197,"Powell County, Kentucky",2000,2023
+21199,"Pulaski County, Kentucky",2000,2023
+21201,"Robertson County, Kentucky",2000,2023
+21203,"Rockcastle County, Kentucky",2000,2023
+21205,"Rowan County, Kentucky",2000,2023
+21207,"Russell County, Kentucky",2000,2023
+21209,"Scott County, Kentucky",2000,2023
+21211,"Shelby County, Kentucky",2000,2023
+21213,"Simpson County, Kentucky",2000,2023
+21215,"Spencer County, Kentucky",2000,2023
+21217,"Taylor County, Kentucky",2000,2023
+21219,"Todd County, Kentucky",2000,2023
+21221,"Trigg County, Kentucky",2000,2023
+21223,"Trimble County, Kentucky",2000,2023
+21225,"Union County, Kentucky",2000,2023
+21227,"Warren County, Kentucky",2000,2023
+21229,"Washington County, Kentucky",2000,2023
+21231,"Wayne County, Kentucky",2000,2023
+21233,"Webster County, Kentucky",2000,2023
+21235,"Whitley County, Kentucky",2000,2023
+21237,"Wolfe County, Kentucky",2000,2023
+21239,"Woodford County, Kentucky",2000,2023
+22001,"Acadia Parish, Louisiana",2000,2023
+22003,"Allen Parish, Louisiana",2000,2023
+22005,"Ascension Parish, Louisiana",2000,2023
+22007,"Assumption Parish, Louisiana",2000,2023
+22009,"Avoyelles Parish, Louisiana",2000,2023
+22011,"Beauregard Parish, Louisiana",2000,2023
+22013,"Bienville Parish, Louisiana",2000,2023
+22015,"Bossier Parish, Louisiana",2000,2023
+22017,"Caddo Parish, Louisiana",2000,2023
+22019,"Calcasieu Parish, Louisiana",2000,2023
+22021,"Caldwell Parish, Louisiana",2000,2023
+22023,"Cameron Parish, Louisiana",2000,2023
+22025,"Catahoula Parish, Louisiana",2000,2023
+22027,"Claiborne Parish, Louisiana",2000,2023
+22029,"Concordia Parish, Louisiana",2000,2023
+22031,"De Soto Parish, Louisiana",2000,2023
+22033,"East Baton Rouge Parish, Louisiana",2000,2023
+22035,"East Carroll Parish, Louisiana",2000,2023
+22037,"East Feliciana Parish, Louisiana",2000,2023
+22039,"Evangeline Parish, Louisiana",2000,2023
+22041,"Franklin Parish, Louisiana",2000,2023
+22043,"Grant Parish, Louisiana",2000,2023
+22045,"Iberia Parish, Louisiana",2000,2023
+22047,"Iberville Parish, Louisiana",2000,2023
+22049,"Jackson Parish, Louisiana",2000,2023
+22051,"Jefferson Parish, Louisiana",2000,2023
+22053,"Jefferson Davis Parish, Louisiana",2000,2023
+22055,"Lafayette Parish, Louisiana",2000,2023
+22057,"Lafourche Parish, Louisiana",2000,2023
+22059,"LaSalle Parish, Louisiana",2000,2023
+22061,"Lincoln Parish, Louisiana",2000,2023
+22063,"Livingston Parish, Louisiana",2000,2023
+22065,"Madison Parish, Louisiana",2000,2023
+22067,"Morehouse Parish, Louisiana",2000,2023
+22069,"Natchitoches Parish, Louisiana",2000,2023
+22071,"Orleans Parish, Louisiana",2000,2023
+22073,"Ouachita Parish, Louisiana",2000,2023
+22075,"Plaquemines Parish, Louisiana",2000,2023
+22077,"Pointe Coupee Parish, Louisiana",2000,2023
+22079,"Rapides Parish, Louisiana",2000,2023
+22081,"Red River Parish, Louisiana",2000,2023
+22083,"Richland Parish, Louisiana",2000,2023
+22085,"Sabine Parish, Louisiana",2000,2023
+22087,"St. Bernard Parish, Louisiana",2000,2023
+22089,"St. Charles Parish, Louisiana",2000,2023
+22091,"St. Helena Parish, Louisiana",2000,2023
+22093,"St. James Parish, Louisiana",2000,2023
+22095,"St. John the Baptist Parish, Louisiana",2000,2023
+22097,"St. Landry Parish, Louisiana",2000,2023
+22099,"St. Martin Parish, Louisiana",2000,2023
+22101,"St. Mary Parish, Louisiana",2000,2023
+22103,"St. Tammany Parish, Louisiana",2000,2023
+22105,"Tangipahoa Parish, Louisiana",2000,2023
+22107,"Tensas Parish, Louisiana",2000,2023
+22109,"Terrebonne Parish, Louisiana",2000,2023
+22111,"Union Parish, Louisiana",2000,2023
+22113,"Vermilion Parish, Louisiana",2000,2023
+22115,"Vernon Parish, Louisiana",2000,2023
+22117,"Washington Parish, Louisiana",2000,2023
+22119,"Webster Parish, Louisiana",2000,2023
+22121,"West Baton Rouge Parish, Louisiana",2000,2023
+22123,"West Carroll Parish, Louisiana",2000,2023
+22125,"West Feliciana Parish, Louisiana",2000,2023
+22127,"Winn Parish, Louisiana",2000,2023
+23001,"Androscoggin County, Maine",2000,2023
+23003,"Aroostook County, Maine",2000,2023
+23005,"Cumberland County, Maine",2000,2023
+23007,"Franklin County, Maine",2000,2023
+23009,"Hancock County, Maine",2000,2023
+23011,"Kennebec County, Maine",2000,2023
+23013,"Knox County, Maine",2000,2023
+23015,"Lincoln County, Maine",2000,2023
+23017,"Oxford County, Maine",2000,2023
+23019,"Penobscot County, Maine",2000,2023
+23021,"Piscataquis County, Maine",2000,2023
+23023,"Sagadahoc County, Maine",2000,2023
+23025,"Somerset County, Maine",2000,2023
+23027,"Waldo County, Maine",2000,2023
+23029,"Washington County, Maine",2000,2023
+23031,"York County, Maine",2000,2023
+24001,"Allegany County, Maryland",2000,2023
+24003,"Anne Arundel County, Maryland",2000,2023
+24005,"Baltimore County, Maryland",2000,2023
+24009,"Calvert County, Maryland",2000,2023
+24011,"Caroline County, Maryland",2000,2023
+24013,"Carroll County, Maryland",2000,2023
+24015,"Cecil County, Maryland",2000,2023
+24017,"Charles County, Maryland",2000,2023
+24019,"Dorchester County, Maryland",2000,2023
+24021,"Frederick County, Maryland",2000,2023
+24023,"Garrett County, Maryland",2000,2023
+24025,"Harford County, Maryland",2000,2023
+24027,"Howard County, Maryland",2000,2023
+24029,"Kent County, Maryland",2000,2023
+24031,"Montgomery County, Maryland",2000,2023
+24033,"Prince George's County, Maryland",2000,2023
+24035,"Queen Anne's County, Maryland",2000,2023
+24037,"St. Mary's County, Maryland",2000,2023
+24039,"Somerset County, Maryland",2000,2023
+24041,"Talbot County, Maryland",2000,2023
+24043,"Washington County, Maryland",2000,2023
+24045,"Wicomico County, Maryland",2000,2023
+24047,"Worcester County, Maryland",2000,2023
+24510,"Baltimore city, Maryland",2000,2023
+25001,"Barnstable County, Massachusetts",2000,2023
+25003,"Berkshire County, Massachusetts",2000,2023
+25005,"Bristol County, Massachusetts",2000,2023
+25007,"Dukes County, Massachusetts",2000,2023
+25009,"Essex County, Massachusetts",2000,2023
+25011,"Franklin County, Massachusetts",2000,2023
+25013,"Hampden County, Massachusetts",2000,2023
+25015,"Hampshire County, Massachusetts",2000,2023
+25017,"Middlesex County, Massachusetts",2000,2023
+25019,"Nantucket County, Massachusetts",2000,2023
+25021,"Norfolk County, Massachusetts",2000,2023
+25023,"Plymouth County, Massachusetts",2000,2023
+25025,"Suffolk County, Massachusetts",2000,2023
+25027,"Worcester County, Massachusetts",2000,2023
+26001,"Alcona County, Michigan",2000,2023
+26003,"Alger County, Michigan",2000,2023
+26005,"Allegan County, Michigan",2000,2023
+26007,"Alpena County, Michigan",2000,2023
+26009,"Antrim County, Michigan",2000,2023
+26011,"Arenac County, Michigan",2000,2023
+26013,"Baraga County, Michigan",2000,2023
+26015,"Barry County, Michigan",2000,2023
+26017,"Bay County, Michigan",2000,2023
+26019,"Benzie County, Michigan",2000,2023
+26021,"Berrien County, Michigan",2000,2023
+26023,"Branch County, Michigan",2000,2023
+26025,"Calhoun County, Michigan",2000,2023
+26027,"Cass County, Michigan",2000,2023
+26029,"Charlevoix County, Michigan",2000,2023
+26031,"Cheboygan County, Michigan",2000,2023
+26033,"Chippewa County, Michigan",2000,2023
+26035,"Clare County, Michigan",2000,2023
+26037,"Clinton County, Michigan",2000,2023
+26039,"Crawford County, Michigan",2000,2023
+26041,"Delta County, Michigan",2000,2023
+26043,"Dickinson County, Michigan",2000,2023
+26045,"Eaton County, Michigan",2000,2023
+26047,"Emmet County, Michigan",2000,2023
+26049,"Genesee County, Michigan",2000,2023
+26051,"Gladwin County, Michigan",2000,2023
+26053,"Gogebic County, Michigan",2000,2023
+26055,"Grand Traverse County, Michigan",2000,2023
+26057,"Gratiot County, Michigan",2000,2023
+26059,"Hillsdale County, Michigan",2000,2023
+26061,"Houghton County, Michigan",2000,2023
+26063,"Huron County, Michigan",2000,2023
+26065,"Ingham County, Michigan",2000,2023
+26067,"Ionia County, Michigan",2000,2023
+26069,"Iosco County, Michigan",2000,2023
+26071,"Iron County, Michigan",2000,2023
+26073,"Isabella County, Michigan",2000,2023
+26075,"Jackson County, Michigan",2000,2023
+26077,"Kalamazoo County, Michigan",2000,2023
+26079,"Kalkaska County, Michigan",2000,2023
+26081,"Kent County, Michigan",2000,2023
+26083,"Keweenaw County, Michigan",2000,2023
+26085,"Lake County, Michigan",2000,2023
+26087,"Lapeer County, Michigan",2000,2023
+26089,"Leelanau County, Michigan",2000,2023
+26091,"Lenawee County, Michigan",2000,2023
+26093,"Livingston County, Michigan",2000,2023
+26095,"Luce County, Michigan",2000,2023
+26097,"Mackinac County, Michigan",2000,2023
+26099,"Macomb County, Michigan",2000,2023
+26101,"Manistee County, Michigan",2000,2023
+26103,"Marquette County, Michigan",2000,2023
+26105,"Mason County, Michigan",2000,2023
+26107,"Mecosta County, Michigan",2000,2023
+26109,"Menominee County, Michigan",2000,2023
+26111,"Midland County, Michigan",2000,2023
+26113,"Missaukee County, Michigan",2000,2023
+26115,"Monroe County, Michigan",2000,2023
+26117,"Montcalm County, Michigan",2000,2023
+26119,"Montmorency County, Michigan",2000,2023
+26121,"Muskegon County, Michigan",2000,2023
+26123,"Newaygo County, Michigan",2000,2023
+26125,"Oakland County, Michigan",2000,2023
+26127,"Oceana County, Michigan",2000,2023
+26129,"Ogemaw County, Michigan",2000,2023
+26131,"Ontonagon County, Michigan",2000,2023
+26133,"Osceola County, Michigan",2000,2023
+26135,"Oscoda County, Michigan",2000,2023
+26137,"Otsego County, Michigan",2000,2023
+26139,"Ottawa County, Michigan",2000,2023
+26141,"Presque Isle County, Michigan",2000,2023
+26143,"Roscommon County, Michigan",2000,2023
+26145,"Saginaw County, Michigan",2000,2023
+26147,"St. Clair County, Michigan",2000,2023
+26149,"St. Joseph County, Michigan",2000,2023
+26151,"Sanilac County, Michigan",2000,2023
+26153,"Schoolcraft County, Michigan",2000,2023
+26155,"Shiawassee County, Michigan",2000,2023
+26157,"Tuscola County, Michigan",2000,2023
+26159,"Van Buren County, Michigan",2000,2023
+26161,"Washtenaw County, Michigan",2000,2023
+26163,"Wayne County, Michigan",2000,2023
+26165,"Wexford County, Michigan",2000,2023
+27001,"Aitkin County, Minnesota",2000,2023
+27003,"Anoka County, Minnesota",2000,2023
+27005,"Becker County, Minnesota",2000,2023
+27007,"Beltrami County, Minnesota",2000,2023
+27009,"Benton County, Minnesota",2000,2023
+27011,"Big Stone County, Minnesota",2000,2023
+27013,"Blue Earth County, Minnesota",2000,2023
+27015,"Brown County, Minnesota",2000,2023
+27017,"Carlton County, Minnesota",2000,2023
+27019,"Carver County, Minnesota",2000,2023
+27021,"Cass County, Minnesota",2000,2023
+27023,"Chippewa County, Minnesota",2000,2023
+27025,"Chisago County, Minnesota",2000,2023
+27027,"Clay County, Minnesota",2000,2023
+27029,"Clearwater County, Minnesota",2000,2023
+27031,"Cook County, Minnesota",2000,2023
+27033,"Cottonwood County, Minnesota",2000,2023
+27035,"Crow Wing County, Minnesota",2000,2023
+27037,"Dakota County, Minnesota",2000,2023
+27039,"Dodge County, Minnesota",2000,2023
+27041,"Douglas County, Minnesota",2000,2023
+27043,"Faribault County, Minnesota",2000,2023
+27045,"Fillmore County, Minnesota",2000,2023
+27047,"Freeborn County, Minnesota",2000,2023
+27049,"Goodhue County, Minnesota",2000,2023
+27051,"Grant County, Minnesota",2000,2023
+27053,"Hennepin County, Minnesota",2000,2023
+27055,"Houston County, Minnesota",2000,2023
+27057,"Hubbard County, Minnesota",2000,2023
+27059,"Isanti County, Minnesota",2000,2023
+27061,"Itasca County, Minnesota",2000,2023
+27063,"Jackson County, Minnesota",2000,2023
+27065,"Kanabec County, Minnesota",2000,2023
+27067,"Kandiyohi County, Minnesota",2000,2023
+27069,"Kittson County, Minnesota",2000,2023
+27071,"Koochiching County, Minnesota",2000,2023
+27073,"Lac qui Parle County, Minnesota",2000,2023
+27075,"Lake County, Minnesota",2000,2023
+27077,"Lake of the Woods County, Minnesota",2000,2023
+27079,"Le Sueur County, Minnesota",2000,2023
+27081,"Lincoln County, Minnesota",2000,2023
+27083,"Lyon County, Minnesota",2000,2023
+27085,"McLeod County, Minnesota",2000,2023
+27087,"Mahnomen County, Minnesota",2000,2023
+27089,"Marshall County, Minnesota",2000,2023
+27091,"Martin County, Minnesota",2000,2023
+27093,"Meeker County, Minnesota",2000,2023
+27095,"Mille Lacs County, Minnesota",2000,2023
+27097,"Morrison County, Minnesota",2000,2023
+27099,"Mower County, Minnesota",2000,2023
+27101,"Murray County, Minnesota",2000,2023
+27103,"Nicollet County, Minnesota",2000,2023
+27105,"Nobles County, Minnesota",2000,2023
+27107,"Norman County, Minnesota",2000,2023
+27109,"Olmsted County, Minnesota",2000,2023
+27111,"Otter Tail County, Minnesota",2000,2023
+27113,"Pennington County, Minnesota",2000,2023
+27115,"Pine County, Minnesota",2000,2023
+27117,"Pipestone County, Minnesota",2000,2023
+27119,"Polk County, Minnesota",2000,2023
+27121,"Pope County, Minnesota",2000,2023
+27123,"Ramsey County, Minnesota",2000,2023
+27125,"Red Lake County, Minnesota",2000,2023
+27127,"Redwood County, Minnesota",2000,2023
+27129,"Renville County, Minnesota",2000,2023
+27131,"Rice County, Minnesota",2000,2023
+27133,"Rock County, Minnesota",2000,2023
+27135,"Roseau County, Minnesota",2000,2023
+27137,"St. Louis County, Minnesota",2000,2023
+27139,"Scott County, Minnesota",2000,2023
+27141,"Sherburne County, Minnesota",2000,2023
+27143,"Sibley County, Minnesota",2000,2023
+27145,"Stearns County, Minnesota",2000,2023
+27147,"Steele County, Minnesota",2000,2023
+27149,"Stevens County, Minnesota",2000,2023
+27151,"Swift County, Minnesota",2000,2023
+27153,"Todd County, Minnesota",2000,2023
+27155,"Traverse County, Minnesota",2000,2023
+27157,"Wabasha County, Minnesota",2000,2023
+27159,"Wadena County, Minnesota",2000,2023
+27161,"Waseca County, Minnesota",2000,2023
+27163,"Washington County, Minnesota",2000,2023
+27165,"Watonwan County, Minnesota",2000,2023
+27167,"Wilkin County, Minnesota",2000,2023
+27169,"Winona County, Minnesota",2000,2023
+27171,"Wright County, Minnesota",2000,2023
+27173,"Yellow Medicine County, Minnesota",2000,2023
+28001,"Adams County, Mississippi",2000,2023
+28003,"Alcorn County, Mississippi",2000,2023
+28005,"Amite County, Mississippi",2000,2023
+28007,"Attala County, Mississippi",2000,2023
+28009,"Benton County, Mississippi",2000,2023
+28011,"Bolivar County, Mississippi",2000,2023
+28013,"Calhoun County, Mississippi",2000,2023
+28015,"Carroll County, Mississippi",2000,2023
+28017,"Chickasaw County, Mississippi",2000,2023
+28019,"Choctaw County, Mississippi",2000,2023
+28021,"Claiborne County, Mississippi",2000,2023
+28023,"Clarke County, Mississippi",2000,2023
+28025,"Clay County, Mississippi",2000,2023
+28027,"Coahoma County, Mississippi",2000,2023
+28029,"Copiah County, Mississippi",2000,2023
+28031,"Covington County, Mississippi",2000,2023
+28033,"DeSoto County, Mississippi",2000,2023
+28035,"Forrest County, Mississippi",2000,2023
+28037,"Franklin County, Mississippi",2000,2023
+28039,"George County, Mississippi",2000,2023
+28041,"Greene County, Mississippi",2000,2023
+28043,"Grenada County, Mississippi",2000,2023
+28045,"Hancock County, Mississippi",2000,2023
+28047,"Harrison County, Mississippi",2000,2023
+28049,"Hinds County, Mississippi",2000,2023
+28051,"Holmes County, Mississippi",2000,2023
+28053,"Humphreys County, Mississippi",2000,2023
+28055,"Issaquena County, Mississippi",2000,2023
+28057,"Itawamba County, Mississippi",2000,2023
+28059,"Jackson County, Mississippi",2000,2023
+28061,"Jasper County, Mississippi",2000,2023
+28063,"Jefferson County, Mississippi",2000,2023
+28065,"Jefferson Davis County, Mississippi",2000,2023
+28067,"Jones County, Mississippi",2000,2023
+28069,"Kemper County, Mississippi",2000,2023
+28071,"Lafayette County, Mississippi",2000,2023
+28073,"Lamar County, Mississippi",2000,2023
+28075,"Lauderdale County, Mississippi",2000,2023
+28077,"Lawrence County, Mississippi",2000,2023
+28079,"Leake County, Mississippi",2000,2023
+28081,"Lee County, Mississippi",2000,2023
+28083,"Leflore County, Mississippi",2000,2023
+28085,"Lincoln County, Mississippi",2000,2023
+28087,"Lowndes County, Mississippi",2000,2023
+28089,"Madison County, Mississippi",2000,2023
+28091,"Marion County, Mississippi",2000,2023
+28093,"Marshall County, Mississippi",2000,2023
+28095,"Monroe County, Mississippi",2000,2023
+28097,"Montgomery County, Mississippi",2000,2023
+28099,"Neshoba County, Mississippi",2000,2023
+28101,"Newton County, Mississippi",2000,2023
+28103,"Noxubee County, Mississippi",2000,2023
+28105,"Oktibbeha County, Mississippi",2000,2023
+28107,"Panola County, Mississippi",2000,2023
+28109,"Pearl River County, Mississippi",2000,2023
+28111,"Perry County, Mississippi",2000,2023
+28113,"Pike County, Mississippi",2000,2023
+28115,"Pontotoc County, Mississippi",2000,2023
+28117,"Prentiss County, Mississippi",2000,2023
+28119,"Quitman County, Mississippi",2000,2023
+28121,"Rankin County, Mississippi",2000,2023
+28123,"Scott County, Mississippi",2000,2023
+28125,"Sharkey County, Mississippi",2000,2023
+28127,"Simpson County, Mississippi",2000,2023
+28129,"Smith County, Mississippi",2000,2023
+28131,"Stone County, Mississippi",2000,2023
+28133,"Sunflower County, Mississippi",2000,2023
+28135,"Tallahatchie County, Mississippi",2000,2023
+28137,"Tate County, Mississippi",2000,2023
+28139,"Tippah County, Mississippi",2000,2023
+28141,"Tishomingo County, Mississippi",2000,2023
+28143,"Tunica County, Mississippi",2000,2023
+28145,"Union County, Mississippi",2000,2023
+28147,"Walthall County, Mississippi",2000,2023
+28149,"Warren County, Mississippi",2000,2023
+28151,"Washington County, Mississippi",2000,2023
+28153,"Wayne County, Mississippi",2000,2023
+28155,"Webster County, Mississippi",2000,2023
+28157,"Wilkinson County, Mississippi",2000,2023
+28159,"Winston County, Mississippi",2000,2023
+28161,"Yalobusha County, Mississippi",2000,2023
+28163,"Yazoo County, Mississippi",2000,2023
+29001,"Adair County, Missouri",2000,2023
+29003,"Andrew County, Missouri",2000,2023
+29005,"Atchison County, Missouri",2000,2023
+29007,"Audrain County, Missouri",2000,2023
+29009,"Barry County, Missouri",2000,2023
+29011,"Barton County, Missouri",2000,2023
+29013,"Bates County, Missouri",2000,2023
+29015,"Benton County, Missouri",2000,2023
+29017,"Bollinger County, Missouri",2000,2023
+29019,"Boone County, Missouri",2000,2023
+29021,"Buchanan County, Missouri",2000,2023
+29023,"Butler County, Missouri",2000,2023
+29025,"Caldwell County, Missouri",2000,2023
+29027,"Callaway County, Missouri",2000,2023
+29029,"Camden County, Missouri",2000,2023
+29031,"Cape Girardeau County, Missouri",2000,2023
+29033,"Carroll County, Missouri",2000,2023
+29035,"Carter County, Missouri",2000,2023
+29037,"Cass County, Missouri",2000,2023
+29039,"Cedar County, Missouri",2000,2023
+29041,"Chariton County, Missouri",2000,2023
+29043,"Christian County, Missouri",2000,2023
+29045,"Clark County, Missouri",2000,2023
+29047,"Clay County, Missouri",2000,2023
+29049,"Clinton County, Missouri",2000,2023
+29051,"Cole County, Missouri",2000,2023
+29053,"Cooper County, Missouri",2000,2023
+29055,"Crawford County, Missouri",2000,2023
+29057,"Dade County, Missouri",2000,2023
+29059,"Dallas County, Missouri",2000,2023
+29061,"Daviess County, Missouri",2000,2023
+29063,"DeKalb County, Missouri",2000,2023
+29065,"Dent County, Missouri",2000,2023
+29067,"Douglas County, Missouri",2000,2023
+29069,"Dunklin County, Missouri",2000,2023
+29071,"Franklin County, Missouri",2000,2023
+29073,"Gasconade County, Missouri",2000,2023
+29075,"Gentry County, Missouri",2000,2023
+29077,"Greene County, Missouri",2000,2023
+29079,"Grundy County, Missouri",2000,2023
+29081,"Harrison County, Missouri",2000,2023
+29083,"Henry County, Missouri",2000,2023
+29085,"Hickory County, Missouri",2000,2023
+29087,"Holt County, Missouri",2000,2023
+29089,"Howard County, Missouri",2000,2023
+29091,"Howell County, Missouri",2000,2023
+29093,"Iron County, Missouri",2000,2023
+29095,"Jackson County, Missouri",2000,2023
+29097,"Jasper County, Missouri",2000,2023
+29099,"Jefferson County, Missouri",2000,2023
+29101,"Johnson County, Missouri",2000,2023
+29103,"Knox County, Missouri",2000,2023
+29105,"Laclede County, Missouri",2000,2023
+29107,"Lafayette County, Missouri",2000,2023
+29109,"Lawrence County, Missouri",2000,2023
+29111,"Lewis County, Missouri",2000,2023
+29113,"Lincoln County, Missouri",2000,2023
+29115,"Linn County, Missouri",2000,2023
+29117,"Livingston County, Missouri",2000,2023
+29119,"McDonald County, Missouri",2000,2023
+29121,"Macon County, Missouri",2000,2023
+29123,"Madison County, Missouri",2000,2023
+29125,"Maries County, Missouri",2000,2023
+29127,"Marion County, Missouri",2000,2023
+29129,"Mercer County, Missouri",2000,2023
+29131,"Miller County, Missouri",2000,2023
+29133,"Mississippi County, Missouri",2000,2023
+29135,"Moniteau County, Missouri",2000,2023
+29137,"Monroe County, Missouri",2000,2023
+29139,"Montgomery County, Missouri",2000,2023
+29141,"Morgan County, Missouri",2000,2023
+29143,"New Madrid County, Missouri",2000,2023
+29145,"Newton County, Missouri",2000,2023
+29147,"Nodaway County, Missouri",2000,2023
+29149,"Oregon County, Missouri",2000,2023
+29151,"Osage County, Missouri",2000,2023
+29153,"Ozark County, Missouri",2000,2023
+29155,"Pemiscot County, Missouri",2000,2023
+29157,"Perry County, Missouri",2000,2023
+29159,"Pettis County, Missouri",2000,2023
+29161,"Phelps County, Missouri",2000,2023
+29163,"Pike County, Missouri",2000,2023
+29165,"Platte County, Missouri",2000,2023
+29167,"Polk County, Missouri",2000,2023
+29169,"Pulaski County, Missouri",2000,2023
+29171,"Putnam County, Missouri",2000,2023
+29173,"Ralls County, Missouri",2000,2023
+29175,"Randolph County, Missouri",2000,2023
+29177,"Ray County, Missouri",2000,2023
+29179,"Reynolds County, Missouri",2000,2023
+29181,"Ripley County, Missouri",2000,2023
+29183,"St. Charles County, Missouri",2000,2023
+29185,"St. Clair County, Missouri",2000,2023
+29186,"Ste. Genevieve County, Missouri",2000,2023
+29187,"St. Francois County, Missouri",2000,2023
+29189,"St. Louis County, Missouri",2000,2023
+29195,"Saline County, Missouri",2000,2023
+29197,"Schuyler County, Missouri",2000,2023
+29199,"Scotland County, Missouri",2000,2023
+29201,"Scott County, Missouri",2000,2023
+29203,"Shannon County, Missouri",2000,2023
+29205,"Shelby County, Missouri",2000,2023
+29207,"Stoddard County, Missouri",2000,2023
+29209,"Stone County, Missouri",2000,2023
+29211,"Sullivan County, Missouri",2000,2023
+29213,"Taney County, Missouri",2000,2023
+29215,"Texas County, Missouri",2000,2023
+29217,"Vernon County, Missouri",2000,2023
+29219,"Warren County, Missouri",2000,2023
+29221,"Washington County, Missouri",2000,2023
+29223,"Wayne County, Missouri",2000,2023
+29225,"Webster County, Missouri",2000,2023
+29227,"Worth County, Missouri",2000,2023
+29229,"Wright County, Missouri",2000,2023
+29510,"St. Louis city, Missouri",2000,2023
+30001,"Beaverhead County, Montana",2000,2023
+30003,"Big Horn County, Montana",2000,2023
+30005,"Blaine County, Montana",2000,2023
+30007,"Broadwater County, Montana",2000,2023
+30009,"Carbon County, Montana",2000,2023
+30011,"Carter County, Montana",2000,2023
+30013,"Cascade County, Montana",2000,2023
+30015,"Chouteau County, Montana",2000,2023
+30017,"Custer County, Montana",2000,2023
+30019,"Daniels County, Montana",2000,2023
+30021,"Dawson County, Montana",2000,2023
+30023,"Deer Lodge County, Montana",2000,2023
+30025,"Fallon County, Montana",2000,2023
+30027,"Fergus County, Montana",2000,2023
+30029,"Flathead County, Montana",2000,2023
+30031,"Gallatin County, Montana",2000,2023
+30033,"Garfield County, Montana",2000,2023
+30035,"Glacier County, Montana",2000,2023
+30037,"Golden Valley County, Montana",2000,2023
+30039,"Granite County, Montana",2000,2023
+30041,"Hill County, Montana",2000,2023
+30043,"Jefferson County, Montana",2000,2023
+30045,"Judith Basin County, Montana",2000,2023
+30047,"Lake County, Montana",2000,2023
+30049,"Lewis and Clark County, Montana",2000,2023
+30051,"Liberty County, Montana",2000,2023
+30053,"Lincoln County, Montana",2000,2023
+30055,"McCone County, Montana",2000,2023
+30057,"Madison County, Montana",2000,2023
+30059,"Meagher County, Montana",2000,2023
+30061,"Mineral County, Montana",2000,2023
+30063,"Missoula County, Montana",2000,2023
+30065,"Musselshell County, Montana",2000,2023
+30067,"Park County, Montana",2000,2023
+30069,"Petroleum County, Montana",2000,2023
+30071,"Phillips County, Montana",2000,2023
+30073,"Pondera County, Montana",2000,2023
+30075,"Powder River County, Montana",2000,2023
+30077,"Powell County, Montana",2000,2023
+30079,"Prairie County, Montana",2000,2023
+30081,"Ravalli County, Montana",2000,2023
+30083,"Richland County, Montana",2000,2023
+30085,"Roosevelt County, Montana",2000,2023
+30087,"Rosebud County, Montana",2000,2023
+30089,"Sanders County, Montana",2000,2023
+30091,"Sheridan County, Montana",2000,2023
+30093,"Silver Bow County, Montana",2000,2023
+30095,"Stillwater County, Montana",2000,2023
+30097,"Sweet Grass County, Montana",2000,2023
+30099,"Teton County, Montana",2000,2023
+30101,"Toole County, Montana",2000,2023
+30103,"Treasure County, Montana",2000,2023
+30105,"Valley County, Montana",2000,2023
+30107,"Wheatland County, Montana",2000,2023
+30109,"Wibaux County, Montana",2000,2023
+30111,"Yellowstone County, Montana",2000,2023
+31001,"Adams County, Nebraska",2000,2023
+31003,"Antelope County, Nebraska",2000,2023
+31005,"Arthur County, Nebraska",2000,2023
+31007,"Banner County, Nebraska",2000,2023
+31009,"Blaine County, Nebraska",2000,2023
+31011,"Boone County, Nebraska",2000,2023
+31013,"Box Butte County, Nebraska",2000,2023
+31015,"Boyd County, Nebraska",2000,2023
+31017,"Brown County, Nebraska",2000,2023
+31019,"Buffalo County, Nebraska",2000,2023
+31021,"Burt County, Nebraska",2000,2023
+31023,"Butler County, Nebraska",2000,2023
+31025,"Cass County, Nebraska",2000,2023
+31027,"Cedar County, Nebraska",2000,2023
+31029,"Chase County, Nebraska",2000,2023
+31031,"Cherry County, Nebraska",2000,2023
+31033,"Cheyenne County, Nebraska",2000,2023
+31035,"Clay County, Nebraska",2000,2023
+31037,"Colfax County, Nebraska",2000,2023
+31039,"Cuming County, Nebraska",2000,2023
+31041,"Custer County, Nebraska",2000,2023
+31043,"Dakota County, Nebraska",2000,2023
+31045,"Dawes County, Nebraska",2000,2023
+31047,"Dawson County, Nebraska",2000,2023
+31049,"Deuel County, Nebraska",2000,2023
+31051,"Dixon County, Nebraska",2000,2023
+31053,"Dodge County, Nebraska",2000,2023
+31055,"Douglas County, Nebraska",2000,2023
+31057,"Dundy County, Nebraska",2000,2023
+31059,"Fillmore County, Nebraska",2000,2023
+31061,"Franklin County, Nebraska",2000,2023
+31063,"Frontier County, Nebraska",2000,2023
+31065,"Furnas County, Nebraska",2000,2023
+31067,"Gage County, Nebraska",2000,2023
+31069,"Garden County, Nebraska",2000,2023
+31071,"Garfield County, Nebraska",2000,2023
+31073,"Gosper County, Nebraska",2000,2023
+31075,"Grant County, Nebraska",2000,2023
+31077,"Greeley County, Nebraska",2000,2023
+31079,"Hall County, Nebraska",2000,2023
+31081,"Hamilton County, Nebraska",2000,2023
+31083,"Harlan County, Nebraska",2000,2023
+31085,"Hayes County, Nebraska",2000,2023
+31087,"Hitchcock County, Nebraska",2000,2023
+31089,"Holt County, Nebraska",2000,2023
+31091,"Hooker County, Nebraska",2000,2023
+31093,"Howard County, Nebraska",2000,2023
+31095,"Jefferson County, Nebraska",2000,2023
+31097,"Johnson County, Nebraska",2000,2023
+31099,"Kearney County, Nebraska",2000,2023
+31101,"Keith County, Nebraska",2000,2023
+31103,"Keya Paha County, Nebraska",2000,2023
+31105,"Kimball County, Nebraska",2000,2023
+31107,"Knox County, Nebraska",2000,2023
+31109,"Lancaster County, Nebraska",2000,2023
+31111,"Lincoln County, Nebraska",2000,2023
+31113,"Logan County, Nebraska",2000,2023
+31115,"Loup County, Nebraska",2000,2023
+31117,"McPherson County, Nebraska",2000,2023
+31119,"Madison County, Nebraska",2000,2023
+31121,"Merrick County, Nebraska",2000,2023
+31123,"Morrill County, Nebraska",2000,2023
+31125,"Nance County, Nebraska",2000,2023
+31127,"Nemaha County, Nebraska",2000,2023
+31129,"Nuckolls County, Nebraska",2000,2023
+31131,"Otoe County, Nebraska",2000,2023
+31133,"Pawnee County, Nebraska",2000,2023
+31135,"Perkins County, Nebraska",2000,2023
+31137,"Phelps County, Nebraska",2000,2023
+31139,"Pierce County, Nebraska",2000,2023
+31141,"Platte County, Nebraska",2000,2023
+31143,"Polk County, Nebraska",2000,2023
+31145,"Red Willow County, Nebraska",2000,2023
+31147,"Richardson County, Nebraska",2000,2023
+31149,"Rock County, Nebraska",2000,2023
+31151,"Saline County, Nebraska",2000,2023
+31153,"Sarpy County, Nebraska",2000,2023
+31155,"Saunders County, Nebraska",2000,2023
+31157,"Scotts Bluff County, Nebraska",2000,2023
+31159,"Seward County, Nebraska",2000,2023
+31161,"Sheridan County, Nebraska",2000,2023
+31163,"Sherman County, Nebraska",2000,2023
+31165,"Sioux County, Nebraska",2000,2023
+31167,"Stanton County, Nebraska",2000,2023
+31169,"Thayer County, Nebraska",2000,2023
+31171,"Thomas County, Nebraska",2000,2023
+31173,"Thurston County, Nebraska",2000,2023
+31175,"Valley County, Nebraska",2000,2023
+31177,"Washington County, Nebraska",2000,2023
+31179,"Wayne County, Nebraska",2000,2023
+31181,"Webster County, Nebraska",2000,2023
+31183,"Wheeler County, Nebraska",2000,2023
+31185,"York County, Nebraska",2000,2023
+32001,"Churchill County, Nevada",2000,2023
+32003,"Clark County, Nevada",2000,2023
+32005,"Douglas County, Nevada",2000,2023
+32007,"Elko County, Nevada",2000,2023
+32009,"Esmeralda County, Nevada",2000,2023
+32011,"Eureka County, Nevada",2000,2023
+32013,"Humboldt County, Nevada",2000,2023
+32015,"Lander County, Nevada",2000,2023
+32017,"Lincoln County, Nevada",2000,2023
+32019,"Lyon County, Nevada",2000,2023
+32021,"Mineral County, Nevada",2000,2023
+32023,"Nye County, Nevada",2000,2023
+32027,"Pershing County, Nevada",2000,2023
+32029,"Storey County, Nevada",2000,2023
+32031,"Washoe County, Nevada",2000,2023
+32033,"White Pine County, Nevada",2000,2023
+32510,"Carson City, Nevada",2000,2023
+33001,"Belknap County, New Hampshire",2000,2023
+33003,"Carroll County, New Hampshire",2000,2023
+33005,"Cheshire County, New Hampshire",2000,2023
+33007,"Coos County, New Hampshire",2000,2023
+33009,"Grafton County, New Hampshire",2000,2023
+33011,"Hillsborough County, New Hampshire",2000,2023
+33013,"Merrimack County, New Hampshire",2000,2023
+33015,"Rockingham County, New Hampshire",2000,2023
+33017,"Strafford County, New Hampshire",2000,2023
+33019,"Sullivan County, New Hampshire",2000,2023
+34001,"Atlantic County, New Jersey",2000,2023
+34003,"Bergen County, New Jersey",2000,2023
+34005,"Burlington County, New Jersey",2000,2023
+34007,"Camden County, New Jersey",2000,2023
+34009,"Cape May County, New Jersey",2000,2023
+34011,"Cumberland County, New Jersey",2000,2023
+34013,"Essex County, New Jersey",2000,2023
+34015,"Gloucester County, New Jersey",2000,2023
+34017,"Hudson County, New Jersey",2000,2023
+34019,"Hunterdon County, New Jersey",2000,2023
+34021,"Mercer County, New Jersey",2000,2023
+34023,"Middlesex County, New Jersey",2000,2023
+34025,"Monmouth County, New Jersey",2000,2023
+34027,"Morris County, New Jersey",2000,2023
+34029,"Ocean County, New Jersey",2000,2023
+34031,"Passaic County, New Jersey",2000,2023
+34033,"Salem County, New Jersey",2000,2023
+34035,"Somerset County, New Jersey",2000,2023
+34037,"Sussex County, New Jersey",2000,2023
+34039,"Union County, New Jersey",2000,2023
+34041,"Warren County, New Jersey",2000,2023
+35001,"Bernalillo County, New Mexico",2000,2023
+35003,"Catron County, New Mexico",2000,2023
+35005,"Chaves County, New Mexico",2000,2023
+35006,"Cibola County, New Mexico",2000,2023
+35007,"Colfax County, New Mexico",2000,2023
+35009,"Curry County, New Mexico",2000,2023
+35011,"De Baca County, New Mexico",2000,2023
+35013,"Doña Ana County, New Mexico",2000,2023
+35015,"Eddy County, New Mexico",2000,2023
+35017,"Grant County, New Mexico",2000,2023
+35019,"Guadalupe County, New Mexico",2000,2023
+35021,"Harding County, New Mexico",2000,2023
+35023,"Hidalgo County, New Mexico",2000,2023
+35025,"Lea County, New Mexico",2000,2023
+35027,"Lincoln County, New Mexico",2000,2023
+35028,"Los Alamos County, New Mexico",2000,2023
+35029,"Luna County, New Mexico",2000,2023
+35031,"McKinley County, New Mexico",2000,2023
+35033,"Mora County, New Mexico",2000,2023
+35035,"Otero County, New Mexico",2000,2023
+35037,"Quay County, New Mexico",2000,2023
+35039,"Rio Arriba County, New Mexico",2000,2023
+35041,"Roosevelt County, New Mexico",2000,2023
+35043,"Sandoval County, New Mexico",2000,2023
+35045,"San Juan County, New Mexico",2000,2023
+35047,"San Miguel County, New Mexico",2000,2023
+35049,"Santa Fe County, New Mexico",2000,2023
+35051,"Sierra County, New Mexico",2000,2023
+35053,"Socorro County, New Mexico",2000,2023
+35055,"Taos County, New Mexico",2000,2023
+35057,"Torrance County, New Mexico",2000,2023
+35059,"Union County, New Mexico",2000,2023
+35061,"Valencia County, New Mexico",2000,2023
+36001,"Albany County, New York",2000,2023
+36003,"Allegany County, New York",2000,2023
+36005,"Bronx County, New York",2000,2023
+36007,"Broome County, New York",2000,2023
+36009,"Cattaraugus County, New York",2000,2023
+36011,"Cayuga County, New York",2000,2023
+36013,"Chautauqua County, New York",2000,2023
+36015,"Chemung County, New York",2000,2023
+36017,"Chenango County, New York",2000,2023
+36019,"Clinton County, New York",2000,2023
+36021,"Columbia County, New York",2000,2023
+36023,"Cortland County, New York",2000,2023
+36025,"Delaware County, New York",2000,2023
+36027,"Dutchess County, New York",2000,2023
+36029,"Erie County, New York",2000,2023
+36031,"Essex County, New York",2000,2023
+36033,"Franklin County, New York",2000,2023
+36035,"Fulton County, New York",2000,2023
+36037,"Genesee County, New York",2000,2023
+36039,"Greene County, New York",2000,2023
+36041,"Hamilton County, New York",2000,2023
+36043,"Herkimer County, New York",2000,2023
+36045,"Jefferson County, New York",2000,2023
+36047,"Kings County, New York",2000,2023
+36049,"Lewis County, New York",2000,2023
+36051,"Livingston County, New York",2000,2023
+36053,"Madison County, New York",2000,2023
+36055,"Monroe County, New York",2000,2023
+36057,"Montgomery County, New York",2000,2023
+36059,"Nassau County, New York",2000,2023
+36061,"New York County, New York",2000,2023
+36063,"Niagara County, New York",2000,2023
+36065,"Oneida County, New York",2000,2023
+36067,"Onondaga County, New York",2000,2023
+36069,"Ontario County, New York",2000,2023
+36071,"Orange County, New York",2000,2023
+36073,"Orleans County, New York",2000,2023
+36075,"Oswego County, New York",2000,2023
+36077,"Otsego County, New York",2000,2023
+36079,"Putnam County, New York",2000,2023
+36081,"Queens County, New York",2000,2023
+36083,"Rensselaer County, New York",2000,2023
+36085,"Richmond County, New York",2000,2023
+36087,"Rockland County, New York",2000,2023
+36089,"St. Lawrence County, New York",2000,2023
+36091,"Saratoga County, New York",2000,2023
+36093,"Schenectady County, New York",2000,2023
+36095,"Schoharie County, New York",2000,2023
+36097,"Schuyler County, New York",2000,2023
+36099,"Seneca County, New York",2000,2023
+36101,"Steuben County, New York",2000,2023
+36103,"Suffolk County, New York",2000,2023
+36105,"Sullivan County, New York",2000,2023
+36107,"Tioga County, New York",2000,2023
+36109,"Tompkins County, New York",2000,2023
+36111,"Ulster County, New York",2000,2023
+36113,"Warren County, New York",2000,2023
+36115,"Washington County, New York",2000,2023
+36117,"Wayne County, New York",2000,2023
+36119,"Westchester County, New York",2000,2023
+36121,"Wyoming County, New York",2000,2023
+36123,"Yates County, New York",2000,2023
+37001,"Alamance County, North Carolina",2000,2023
+37003,"Alexander County, North Carolina",2000,2023
+37005,"Alleghany County, North Carolina",2000,2023
+37007,"Anson County, North Carolina",2000,2023
+37009,"Ashe County, North Carolina",2000,2023
+37011,"Avery County, North Carolina",2000,2023
+37013,"Beaufort County, North Carolina",2000,2023
+37015,"Bertie County, North Carolina",2000,2023
+37017,"Bladen County, North Carolina",2000,2023
+37019,"Brunswick County, North Carolina",2000,2023
+37021,"Buncombe County, North Carolina",2000,2023
+37023,"Burke County, North Carolina",2000,2023
+37025,"Cabarrus County, North Carolina",2000,2023
+37027,"Caldwell County, North Carolina",2000,2023
+37029,"Camden County, North Carolina",2000,2023
+37031,"Carteret County, North Carolina",2000,2023
+37033,"Caswell County, North Carolina",2000,2023
+37035,"Catawba County, North Carolina",2000,2023
+37037,"Chatham County, North Carolina",2000,2023
+37039,"Cherokee County, North Carolina",2000,2023
+37041,"Chowan County, North Carolina",2000,2023
+37043,"Clay County, North Carolina",2000,2023
+37045,"Cleveland County, North Carolina",2000,2023
+37047,"Columbus County, North Carolina",2000,2023
+37049,"Craven County, North Carolina",2000,2023
+37051,"Cumberland County, North Carolina",2000,2023
+37053,"Currituck County, North Carolina",2000,2023
+37055,"Dare County, North Carolina",2000,2023
+37057,"Davidson County, North Carolina",2000,2023
+37059,"Davie County, North Carolina",2000,2023
+37061,"Duplin County, North Carolina",2000,2023
+37063,"Durham County, North Carolina",2000,2023
+37065,"Edgecombe County, North Carolina",2000,2023
+37067,"Forsyth County, North Carolina",2000,2023
+37069,"Franklin County, North Carolina",2000,2023
+37071,"Gaston County, North Carolina",2000,2023
+37073,"Gates County, North Carolina",2000,2023
+37075,"Graham County, North Carolina",2000,2023
+37077,"Granville County, North Carolina",2000,2023
+37079,"Greene County, North Carolina",2000,2023
+37081,"Guilford County, North Carolina",2000,2023
+37083,"Halifax County, North Carolina",2000,2023
+37085,"Harnett County, North Carolina",2000,2023
+37087,"Haywood County, North Carolina",2000,2023
+37089,"Henderson County, North Carolina",2000,2023
+37091,"Hertford County, North Carolina",2000,2023
+37093,"Hoke County, North Carolina",2000,2023
+37095,"Hyde County, North Carolina",2000,2023
+37097,"Iredell County, North Carolina",2000,2023
+37099,"Jackson County, North Carolina",2000,2023
+37101,"Johnston County, North Carolina",2000,2023
+37103,"Jones County, North Carolina",2000,2023
+37105,"Lee County, North Carolina",2000,2023
+37107,"Lenoir County, North Carolina",2000,2023
+37109,"Lincoln County, North Carolina",2000,2023
+37111,"McDowell County, North Carolina",2000,2023
+37113,"Macon County, North Carolina",2000,2023
+37115,"Madison County, North Carolina",2000,2023
+37117,"Martin County, North Carolina",2000,2023
+37119,"Mecklenburg County, North Carolina",2000,2023
+37121,"Mitchell County, North Carolina",2000,2023
+37123,"Montgomery County, North Carolina",2000,2023
+37125,"Moore County, North Carolina",2000,2023
+37127,"Nash County, North Carolina",2000,2023
+37129,"New Hanover County, North Carolina",2000,2023
+37131,"Northampton County, North Carolina",2000,2023
+37133,"Onslow County, North Carolina",2000,2023
+37135,"Orange County, North Carolina",2000,2023
+37137,"Pamlico County, North Carolina",2000,2023
+37139,"Pasquotank County, North Carolina",2000,2023
+37141,"Pender County, North Carolina",2000,2023
+37143,"Perquimans County, North Carolina",2000,2023
+37145,"Person County, North Carolina",2000,2023
+37147,"Pitt County, North Carolina",2000,2023
+37149,"Polk County, North Carolina",2000,2023
+37151,"Randolph County, North Carolina",2000,2023
+37153,"Richmond County, North Carolina",2000,2023
+37155,"Robeson County, North Carolina",2000,2023
+37157,"Rockingham County, North Carolina",2000,2023
+37159,"Rowan County, North Carolina",2000,2023
+37161,"Rutherford County, North Carolina",2000,2023
+37163,"Sampson County, North Carolina",2000,2023
+37165,"Scotland County, North Carolina",2000,2023
+37167,"Stanly County, North Carolina",2000,2023
+37169,"Stokes County, North Carolina",2000,2023
+37171,"Surry County, North Carolina",2000,2023
+37173,"Swain County, North Carolina",2000,2023
+37175,"Transylvania County, North Carolina",2000,2023
+37177,"Tyrrell County, North Carolina",2000,2023
+37179,"Union County, North Carolina",2000,2023
+37181,"Vance County, North Carolina",2000,2023
+37183,"Wake County, North Carolina",2000,2023
+37185,"Warren County, North Carolina",2000,2023
+37187,"Washington County, North Carolina",2000,2023
+37189,"Watauga County, North Carolina",2000,2023
+37191,"Wayne County, North Carolina",2000,2023
+37193,"Wilkes County, North Carolina",2000,2023
+37195,"Wilson County, North Carolina",2000,2023
+37197,"Yadkin County, North Carolina",2000,2023
+37199,"Yancey County, North Carolina",2000,2023
+38001,"Adams County, North Dakota",2000,2023
+38003,"Barnes County, North Dakota",2000,2023
+38005,"Benson County, North Dakota",2000,2023
+38007,"Billings County, North Dakota",2000,2023
+38009,"Bottineau County, North Dakota",2000,2023
+38011,"Bowman County, North Dakota",2000,2023
+38013,"Burke County, North Dakota",2000,2023
+38015,"Burleigh County, North Dakota",2000,2023
+38017,"Cass County, North Dakota",2000,2023
+38019,"Cavalier County, North Dakota",2000,2023
+38021,"Dickey County, North Dakota",2000,2023
+38023,"Divide County, North Dakota",2000,2023
+38025,"Dunn County, North Dakota",2000,2023
+38027,"Eddy County, North Dakota",2000,2023
+38029,"Emmons County, North Dakota",2000,2023
+38031,"Foster County, North Dakota",2000,2023
+38033,"Golden Valley County, North Dakota",2000,2023
+38035,"Grand Forks County, North Dakota",2000,2023
+38037,"Grant County, North Dakota",2000,2023
+38039,"Griggs County, North Dakota",2000,2023
+38041,"Hettinger County, North Dakota",2000,2023
+38043,"Kidder County, North Dakota",2000,2023
+38045,"LaMoure County, North Dakota",2000,2023
+38047,"Logan County, North Dakota",2000,2023
+38049,"McHenry County, North Dakota",2000,2023
+38051,"McIntosh County, North Dakota",2000,2023
+38053,"McKenzie County, North Dakota",2000,2023
+38055,"McLean County, North Dakota",2000,2023
+38057,"Mercer County, North Dakota",2000,2023
+38059,"Morton County, North Dakota",2000,2023
+38061,"Mountrail County, North Dakota",2000,2023
+38063,"Nelson County, North Dakota",2000,2023
+38065,"Oliver County, North Dakota",2000,2023
+38067,"Pembina County, North Dakota",2000,2023
+38069,"Pierce County, North Dakota",2000,2023
+38071,"Ramsey County, North Dakota",2000,2023
+38073,"Ransom County, North Dakota",2000,2023
+38075,"Renville County, North Dakota",2000,2023
+38077,"Richland County, North Dakota",2000,2023
+38079,"Rolette County, North Dakota",2000,2023
+38081,"Sargent County, North Dakota",2000,2023
+38083,"Sheridan County, North Dakota",2000,2023
+38085,"Sioux County, North Dakota",2000,2023
+38087,"Slope County, North Dakota",2000,2023
+38089,"Stark County, North Dakota",2000,2023
+38091,"Steele County, North Dakota",2000,2023
+38093,"Stutsman County, North Dakota",2000,2023
+38095,"Towner County, North Dakota",2000,2023
+38097,"Traill County, North Dakota",2000,2023
+38099,"Walsh County, North Dakota",2000,2023
+38101,"Ward County, North Dakota",2000,2023
+38103,"Wells County, North Dakota",2000,2023
+38105,"Williams County, North Dakota",2000,2023
+39001,"Adams County, Ohio",2000,2023
+39003,"Allen County, Ohio",2000,2023
+39005,"Ashland County, Ohio",2000,2023
+39007,"Ashtabula County, Ohio",2000,2023
+39009,"Athens County, Ohio",2000,2023
+39011,"Auglaize County, Ohio",2000,2023
+39013,"Belmont County, Ohio",2000,2023
+39015,"Brown County, Ohio",2000,2023
+39017,"Butler County, Ohio",2000,2023
+39019,"Carroll County, Ohio",2000,2023
+39021,"Champaign County, Ohio",2000,2023
+39023,"Clark County, Ohio",2000,2023
+39025,"Clermont County, Ohio",2000,2023
+39027,"Clinton County, Ohio",2000,2023
+39029,"Columbiana County, Ohio",2000,2023
+39031,"Coshocton County, Ohio",2000,2023
+39033,"Crawford County, Ohio",2000,2023
+39035,"Cuyahoga County, Ohio",2000,2023
+39037,"Darke County, Ohio",2000,2023
+39039,"Defiance County, Ohio",2000,2023
+39041,"Delaware County, Ohio",2000,2023
+39043,"Erie County, Ohio",2000,2023
+39045,"Fairfield County, Ohio",2000,2023
+39047,"Fayette County, Ohio",2000,2023
+39049,"Franklin County, Ohio",2000,2023
+39051,"Fulton County, Ohio",2000,2023
+39053,"Gallia County, Ohio",2000,2023
+39055,"Geauga County, Ohio",2000,2023
+39057,"Greene County, Ohio",2000,2023
+39059,"Guernsey County, Ohio",2000,2023
+39061,"Hamilton County, Ohio",2000,2023
+39063,"Hancock County, Ohio",2000,2023
+39065,"Hardin County, Ohio",2000,2023
+39067,"Harrison County, Ohio",2000,2023
+39069,"Henry County, Ohio",2000,2023
+39071,"Highland County, Ohio",2000,2023
+39073,"Hocking County, Ohio",2000,2023
+39075,"Holmes County, Ohio",2000,2023
+39077,"Huron County, Ohio",2000,2023
+39079,"Jackson County, Ohio",2000,2023
+39081,"Jefferson County, Ohio",2000,2023
+39083,"Knox County, Ohio",2000,2023
+39085,"Lake County, Ohio",2000,2023
+39087,"Lawrence County, Ohio",2000,2023
+39089,"Licking County, Ohio",2000,2023
+39091,"Logan County, Ohio",2000,2023
+39093,"Lorain County, Ohio",2000,2023
+39095,"Lucas County, Ohio",2000,2023
+39097,"Madison County, Ohio",2000,2023
+39099,"Mahoning County, Ohio",2000,2023
+39101,"Marion County, Ohio",2000,2023
+39103,"Medina County, Ohio",2000,2023
+39105,"Meigs County, Ohio",2000,2023
+39107,"Mercer County, Ohio",2000,2023
+39109,"Miami County, Ohio",2000,2023
+39111,"Monroe County, Ohio",2000,2023
+39113,"Montgomery County, Ohio",2000,2023
+39115,"Morgan County, Ohio",2000,2023
+39117,"Morrow County, Ohio",2000,2023
+39119,"Muskingum County, Ohio",2000,2023
+39121,"Noble County, Ohio",2000,2023
+39123,"Ottawa County, Ohio",2000,2023
+39125,"Paulding County, Ohio",2000,2023
+39127,"Perry County, Ohio",2000,2023
+39129,"Pickaway County, Ohio",2000,2023
+39131,"Pike County, Ohio",2000,2023
+39133,"Portage County, Ohio",2000,2023
+39135,"Preble County, Ohio",2000,2023
+39137,"Putnam County, Ohio",2000,2023
+39139,"Richland County, Ohio",2000,2023
+39141,"Ross County, Ohio",2000,2023
+39143,"Sandusky County, Ohio",2000,2023
+39145,"Scioto County, Ohio",2000,2023
+39147,"Seneca County, Ohio",2000,2023
+39149,"Shelby County, Ohio",2000,2023
+39151,"Stark County, Ohio",2000,2023
+39153,"Summit County, Ohio",2000,2023
+39155,"Trumbull County, Ohio",2000,2023
+39157,"Tuscarawas County, Ohio",2000,2023
+39159,"Union County, Ohio",2000,2023
+39161,"Van Wert County, Ohio",2000,2023
+39163,"Vinton County, Ohio",2000,2023
+39165,"Warren County, Ohio",2000,2023
+39167,"Washington County, Ohio",2000,2023
+39169,"Wayne County, Ohio",2000,2023
+39171,"Williams County, Ohio",2000,2023
+39173,"Wood County, Ohio",2000,2023
+39175,"Wyandot County, Ohio",2000,2023
+40001,"Adair County, Oklahoma",2000,2023
+40003,"Alfalfa County, Oklahoma",2000,2023
+40005,"Atoka County, Oklahoma",2000,2023
+40007,"Beaver County, Oklahoma",2000,2023
+40009,"Beckham County, Oklahoma",2000,2023
+40011,"Blaine County, Oklahoma",2000,2023
+40013,"Bryan County, Oklahoma",2000,2023
+40015,"Caddo County, Oklahoma",2000,2023
+40017,"Canadian County, Oklahoma",2000,2023
+40019,"Carter County, Oklahoma",2000,2023
+40021,"Cherokee County, Oklahoma",2000,2023
+40023,"Choctaw County, Oklahoma",2000,2023
+40025,"Cimarron County, Oklahoma",2000,2023
+40027,"Cleveland County, Oklahoma",2000,2023
+40029,"Coal County, Oklahoma",2000,2023
+40031,"Comanche County, Oklahoma",2000,2023
+40033,"Cotton County, Oklahoma",2000,2023
+40035,"Craig County, Oklahoma",2000,2023
+40037,"Creek County, Oklahoma",2000,2023
+40039,"Custer County, Oklahoma",2000,2023
+40041,"Delaware County, Oklahoma",2000,2023
+40043,"Dewey County, Oklahoma",2000,2023
+40045,"Ellis County, Oklahoma",2000,2023
+40047,"Garfield County, Oklahoma",2000,2023
+40049,"Garvin County, Oklahoma",2000,2023
+40051,"Grady County, Oklahoma",2000,2023
+40053,"Grant County, Oklahoma",2000,2023
+40055,"Greer County, Oklahoma",2000,2023
+40057,"Harmon County, Oklahoma",2000,2023
+40059,"Harper County, Oklahoma",2000,2023
+40061,"Haskell County, Oklahoma",2000,2023
+40063,"Hughes County, Oklahoma",2000,2023
+40065,"Jackson County, Oklahoma",2000,2023
+40067,"Jefferson County, Oklahoma",2000,2023
+40069,"Johnston County, Oklahoma",2000,2023
+40071,"Kay County, Oklahoma",2000,2023
+40073,"Kingfisher County, Oklahoma",2000,2023
+40075,"Kiowa County, Oklahoma",2000,2023
+40077,"Latimer County, Oklahoma",2000,2023
+40079,"Le Flore County, Oklahoma",2000,2023
+40081,"Lincoln County, Oklahoma",2000,2023
+40083,"Logan County, Oklahoma",2000,2023
+40085,"Love County, Oklahoma",2000,2023
+40087,"McClain County, Oklahoma",2000,2023
+40089,"McCurtain County, Oklahoma",2000,2023
+40091,"McIntosh County, Oklahoma",2000,2023
+40093,"Major County, Oklahoma",2000,2023
+40095,"Marshall County, Oklahoma",2000,2023
+40097,"Mayes County, Oklahoma",2000,2023
+40099,"Murray County, Oklahoma",2000,2023
+40101,"Muskogee County, Oklahoma",2000,2023
+40103,"Noble County, Oklahoma",2000,2023
+40105,"Nowata County, Oklahoma",2000,2023
+40107,"Okfuskee County, Oklahoma",2000,2023
+40109,"Oklahoma County, Oklahoma",2000,2023
+40111,"Okmulgee County, Oklahoma",2000,2023
+40113,"Osage County, Oklahoma",2000,2023
+40115,"Ottawa County, Oklahoma",2000,2023
+40117,"Pawnee County, Oklahoma",2000,2023
+40119,"Payne County, Oklahoma",2000,2023
+40121,"Pittsburg County, Oklahoma",2000,2023
+40123,"Pontotoc County, Oklahoma",2000,2023
+40125,"Pottawatomie County, Oklahoma",2000,2023
+40127,"Pushmataha County, Oklahoma",2000,2023
+40129,"Roger Mills County, Oklahoma",2000,2023
+40131,"Rogers County, Oklahoma",2000,2023
+40133,"Seminole County, Oklahoma",2000,2023
+40135,"Sequoyah County, Oklahoma",2000,2023
+40137,"Stephens County, Oklahoma",2000,2023
+40139,"Texas County, Oklahoma",2000,2023
+40141,"Tillman County, Oklahoma",2000,2023
+40143,"Tulsa County, Oklahoma",2000,2023
+40145,"Wagoner County, Oklahoma",2000,2023
+40147,"Washington County, Oklahoma",2000,2023
+40149,"Washita County, Oklahoma",2000,2023
+40151,"Woods County, Oklahoma",2000,2023
+40153,"Woodward County, Oklahoma",2000,2023
+41001,"Baker County, Oregon",2000,2023
+41003,"Benton County, Oregon",2000,2023
+41005,"Clackamas County, Oregon",2000,2023
+41007,"Clatsop County, Oregon",2000,2023
+41009,"Columbia County, Oregon",2000,2023
+41011,"Coos County, Oregon",2000,2023
+41013,"Crook County, Oregon",2000,2023
+41015,"Curry County, Oregon",2000,2023
+41017,"Deschutes County, Oregon",2000,2023
+41019,"Douglas County, Oregon",2000,2023
+41021,"Gilliam County, Oregon",2000,2023
+41023,"Grant County, Oregon",2000,2023
+41025,"Harney County, Oregon",2000,2023
+41027,"Hood River County, Oregon",2000,2023
+41029,"Jackson County, Oregon",2000,2023
+41031,"Jefferson County, Oregon",2000,2023
+41033,"Josephine County, Oregon",2000,2023
+41035,"Klamath County, Oregon",2000,2023
+41037,"Lake County, Oregon",2000,2023
+41039,"Lane County, Oregon",2000,2023
+41041,"Lincoln County, Oregon",2000,2023
+41043,"Linn County, Oregon",2000,2023
+41045,"Malheur County, Oregon",2000,2023
+41047,"Marion County, Oregon",2000,2023
+41049,"Morrow County, Oregon",2000,2023
+41051,"Multnomah County, Oregon",2000,2023
+41053,"Polk County, Oregon",2000,2023
+41055,"Sherman County, Oregon",2000,2023
+41057,"Tillamook County, Oregon",2000,2023
+41059,"Umatilla County, Oregon",2000,2023
+41061,"Union County, Oregon",2000,2023
+41063,"Wallowa County, Oregon",2000,2023
+41065,"Wasco County, Oregon",2000,2023
+41067,"Washington County, Oregon",2000,2023
+41069,"Wheeler County, Oregon",2000,2023
+41071,"Yamhill County, Oregon",2000,2023
+42001,"Adams County, Pennsylvania",2000,2023
+42003,"Allegheny County, Pennsylvania",2000,2023
+42005,"Armstrong County, Pennsylvania",2000,2023
+42007,"Beaver County, Pennsylvania",2000,2023
+42009,"Bedford County, Pennsylvania",2000,2023
+42011,"Berks County, Pennsylvania",2000,2023
+42013,"Blair County, Pennsylvania",2000,2023
+42015,"Bradford County, Pennsylvania",2000,2023
+42017,"Bucks County, Pennsylvania",2000,2023
+42019,"Butler County, Pennsylvania",2000,2023
+42021,"Cambria County, Pennsylvania",2000,2023
+42023,"Cameron County, Pennsylvania",2000,2023
+42025,"Carbon County, Pennsylvania",2000,2023
+42027,"Centre County, Pennsylvania",2000,2023
+42029,"Chester County, Pennsylvania",2000,2023
+42031,"Clarion County, Pennsylvania",2000,2023
+42033,"Clearfield County, Pennsylvania",2000,2023
+42035,"Clinton County, Pennsylvania",2000,2023
+42037,"Columbia County, Pennsylvania",2000,2023
+42039,"Crawford County, Pennsylvania",2000,2023
+42041,"Cumberland County, Pennsylvania",2000,2023
+42043,"Dauphin County, Pennsylvania",2000,2023
+42045,"Delaware County, Pennsylvania",2000,2023
+42047,"Elk County, Pennsylvania",2000,2023
+42049,"Erie County, Pennsylvania",2000,2023
+42051,"Fayette County, Pennsylvania",2000,2023
+42053,"Forest County, Pennsylvania",2000,2023
+42055,"Franklin County, Pennsylvania",2000,2023
+42057,"Fulton County, Pennsylvania",2000,2023
+42059,"Greene County, Pennsylvania",2000,2023
+42061,"Huntingdon County, Pennsylvania",2000,2023
+42063,"Indiana County, Pennsylvania",2000,2023
+42065,"Jefferson County, Pennsylvania",2000,2023
+42067,"Juniata County, Pennsylvania",2000,2023
+42069,"Lackawanna County, Pennsylvania",2000,2023
+42071,"Lancaster County, Pennsylvania",2000,2023
+42073,"Lawrence County, Pennsylvania",2000,2023
+42075,"Lebanon County, Pennsylvania",2000,2023
+42077,"Lehigh County, Pennsylvania",2000,2023
+42079,"Luzerne County, Pennsylvania",2000,2023
+42081,"Lycoming County, Pennsylvania",2000,2023
+42083,"McKean County, Pennsylvania",2000,2023
+42085,"Mercer County, Pennsylvania",2000,2023
+42087,"Mifflin County, Pennsylvania",2000,2023
+42089,"Monroe County, Pennsylvania",2000,2023
+42091,"Montgomery County, Pennsylvania",2000,2023
+42093,"Montour County, Pennsylvania",2000,2023
+42095,"Northampton County, Pennsylvania",2000,2023
+42097,"Northumberland County, Pennsylvania",2000,2023
+42099,"Perry County, Pennsylvania",2000,2023
+42101,"Philadelphia County, Pennsylvania",2000,2023
+42103,"Pike County, Pennsylvania",2000,2023
+42105,"Potter County, Pennsylvania",2000,2023
+42107,"Schuylkill County, Pennsylvania",2000,2023
+42109,"Snyder County, Pennsylvania",2000,2023
+42111,"Somerset County, Pennsylvania",2000,2023
+42113,"Sullivan County, Pennsylvania",2000,2023
+42115,"Susquehanna County, Pennsylvania",2000,2023
+42117,"Tioga County, Pennsylvania",2000,2023
+42119,"Union County, Pennsylvania",2000,2023
+42121,"Venango County, Pennsylvania",2000,2023
+42123,"Warren County, Pennsylvania",2000,2023
+42125,"Washington County, Pennsylvania",2000,2023
+42127,"Wayne County, Pennsylvania",2000,2023
+42129,"Westmoreland County, Pennsylvania",2000,2023
+42131,"Wyoming County, Pennsylvania",2000,2023
+42133,"York County, Pennsylvania",2000,2023
+44001,"Bristol County, Rhode Island",2000,2023
+44003,"Kent County, Rhode Island",2000,2023
+44005,"Newport County, Rhode Island",2000,2023
+44007,"Providence County, Rhode Island",2000,2023
+44009,"Washington County, Rhode Island",2000,2023
+45001,"Abbeville County, South Carolina",2000,2023
+45003,"Aiken County, South Carolina",2000,2023
+45005,"Allendale County, South Carolina",2000,2023
+45007,"Anderson County, South Carolina",2000,2023
+45009,"Bamberg County, South Carolina",2000,2023
+45011,"Barnwell County, South Carolina",2000,2023
+45013,"Beaufort County, South Carolina",2000,2023
+45015,"Berkeley County, South Carolina",2000,2023
+45017,"Calhoun County, South Carolina",2000,2023
+45019,"Charleston County, South Carolina",2000,2023
+45021,"Cherokee County, South Carolina",2000,2023
+45023,"Chester County, South Carolina",2000,2023
+45025,"Chesterfield County, South Carolina",2000,2023
+45027,"Clarendon County, South Carolina",2000,2023
+45029,"Colleton County, South Carolina",2000,2023
+45031,"Darlington County, South Carolina",2000,2023
+45033,"Dillon County, South Carolina",2000,2023
+45035,"Dorchester County, South Carolina",2000,2023
+45037,"Edgefield County, South Carolina",2000,2023
+45039,"Fairfield County, South Carolina",2000,2023
+45041,"Florence County, South Carolina",2000,2023
+45043,"Georgetown County, South Carolina",2000,2023
+45045,"Greenville County, South Carolina",2000,2023
+45047,"Greenwood County, South Carolina",2000,2023
+45049,"Hampton County, South Carolina",2000,2023
+45051,"Horry County, South Carolina",2000,2023
+45053,"Jasper County, South Carolina",2000,2023
+45055,"Kershaw County, South Carolina",2000,2023
+45057,"Lancaster County, South Carolina",2000,2023
+45059,"Laurens County, South Carolina",2000,2023
+45061,"Lee County, South Carolina",2000,2023
+45063,"Lexington County, South Carolina",2000,2023
+45065,"McCormick County, South Carolina",2000,2023
+45067,"Marion County, South Carolina",2000,2023
+45069,"Marlboro County, South Carolina",2000,2023
+45071,"Newberry County, South Carolina",2000,2023
+45073,"Oconee County, South Carolina",2000,2023
+45075,"Orangeburg County, South Carolina",2000,2023
+45077,"Pickens County, South Carolina",2000,2023
+45079,"Richland County, South Carolina",2000,2023
+45081,"Saluda County, South Carolina",2000,2023
+45083,"Spartanburg County, South Carolina",2000,2023
+45085,"Sumter County, South Carolina",2000,2023
+45087,"Union County, South Carolina",2000,2023
+45089,"Williamsburg County, South Carolina",2000,2023
+45091,"York County, South Carolina",2000,2023
+46003,"Aurora County, South Dakota",2000,2023
+46005,"Beadle County, South Dakota",2000,2023
+46007,"Bennett County, South Dakota",2000,2023
+46009,"Bon Homme County, South Dakota",2000,2023
+46011,"Brookings County, South Dakota",2000,2023
+46013,"Brown County, South Dakota",2000,2023
+46015,"Brule County, South Dakota",2000,2023
+46017,"Buffalo County, South Dakota",2000,2023
+46019,"Butte County, South Dakota",2000,2023
+46021,"Campbell County, South Dakota",2000,2023
+46023,"Charles Mix County, South Dakota",2000,2023
+46025,"Clark County, South Dakota",2000,2023
+46027,"Clay County, South Dakota",2000,2023
+46029,"Codington County, South Dakota",2000,2023
+46031,"Corson County, South Dakota",2000,2023
+46033,"Custer County, South Dakota",2000,2023
+46035,"Davison County, South Dakota",2000,2023
+46037,"Day County, South Dakota",2000,2023
+46039,"Deuel County, South Dakota",2000,2023
+46041,"Dewey County, South Dakota",2000,2023
+46043,"Douglas County, South Dakota",2000,2023
+46045,"Edmunds County, South Dakota",2000,2023
+46047,"Fall River County, South Dakota",2000,2023
+46049,"Faulk County, South Dakota",2000,2023
+46051,"Grant County, South Dakota",2000,2023
+46053,"Gregory County, South Dakota",2000,2023
+46055,"Haakon County, South Dakota",2000,2023
+46057,"Hamlin County, South Dakota",2000,2023
+46059,"Hand County, South Dakota",2000,2023
+46061,"Hanson County, South Dakota",2000,2023
+46063,"Harding County, South Dakota",2000,2023
+46065,"Hughes County, South Dakota",2000,2023
+46067,"Hutchinson County, South Dakota",2000,2023
+46069,"Hyde County, South Dakota",2000,2023
+46071,"Jackson County, South Dakota",2000,2023
+46073,"Jerauld County, South Dakota",2000,2023
+46075,"Jones County, South Dakota",2000,2023
+46077,"Kingsbury County, South Dakota",2000,2023
+46079,"Lake County, South Dakota",2000,2023
+46081,"Lawrence County, South Dakota",2000,2023
+46083,"Lincoln County, South Dakota",2000,2023
+46085,"Lyman County, South Dakota",2000,2023
+46087,"McCook County, South Dakota",2000,2023
+46089,"McPherson County, South Dakota",2000,2023
+46091,"Marshall County, South Dakota",2000,2023
+46093,"Meade County, South Dakota",2000,2023
+46095,"Mellette County, South Dakota",2000,2023
+46097,"Miner County, South Dakota",2000,2023
+46099,"Minnehaha County, South Dakota",2000,2023
+46101,"Moody County, South Dakota",2000,2023
+46102,"Oglala Lakota County, South Dakota",2015,2023
+46103,"Pennington County, South Dakota",2000,2023
+46105,"Perkins County, South Dakota",2000,2023
+46107,"Potter County, South Dakota",2000,2023
+46109,"Roberts County, South Dakota",2000,2023
+46111,"Sanborn County, South Dakota",2000,2023
+46113,"Shannon County, South Dakota",2000,2014
+46115,"Spink County, South Dakota",2000,2023
+46117,"Stanley County, South Dakota",2000,2023
+46119,"Sully County, South Dakota",2000,2023
+46121,"Todd County, South Dakota",2000,2023
+46123,"Tripp County, South Dakota",2000,2023
+46125,"Turner County, South Dakota",2000,2023
+46127,"Union County, South Dakota",2000,2023
+46129,"Walworth County, South Dakota",2000,2023
+46135,"Yankton County, South Dakota",2000,2023
+46137,"Ziebach County, South Dakota",2000,2023
+47001,"Anderson County, Tennessee",2000,2023
+47003,"Bedford County, Tennessee",2000,2023
+47005,"Benton County, Tennessee",2000,2023
+47007,"Bledsoe County, Tennessee",2000,2023
+47009,"Blount County, Tennessee",2000,2023
+47011,"Bradley County, Tennessee",2000,2023
+47013,"Campbell County, Tennessee",2000,2023
+47015,"Cannon County, Tennessee",2000,2023
+47017,"Carroll County, Tennessee",2000,2023
+47019,"Carter County, Tennessee",2000,2023
+47021,"Cheatham County, Tennessee",2000,2023
+47023,"Chester County, Tennessee",2000,2023
+47025,"Claiborne County, Tennessee",2000,2023
+47027,"Clay County, Tennessee",2000,2023
+47029,"Cocke County, Tennessee",2000,2023
+47031,"Coffee County, Tennessee",2000,2023
+47033,"Crockett County, Tennessee",2000,2023
+47035,"Cumberland County, Tennessee",2000,2023
+47037,"Davidson County, Tennessee",2000,2023
+47039,"Decatur County, Tennessee",2000,2023
+47041,"DeKalb County, Tennessee",2000,2023
+47043,"Dickson County, Tennessee",2000,2023
+47045,"Dyer County, Tennessee",2000,2023
+47047,"Fayette County, Tennessee",2000,2023
+47049,"Fentress County, Tennessee",2000,2023
+47051,"Franklin County, Tennessee",2000,2023
+47053,"Gibson County, Tennessee",2000,2023
+47055,"Giles County, Tennessee",2000,2023
+47057,"Grainger County, Tennessee",2000,2023
+47059,"Greene County, Tennessee",2000,2023
+47061,"Grundy County, Tennessee",2000,2023
+47063,"Hamblen County, Tennessee",2000,2023
+47065,"Hamilton County, Tennessee",2000,2023
+47067,"Hancock County, Tennessee",2000,2023
+47069,"Hardeman County, Tennessee",2000,2023
+47071,"Hardin County, Tennessee",2000,2023
+47073,"Hawkins County, Tennessee",2000,2023
+47075,"Haywood County, Tennessee",2000,2023
+47077,"Henderson County, Tennessee",2000,2023
+47079,"Henry County, Tennessee",2000,2023
+47081,"Hickman County, Tennessee",2000,2023
+47083,"Houston County, Tennessee",2000,2023
+47085,"Humphreys County, Tennessee",2000,2023
+47087,"Jackson County, Tennessee",2000,2023
+47089,"Jefferson County, Tennessee",2000,2023
+47091,"Johnson County, Tennessee",2000,2023
+47093,"Knox County, Tennessee",2000,2023
+47095,"Lake County, Tennessee",2000,2023
+47097,"Lauderdale County, Tennessee",2000,2023
+47099,"Lawrence County, Tennessee",2000,2023
+47101,"Lewis County, Tennessee",2000,2023
+47103,"Lincoln County, Tennessee",2000,2023
+47105,"Loudon County, Tennessee",2000,2023
+47107,"McMinn County, Tennessee",2000,2023
+47109,"McNairy County, Tennessee",2000,2023
+47111,"Macon County, Tennessee",2000,2023
+47113,"Madison County, Tennessee",2000,2023
+47115,"Marion County, Tennessee",2000,2023
+47117,"Marshall County, Tennessee",2000,2023
+47119,"Maury County, Tennessee",2000,2023
+47121,"Meigs County, Tennessee",2000,2023
+47123,"Monroe County, Tennessee",2000,2023
+47125,"Montgomery County, Tennessee",2000,2023
+47127,"Moore County, Tennessee",2000,2023
+47129,"Morgan County, Tennessee",2000,2023
+47131,"Obion County, Tennessee",2000,2023
+47133,"Overton County, Tennessee",2000,2023
+47135,"Perry County, Tennessee",2000,2023
+47137,"Pickett County, Tennessee",2000,2023
+47139,"Polk County, Tennessee",2000,2023
+47141,"Putnam County, Tennessee",2000,2023
+47143,"Rhea County, Tennessee",2000,2023
+47145,"Roane County, Tennessee",2000,2023
+47147,"Robertson County, Tennessee",2000,2023
+47149,"Rutherford County, Tennessee",2000,2023
+47151,"Scott County, Tennessee",2000,2023
+47153,"Sequatchie County, Tennessee",2000,2023
+47155,"Sevier County, Tennessee",2000,2023
+47157,"Shelby County, Tennessee",2000,2023
+47159,"Smith County, Tennessee",2000,2023
+47161,"Stewart County, Tennessee",2000,2023
+47163,"Sullivan County, Tennessee",2000,2023
+47165,"Sumner County, Tennessee",2000,2023
+47167,"Tipton County, Tennessee",2000,2023
+47169,"Trousdale County, Tennessee",2000,2023
+47171,"Unicoi County, Tennessee",2000,2023
+47173,"Union County, Tennessee",2000,2023
+47175,"Van Buren County, Tennessee",2000,2023
+47177,"Warren County, Tennessee",2000,2023
+47179,"Washington County, Tennessee",2000,2023
+47181,"Wayne County, Tennessee",2000,2023
+47183,"Weakley County, Tennessee",2000,2023
+47185,"White County, Tennessee",2000,2023
+47187,"Williamson County, Tennessee",2000,2023
+47189,"Wilson County, Tennessee",2000,2023
+48001,"Anderson County, Texas",2000,2023
+48003,"Andrews County, Texas",2000,2023
+48005,"Angelina County, Texas",2000,2023
+48007,"Aransas County, Texas",2000,2023
+48009,"Archer County, Texas",2000,2023
+48011,"Armstrong County, Texas",2000,2023
+48013,"Atascosa County, Texas",2000,2023
+48015,"Austin County, Texas",2000,2023
+48017,"Bailey County, Texas",2000,2023
+48019,"Bandera County, Texas",2000,2023
+48021,"Bastrop County, Texas",2000,2023
+48023,"Baylor County, Texas",2000,2023
+48025,"Bee County, Texas",2000,2023
+48027,"Bell County, Texas",2000,2023
+48029,"Bexar County, Texas",2000,2023
+48031,"Blanco County, Texas",2000,2023
+48033,"Borden County, Texas",2000,2023
+48035,"Bosque County, Texas",2000,2023
+48037,"Bowie County, Texas",2000,2023
+48039,"Brazoria County, Texas",2000,2023
+48041,"Brazos County, Texas",2000,2023
+48043,"Brewster County, Texas",2000,2023
+48045,"Briscoe County, Texas",2000,2023
+48047,"Brooks County, Texas",2000,2023
+48049,"Brown County, Texas",2000,2023
+48051,"Burleson County, Texas",2000,2023
+48053,"Burnet County, Texas",2000,2023
+48055,"Caldwell County, Texas",2000,2023
+48057,"Calhoun County, Texas",2000,2023
+48059,"Callahan County, Texas",2000,2023
+48061,"Cameron County, Texas",2000,2023
+48063,"Camp County, Texas",2000,2023
+48065,"Carson County, Texas",2000,2023
+48067,"Cass County, Texas",2000,2023
+48069,"Castro County, Texas",2000,2023
+48071,"Chambers County, Texas",2000,2023
+48073,"Cherokee County, Texas",2000,2023
+48075,"Childress County, Texas",2000,2023
+48077,"Clay County, Texas",2000,2023
+48079,"Cochran County, Texas",2000,2023
+48081,"Coke County, Texas",2000,2023
+48083,"Coleman County, Texas",2000,2023
+48085,"Collin County, Texas",2000,2023
+48087,"Collingsworth County, Texas",2000,2023
+48089,"Colorado County, Texas",2000,2023
+48091,"Comal County, Texas",2000,2023
+48093,"Comanche County, Texas",2000,2023
+48095,"Concho County, Texas",2000,2023
+48097,"Cooke County, Texas",2000,2023
+48099,"Coryell County, Texas",2000,2023
+48101,"Cottle County, Texas",2000,2023
+48103,"Crane County, Texas",2000,2023
+48105,"Crockett County, Texas",2000,2023
+48107,"Crosby County, Texas",2000,2023
+48109,"Culberson County, Texas",2000,2023
+48111,"Dallam County, Texas",2000,2023
+48113,"Dallas County, Texas",2000,2023
+48115,"Dawson County, Texas",2000,2023
+48117,"Deaf Smith County, Texas",2000,2023
+48119,"Delta County, Texas",2000,2023
+48121,"Denton County, Texas",2000,2023
+48123,"DeWitt County, Texas",2000,2023
+48125,"Dickens County, Texas",2000,2023
+48127,"Dimmit County, Texas",2000,2023
+48129,"Donley County, Texas",2000,2023
+48131,"Duval County, Texas",2000,2023
+48133,"Eastland County, Texas",2000,2023
+48135,"Ector County, Texas",2000,2023
+48137,"Edwards County, Texas",2000,2023
+48139,"Ellis County, Texas",2000,2023
+48141,"El Paso County, Texas",2000,2023
+48143,"Erath County, Texas",2000,2023
+48145,"Falls County, Texas",2000,2023
+48147,"Fannin County, Texas",2000,2023
+48149,"Fayette County, Texas",2000,2023
+48151,"Fisher County, Texas",2000,2023
+48153,"Floyd County, Texas",2000,2023
+48155,"Foard County, Texas",2000,2023
+48157,"Fort Bend County, Texas",2000,2023
+48159,"Franklin County, Texas",2000,2023
+48161,"Freestone County, Texas",2000,2023
+48163,"Frio County, Texas",2000,2023
+48165,"Gaines County, Texas",2000,2023
+48167,"Galveston County, Texas",2000,2023
+48169,"Garza County, Texas",2000,2023
+48171,"Gillespie County, Texas",2000,2023
+48173,"Glasscock County, Texas",2000,2023
+48175,"Goliad County, Texas",2000,2023
+48177,"Gonzales County, Texas",2000,2023
+48179,"Gray County, Texas",2000,2023
+48181,"Grayson County, Texas",2000,2023
+48183,"Gregg County, Texas",2000,2023
+48185,"Grimes County, Texas",2000,2023
+48187,"Guadalupe County, Texas",2000,2023
+48189,"Hale County, Texas",2000,2023
+48191,"Hall County, Texas",2000,2023
+48193,"Hamilton County, Texas",2000,2023
+48195,"Hansford County, Texas",2000,2023
+48197,"Hardeman County, Texas",2000,2023
+48199,"Hardin County, Texas",2000,2023
+48201,"Harris County, Texas",2000,2023
+48203,"Harrison County, Texas",2000,2023
+48205,"Hartley County, Texas",2000,2023
+48207,"Haskell County, Texas",2000,2023
+48209,"Hays County, Texas",2000,2023
+48211,"Hemphill County, Texas",2000,2023
+48213,"Henderson County, Texas",2000,2023
+48215,"Hidalgo County, Texas",2000,2023
+48217,"Hill County, Texas",2000,2023
+48219,"Hockley County, Texas",2000,2023
+48221,"Hood County, Texas",2000,2023
+48223,"Hopkins County, Texas",2000,2023
+48225,"Houston County, Texas",2000,2023
+48227,"Howard County, Texas",2000,2023
+48229,"Hudspeth County, Texas",2000,2023
+48231,"Hunt County, Texas",2000,2023
+48233,"Hutchinson County, Texas",2000,2023
+48235,"Irion County, Texas",2000,2023
+48237,"Jack County, Texas",2000,2023
+48239,"Jackson County, Texas",2000,2023
+48241,"Jasper County, Texas",2000,2023
+48243,"Jeff Davis County, Texas",2000,2023
+48245,"Jefferson County, Texas",2000,2023
+48247,"Jim Hogg County, Texas",2000,2023
+48249,"Jim Wells County, Texas",2000,2023
+48251,"Johnson County, Texas",2000,2023
+48253,"Jones County, Texas",2000,2023
+48255,"Karnes County, Texas",2000,2023
+48257,"Kaufman County, Texas",2000,2023
+48259,"Kendall County, Texas",2000,2023
+48261,"Kenedy County, Texas",2000,2023
+48263,"Kent County, Texas",2000,2023
+48265,"Kerr County, Texas",2000,2023
+48267,"Kimble County, Texas",2000,2023
+48269,"King County, Texas",2000,2023
+48271,"Kinney County, Texas",2000,2023
+48273,"Kleberg County, Texas",2000,2023
+48275,"Knox County, Texas",2000,2023
+48277,"Lamar County, Texas",2000,2023
+48279,"Lamb County, Texas",2000,2023
+48281,"Lampasas County, Texas",2000,2023
+48283,"La Salle County, Texas",2000,2023
+48285,"Lavaca County, Texas",2000,2023
+48287,"Lee County, Texas",2000,2023
+48289,"Leon County, Texas",2000,2023
+48291,"Liberty County, Texas",2000,2023
+48293,"Limestone County, Texas",2000,2023
+48295,"Lipscomb County, Texas",2000,2023
+48297,"Live Oak County, Texas",2000,2023
+48299,"Llano County, Texas",2000,2023
+48301,"Loving County, Texas",2000,2023
+48303,"Lubbock County, Texas",2000,2023
+48305,"Lynn County, Texas",2000,2023
+48307,"McCulloch County, Texas",2000,2023
+48309,"McLennan County, Texas",2000,2023
+48311,"McMullen County, Texas",2000,2023
+48313,"Madison County, Texas",2000,2023
+48315,"Marion County, Texas",2000,2023
+48317,"Martin County, Texas",2000,2023
+48319,"Mason County, Texas",2000,2023
+48321,"Matagorda County, Texas",2000,2023
+48323,"Maverick County, Texas",2000,2023
+48325,"Medina County, Texas",2000,2023
+48327,"Menard County, Texas",2000,2023
+48329,"Midland County, Texas",2000,2023
+48331,"Milam County, Texas",2000,2023
+48333,"Mills County, Texas",2000,2023
+48335,"Mitchell County, Texas",2000,2023
+48337,"Montague County, Texas",2000,2023
+48339,"Montgomery County, Texas",2000,2023
+48341,"Moore County, Texas",2000,2023
+48343,"Morris County, Texas",2000,2023
+48345,"Motley County, Texas",2000,2023
+48347,"Nacogdoches County, Texas",2000,2023
+48349,"Navarro County, Texas",2000,2023
+48351,"Newton County, Texas",2000,2023
+48353,"Nolan County, Texas",2000,2023
+48355,"Nueces County, Texas",2000,2023
+48357,"Ochiltree County, Texas",2000,2023
+48359,"Oldham County, Texas",2000,2023
+48361,"Orange County, Texas",2000,2023
+48363,"Palo Pinto County, Texas",2000,2023
+48365,"Panola County, Texas",2000,2023
+48367,"Parker County, Texas",2000,2023
+48369,"Parmer County, Texas",2000,2023
+48371,"Pecos County, Texas",2000,2023
+48373,"Polk County, Texas",2000,2023
+48375,"Potter County, Texas",2000,2023
+48377,"Presidio County, Texas",2000,2023
+48379,"Rains County, Texas",2000,2023
+48381,"Randall County, Texas",2000,2023
+48383,"Reagan County, Texas",2000,2023
+48385,"Real County, Texas",2000,2023
+48387,"Red River County, Texas",2000,2023
+48389,"Reeves County, Texas",2000,2023
+48391,"Refugio County, Texas",2000,2023
+48393,"Roberts County, Texas",2000,2023
+48395,"Robertson County, Texas",2000,2023
+48397,"Rockwall County, Texas",2000,2023
+48399,"Runnels County, Texas",2000,2023
+48401,"Rusk County, Texas",2000,2023
+48403,"Sabine County, Texas",2000,2023
+48405,"San Augustine County, Texas",2000,2023
+48407,"San Jacinto County, Texas",2000,2023
+48409,"San Patricio County, Texas",2000,2023
+48411,"San Saba County, Texas",2000,2023
+48413,"Schleicher County, Texas",2000,2023
+48415,"Scurry County, Texas",2000,2023
+48417,"Shackelford County, Texas",2000,2023
+48419,"Shelby County, Texas",2000,2023
+48421,"Sherman County, Texas",2000,2023
+48423,"Smith County, Texas",2000,2023
+48425,"Somervell County, Texas",2000,2023
+48427,"Starr County, Texas",2000,2023
+48429,"Stephens County, Texas",2000,2023
+48431,"Sterling County, Texas",2000,2023
+48433,"Stonewall County, Texas",2000,2023
+48435,"Sutton County, Texas",2000,2023
+48437,"Swisher County, Texas",2000,2023
+48439,"Tarrant County, Texas",2000,2023
+48441,"Taylor County, Texas",2000,2023
+48443,"Terrell County, Texas",2000,2023
+48445,"Terry County, Texas",2000,2023
+48447,"Throckmorton County, Texas",2000,2023
+48449,"Titus County, Texas",2000,2023
+48451,"Tom Green County, Texas",2000,2023
+48453,"Travis County, Texas",2000,2023
+48455,"Trinity County, Texas",2000,2023
+48457,"Tyler County, Texas",2000,2023
+48459,"Upshur County, Texas",2000,2023
+48461,"Upton County, Texas",2000,2023
+48463,"Uvalde County, Texas",2000,2023
+48465,"Val Verde County, Texas",2000,2023
+48467,"Van Zandt County, Texas",2000,2023
+48469,"Victoria County, Texas",2000,2023
+48471,"Walker County, Texas",2000,2023
+48473,"Waller County, Texas",2000,2023
+48475,"Ward County, Texas",2000,2023
+48477,"Washington County, Texas",2000,2023
+48479,"Webb County, Texas",2000,2023
+48481,"Wharton County, Texas",2000,2023
+48483,"Wheeler County, Texas",2000,2023
+48485,"Wichita County, Texas",2000,2023
+48487,"Wilbarger County, Texas",2000,2023
+48489,"Willacy County, Texas",2000,2023
+48491,"Williamson County, Texas",2000,2023
+48493,"Wilson County, Texas",2000,2023
+48495,"Winkler County, Texas",2000,2023
+48497,"Wise County, Texas",2000,2023
+48499,"Wood County, Texas",2000,2023
+48501,"Yoakum County, Texas",2000,2023
+48503,"Young County, Texas",2000,2023
+48505,"Zapata County, Texas",2000,2023
+48507,"Zavala County, Texas",2000,2023
+49001,"Beaver County, Utah",2000,2023
+49003,"Box Elder County, Utah",2000,2023
+49005,"Cache County, Utah",2000,2023
+49007,"Carbon County, Utah",2000,2023
+49009,"Daggett County, Utah",2000,2023
+49011,"Davis County, Utah",2000,2023
+49013,"Duchesne County, Utah",2000,2023
+49015,"Emery County, Utah",2000,2023
+49017,"Garfield County, Utah",2000,2023
+49019,"Grand County, Utah",2000,2023
+49021,"Iron County, Utah",2000,2023
+49023,"Juab County, Utah",2000,2023
+49025,"Kane County, Utah",2000,2023
+49027,"Millard County, Utah",2000,2023
+49029,"Morgan County, Utah",2000,2023
+49031,"Piute County, Utah",2000,2023
+49033,"Rich County, Utah",2000,2023
+49035,"Salt Lake County, Utah",2000,2023
+49037,"San Juan County, Utah",2000,2023
+49039,"Sanpete County, Utah",2000,2023
+49041,"Sevier County, Utah",2000,2023
+49043,"Summit County, Utah",2000,2023
+49045,"Tooele County, Utah",2000,2023
+49047,"Uintah County, Utah",2000,2023
+49049,"Utah County, Utah",2000,2023
+49051,"Wasatch County, Utah",2000,2023
+49053,"Washington County, Utah",2000,2023
+49055,"Wayne County, Utah",2000,2023
+49057,"Weber County, Utah",2000,2023
+50001,"Addison County, Vermont",2000,2023
+50003,"Bennington County, Vermont",2000,2023
+50005,"Caledonia County, Vermont",2000,2023
+50007,"Chittenden County, Vermont",2000,2023
+50009,"Essex County, Vermont",2000,2023
+50011,"Franklin County, Vermont",2000,2023
+50013,"Grand Isle County, Vermont",2000,2023
+50015,"Lamoille County, Vermont",2000,2023
+50017,"Orange County, Vermont",2000,2023
+50019,"Orleans County, Vermont",2000,2023
+50021,"Rutland County, Vermont",2000,2023
+50023,"Washington County, Vermont",2000,2023
+50025,"Windham County, Vermont",2000,2023
+50027,"Windsor County, Vermont",2000,2023
+51001,"Accomack County, Virginia",2000,2023
+51003,"Albemarle County, Virginia",2000,2023
+51005,"Alleghany County, Virginia",2000,2023
+51007,"Amelia County, Virginia",2000,2023
+51009,"Amherst County, Virginia",2000,2023
+51011,"Appomattox County, Virginia",2000,2023
+51013,"Arlington County, Virginia",2000,2023
+51015,"Augusta County, Virginia",2000,2023
+51017,"Bath County, Virginia",2000,2023
+51019,"Bedford County, Virginia",2000,2023
+51021,"Bland County, Virginia",2000,2023
+51023,"Botetourt County, Virginia",2000,2023
+51025,"Brunswick County, Virginia",2000,2023
+51027,"Buchanan County, Virginia",2000,2023
+51029,"Buckingham County, Virginia",2000,2023
+51031,"Campbell County, Virginia",2000,2023
+51033,"Caroline County, Virginia",2000,2023
+51035,"Carroll County, Virginia",2000,2023
+51036,"Charles City County, Virginia",2000,2023
+51037,"Charlotte County, Virginia",2000,2023
+51041,"Chesterfield County, Virginia",2000,2023
+51043,"Clarke County, Virginia",2000,2023
+51045,"Craig County, Virginia",2000,2023
+51047,"Culpeper County, Virginia",2000,2023
+51049,"Cumberland County, Virginia",2000,2023
+51051,"Dickenson County, Virginia",2000,2023
+51053,"Dinwiddie County, Virginia",2000,2023
+51057,"Essex County, Virginia",2000,2023
+51059,"Fairfax County, Virginia",2000,2023
+51061,"Fauquier County, Virginia",2000,2023
+51063,"Floyd County, Virginia",2000,2023
+51065,"Fluvanna County, Virginia",2000,2023
+51067,"Franklin County, Virginia",2000,2023
+51069,"Frederick County, Virginia",2000,2023
+51071,"Giles County, Virginia",2000,2023
+51073,"Gloucester County, Virginia",2000,2023
+51075,"Goochland County, Virginia",2000,2023
+51077,"Grayson County, Virginia",2000,2023
+51079,"Greene County, Virginia",2000,2023
+51081,"Greensville County, Virginia",2000,2023
+51083,"Halifax County, Virginia",2000,2023
+51085,"Hanover County, Virginia",2000,2023
+51087,"Henrico County, Virginia",2000,2023
+51089,"Henry County, Virginia",2000,2023
+51091,"Highland County, Virginia",2000,2023
+51093,"Isle of Wight County, Virginia",2000,2023
+51095,"James City County, Virginia",2000,2023
+51097,"King and Queen County, Virginia",2000,2023
+51099,"King George County, Virginia",2000,2023
+51101,"King William County, Virginia",2000,2023
+51103,"Lancaster County, Virginia",2000,2023
+51105,"Lee County, Virginia",2000,2023
+51107,"Loudoun County, Virginia",2000,2023
+51109,"Louisa County, Virginia",2000,2023
+51111,"Lunenburg County, Virginia",2000,2023
+51113,"Madison County, Virginia",2000,2023
+51115,"Mathews County, Virginia",2000,2023
+51117,"Mecklenburg County, Virginia",2000,2023
+51119,"Middlesex County, Virginia",2000,2023
+51121,"Montgomery County, Virginia",2000,2023
+51125,"Nelson County, Virginia",2000,2023
+51127,"New Kent County, Virginia",2000,2023
+51131,"Northampton County, Virginia",2000,2023
+51133,"Northumberland County, Virginia",2000,2023
+51135,"Nottoway County, Virginia",2000,2023
+51137,"Orange County, Virginia",2000,2023
+51139,"Page County, Virginia",2000,2023
+51141,"Patrick County, Virginia",2000,2023
+51143,"Pittsylvania County, Virginia",2000,2023
+51145,"Powhatan County, Virginia",2000,2023
+51147,"Prince Edward County, Virginia",2000,2023
+51149,"Prince George County, Virginia",2000,2023
+51153,"Prince William County, Virginia",2000,2023
+51155,"Pulaski County, Virginia",2000,2023
+51157,"Rappahannock County, Virginia",2000,2023
+51159,"Richmond County, Virginia",2000,2023
+51161,"Roanoke County, Virginia",2000,2023
+51163,"Rockbridge County, Virginia",2000,2023
+51165,"Rockingham County, Virginia",2000,2023
+51167,"Russell County, Virginia",2000,2023
+51169,"Scott County, Virginia",2000,2023
+51171,"Shenandoah County, Virginia",2000,2023
+51173,"Smyth County, Virginia",2000,2023
+51175,"Southampton County, Virginia",2000,2023
+51177,"Spotsylvania County, Virginia",2000,2023
+51179,"Stafford County, Virginia",2000,2023
+51181,"Surry County, Virginia",2000,2023
+51183,"Sussex County, Virginia",2000,2023
+51185,"Tazewell County, Virginia",2000,2023
+51187,"Warren County, Virginia",2000,2023
+51191,"Washington County, Virginia",2000,2023
+51193,"Westmoreland County, Virginia",2000,2023
+51195,"Wise County, Virginia",2000,2023
+51197,"Wythe County, Virginia",2000,2023
+51199,"York County, Virginia",2000,2023
+51510,"Alexandria city, Virginia",2000,2023
+51515,"Bedford city, Virginia",2000,2013
+51520,"Bristol city, Virginia",2000,2023
+51530,"Buena Vista city, Virginia",2000,2023
+51540,"Charlottesville city, Virginia",2000,2023
+51550,"Chesapeake city, Virginia",2000,2023
+51560,"Clifton Forge city, Virginia",2000,2000
+51570,"Colonial Heights city, Virginia",2000,2023
+51580,"Covington city, Virginia",2000,2023
+51590,"Danville city, Virginia",2000,2023
+51595,"Emporia city, Virginia",2000,2023
+51600,"Fairfax city, Virginia",2000,2023
+51610,"Falls Church city, Virginia",2000,2023
+51620,"Franklin city, Virginia",2000,2023
+51630,"Fredericksburg city, Virginia",2000,2023
+51640,"Galax city, Virginia",2000,2023
+51650,"Hampton city, Virginia",2000,2023
+51660,"Harrisonburg city, Virginia",2000,2023
+51670,"Hopewell city, Virginia",2000,2023
+51678,"Lexington city, Virginia",2000,2023
+51680,"Lynchburg city, Virginia",2000,2023
+51683,"Manassas city, Virginia",2000,2023
+51685,"Manassas Park city, Virginia",2000,2023
+51690,"Martinsville city, Virginia",2000,2023
+51700,"Newport News city, Virginia",2000,2023
+51710,"Norfolk city, Virginia",2000,2023
+51720,"Norton city, Virginia",2000,2023
+51730,"Petersburg city, Virginia",2000,2023
+51735,"Poquoson city, Virginia",2000,2023
+51740,"Portsmouth city, Virginia",2000,2023
+51750,"Radford city, Virginia",2000,2023
+51760,"Richmond city, Virginia",2000,2023
+51770,"Roanoke city, Virginia",2000,2023
+51775,"Salem city, Virginia",2000,2023
+51790,"Staunton city, Virginia",2000,2023
+51800,"Suffolk city, Virginia",2000,2023
+51810,"Virginia Beach city, Virginia",2000,2023
+51820,"Waynesboro city, Virginia",2000,2023
+51830,"Williamsburg city, Virginia",2000,2023
+51840,"Winchester city, Virginia",2000,2023
+53001,"Adams County, Washington",2000,2023
+53003,"Asotin County, Washington",2000,2023
+53005,"Benton County, Washington",2000,2023
+53007,"Chelan County, Washington",2000,2023
+53009,"Clallam County, Washington",2000,2023
+53011,"Clark County, Washington",2000,2023
+53013,"Columbia County, Washington",2000,2023
+53015,"Cowlitz County, Washington",2000,2023
+53017,"Douglas County, Washington",2000,2023
+53019,"Ferry County, Washington",2000,2023
+53021,"Franklin County, Washington",2000,2023
+53023,"Garfield County, Washington",2000,2023
+53025,"Grant County, Washington",2000,2023
+53027,"Grays Harbor County, Washington",2000,2023
+53029,"Island County, Washington",2000,2023
+53031,"Jefferson County, Washington",2000,2023
+53033,"King County, Washington",2000,2023
+53035,"Kitsap County, Washington",2000,2023
+53037,"Kittitas County, Washington",2000,2023
+53039,"Klickitat County, Washington",2000,2023
+53041,"Lewis County, Washington",2000,2023
+53043,"Lincoln County, Washington",2000,2023
+53045,"Mason County, Washington",2000,2023
+53047,"Okanogan County, Washington",2000,2023
+53049,"Pacific County, Washington",2000,2023
+53051,"Pend Oreille County, Washington",2000,2023
+53053,"Pierce County, Washington",2000,2023
+53055,"San Juan County, Washington",2000,2023
+53057,"Skagit County, Washington",2000,2023
+53059,"Skamania County, Washington",2000,2023
+53061,"Snohomish County, Washington",2000,2023
+53063,"Spokane County, Washington",2000,2023
+53065,"Stevens County, Washington",2000,2023
+53067,"Thurston County, Washington",2000,2023
+53069,"Wahkiakum County, Washington",2000,2023
+53071,"Walla Walla County, Washington",2000,2023
+53073,"Whatcom County, Washington",2000,2023
+53075,"Whitman County, Washington",2000,2023
+53077,"Yakima County, Washington",2000,2023
+54001,"Barbour County, West Virginia",2000,2023
+54003,"Berkeley County, West Virginia",2000,2023
+54005,"Boone County, West Virginia",2000,2023
+54007,"Braxton County, West Virginia",2000,2023
+54009,"Brooke County, West Virginia",2000,2023
+54011,"Cabell County, West Virginia",2000,2023
+54013,"Calhoun County, West Virginia",2000,2023
+54015,"Clay County, West Virginia",2000,2023
+54017,"Doddridge County, West Virginia",2000,2023
+54019,"Fayette County, West Virginia",2000,2023
+54021,"Gilmer County, West Virginia",2000,2023
+54023,"Grant County, West Virginia",2000,2023
+54025,"Greenbrier County, West Virginia",2000,2023
+54027,"Hampshire County, West Virginia",2000,2023
+54029,"Hancock County, West Virginia",2000,2023
+54031,"Hardy County, West Virginia",2000,2023
+54033,"Harrison County, West Virginia",2000,2023
+54035,"Jackson County, West Virginia",2000,2023
+54037,"Jefferson County, West Virginia",2000,2023
+54039,"Kanawha County, West Virginia",2000,2023
+54041,"Lewis County, West Virginia",2000,2023
+54043,"Lincoln County, West Virginia",2000,2023
+54045,"Logan County, West Virginia",2000,2023
+54047,"McDowell County, West Virginia",2000,2023
+54049,"Marion County, West Virginia",2000,2023
+54051,"Marshall County, West Virginia",2000,2023
+54053,"Mason County, West Virginia",2000,2023
+54055,"Mercer County, West Virginia",2000,2023
+54057,"Mineral County, West Virginia",2000,2023
+54059,"Mingo County, West Virginia",2000,2023
+54061,"Monongalia County, West Virginia",2000,2023
+54063,"Monroe County, West Virginia",2000,2023
+54065,"Morgan County, West Virginia",2000,2023
+54067,"Nicholas County, West Virginia",2000,2023
+54069,"Ohio County, West Virginia",2000,2023
+54071,"Pendleton County, West Virginia",2000,2023
+54073,"Pleasants County, West Virginia",2000,2023
+54075,"Pocahontas County, West Virginia",2000,2023
+54077,"Preston County, West Virginia",2000,2023
+54079,"Putnam County, West Virginia",2000,2023
+54081,"Raleigh County, West Virginia",2000,2023
+54083,"Randolph County, West Virginia",2000,2023
+54085,"Ritchie County, West Virginia",2000,2023
+54087,"Roane County, West Virginia",2000,2023
+54089,"Summers County, West Virginia",2000,2023
+54091,"Taylor County, West Virginia",2000,2023
+54093,"Tucker County, West Virginia",2000,2023
+54095,"Tyler County, West Virginia",2000,2023
+54097,"Upshur County, West Virginia",2000,2023
+54099,"Wayne County, West Virginia",2000,2023
+54101,"Webster County, West Virginia",2000,2023
+54103,"Wetzel County, West Virginia",2000,2023
+54105,"Wirt County, West Virginia",2000,2023
+54107,"Wood County, West Virginia",2000,2023
+54109,"Wyoming County, West Virginia",2000,2023
+55001,"Adams County, Wisconsin",2000,2023
+55003,"Ashland County, Wisconsin",2000,2023
+55005,"Barron County, Wisconsin",2000,2023
+55007,"Bayfield County, Wisconsin",2000,2023
+55009,"Brown County, Wisconsin",2000,2023
+55011,"Buffalo County, Wisconsin",2000,2023
+55013,"Burnett County, Wisconsin",2000,2023
+55015,"Calumet County, Wisconsin",2000,2023
+55017,"Chippewa County, Wisconsin",2000,2023
+55019,"Clark County, Wisconsin",2000,2023
+55021,"Columbia County, Wisconsin",2000,2023
+55023,"Crawford County, Wisconsin",2000,2023
+55025,"Dane County, Wisconsin",2000,2023
+55027,"Dodge County, Wisconsin",2000,2023
+55029,"Door County, Wisconsin",2000,2023
+55031,"Douglas County, Wisconsin",2000,2023
+55033,"Dunn County, Wisconsin",2000,2023
+55035,"Eau Claire County, Wisconsin",2000,2023
+55037,"Florence County, Wisconsin",2000,2023
+55039,"Fond du Lac County, Wisconsin",2000,2023
+55041,"Forest County, Wisconsin",2000,2023
+55043,"Grant County, Wisconsin",2000,2023
+55045,"Green County, Wisconsin",2000,2023
+55047,"Green Lake County, Wisconsin",2000,2023
+55049,"Iowa County, Wisconsin",2000,2023
+55051,"Iron County, Wisconsin",2000,2023
+55053,"Jackson County, Wisconsin",2000,2023
+55055,"Jefferson County, Wisconsin",2000,2023
+55057,"Juneau County, Wisconsin",2000,2023
+55059,"Kenosha County, Wisconsin",2000,2023
+55061,"Kewaunee County, Wisconsin",2000,2023
+55063,"La Crosse County, Wisconsin",2000,2023
+55065,"Lafayette County, Wisconsin",2000,2023
+55067,"Langlade County, Wisconsin",2000,2023
+55069,"Lincoln County, Wisconsin",2000,2023
+55071,"Manitowoc County, Wisconsin",2000,2023
+55073,"Marathon County, Wisconsin",2000,2023
+55075,"Marinette County, Wisconsin",2000,2023
+55077,"Marquette County, Wisconsin",2000,2023
+55078,"Menominee County, Wisconsin",2000,2023
+55079,"Milwaukee County, Wisconsin",2000,2023
+55081,"Monroe County, Wisconsin",2000,2023
+55083,"Oconto County, Wisconsin",2000,2023
+55085,"Oneida County, Wisconsin",2000,2023
+55087,"Outagamie County, Wisconsin",2000,2023
+55089,"Ozaukee County, Wisconsin",2000,2023
+55091,"Pepin County, Wisconsin",2000,2023
+55093,"Pierce County, Wisconsin",2000,2023
+55095,"Polk County, Wisconsin",2000,2023
+55097,"Portage County, Wisconsin",2000,2023
+55099,"Price County, Wisconsin",2000,2023
+55101,"Racine County, Wisconsin",2000,2023
+55103,"Richland County, Wisconsin",2000,2023
+55105,"Rock County, Wisconsin",2000,2023
+55107,"Rusk County, Wisconsin",2000,2023
+55109,"St. Croix County, Wisconsin",2000,2023
+55111,"Sauk County, Wisconsin",2000,2023
+55113,"Sawyer County, Wisconsin",2000,2023
+55115,"Shawano County, Wisconsin",2000,2023
+55117,"Sheboygan County, Wisconsin",2000,2023
+55119,"Taylor County, Wisconsin",2000,2023
+55121,"Trempealeau County, Wisconsin",2000,2023
+55123,"Vernon County, Wisconsin",2000,2023
+55125,"Vilas County, Wisconsin",2000,2023
+55127,"Walworth County, Wisconsin",2000,2023
+55129,"Washburn County, Wisconsin",2000,2023
+55131,"Washington County, Wisconsin",2000,2023
+55133,"Waukesha County, Wisconsin",2000,2023
+55135,"Waupaca County, Wisconsin",2000,2023
+55137,"Waushara County, Wisconsin",2000,2023
+55139,"Winnebago County, Wisconsin",2000,2023
+55141,"Wood County, Wisconsin",2000,2023
+56001,"Albany County, Wyoming",2000,2023
+56003,"Big Horn County, Wyoming",2000,2023
+56005,"Campbell County, Wyoming",2000,2023
+56007,"Carbon County, Wyoming",2000,2023
+56009,"Converse County, Wyoming",2000,2023
+56011,"Crook County, Wyoming",2000,2023
+56013,"Fremont County, Wyoming",2000,2023
+56015,"Goshen County, Wyoming",2000,2023
+56017,"Hot Springs County, Wyoming",2000,2023
+56019,"Johnson County, Wyoming",2000,2023
+56021,"Laramie County, Wyoming",2000,2023
+56023,"Lincoln County, Wyoming",2000,2023
+56025,"Natrona County, Wyoming",2000,2023
+56027,"Niobrara County, Wyoming",2000,2023
+56029,"Park County, Wyoming",2000,2023
+56031,"Platte County, Wyoming",2000,2023
+56033,"Sheridan County, Wyoming",2000,2023
+56035,"Sublette County, Wyoming",2000,2023
+56037,"Sweetwater County, Wyoming",2000,2023
+56039,"Teton County, Wyoming",2000,2023
+56041,"Uinta County, Wyoming",2000,2023
+56043,"Washakie County, Wyoming",2000,2023
+56045,"Weston County, Wyoming",2000,2023
+72001,"Adjuntas Municipio, Puerto Rico",2000,2023
+72003,"Aguada Municipio, Puerto Rico",2000,2023
+72005,"Aguadilla Municipio, Puerto Rico",2000,2023
+72007,"Aguas Buenas Municipio, Puerto Rico",2000,2023
+72009,"Aibonito Municipio, Puerto Rico",2000,2023
+72011,"Añasco Municipio, Puerto Rico",2000,2023
+72013,"Arecibo Municipio, Puerto Rico",2000,2023
+72015,"Arroyo Municipio, Puerto Rico",2000,2023
+72017,"Barceloneta Municipio, Puerto Rico",2000,2023
+72019,"Barranquitas Municipio, Puerto Rico",2000,2023
+72021,"Bayamón Municipio, Puerto Rico",2000,2023
+72023,"Cabo Rojo Municipio, Puerto Rico",2000,2023
+72025,"Caguas Municipio, Puerto Rico",2000,2023
+72027,"Camuy Municipio, Puerto Rico",2000,2023
+72029,"Canóvanas Municipio, Puerto Rico",2000,2023
+72031,"Carolina Municipio, Puerto Rico",2000,2023
+72033,"Cataño Municipio, Puerto Rico",2000,2023
+72035,"Cayey Municipio, Puerto Rico",2000,2023
+72037,"Ceiba Municipio, Puerto Rico",2000,2023
+72039,"Ciales Municipio, Puerto Rico",2000,2023
+72041,"Cidra Municipio, Puerto Rico",2000,2023
+72043,"Coamo Municipio, Puerto Rico",2000,2023
+72045,"Comerío Municipio, Puerto Rico",2000,2023
+72047,"Corozal Municipio, Puerto Rico",2000,2023
+72049,"Culebra Municipio, Puerto Rico",2000,2023
+72051,"Dorado Municipio, Puerto Rico",2000,2023
+72053,"Fajardo Municipio, Puerto Rico",2000,2023
+72054,"Florida Municipio, Puerto Rico",2000,2023
+72055,"Guánica Municipio, Puerto Rico",2000,2023
+72057,"Guayama Municipio, Puerto Rico",2000,2023
+72059,"Guayanilla Municipio, Puerto Rico",2000,2023
+72061,"Guaynabo Municipio, Puerto Rico",2000,2023
+72063,"Gurabo Municipio, Puerto Rico",2000,2023
+72065,"Hatillo Municipio, Puerto Rico",2000,2023
+72067,"Hormigueros Municipio, Puerto Rico",2000,2023
+72069,"Humacao Municipio, Puerto Rico",2000,2023
+72071,"Isabela Municipio, Puerto Rico",2000,2023
+72073,"Jayuya Municipio, Puerto Rico",2000,2023
+72075,"Juana Díaz Municipio, Puerto Rico",2000,2023
+72077,"Juncos Municipio, Puerto Rico",2000,2023
+72079,"Lajas Municipio, Puerto Rico",2000,2023
+72081,"Lares Municipio, Puerto Rico",2000,2023
+72083,"Las Marías Municipio, Puerto Rico",2000,2023
+72085,"Las Piedras Municipio, Puerto Rico",2000,2023
+72087,"Loíza Municipio, Puerto Rico",2000,2023
+72089,"Luquillo Municipio, Puerto Rico",2000,2023
+72091,"Manatí Municipio, Puerto Rico",2000,2023
+72093,"Maricao Municipio, Puerto Rico",2000,2023
+72095,"Maunabo Municipio, Puerto Rico",2000,2023
+72097,"Mayagüez Municipio, Puerto Rico",2000,2023
+72099,"Moca Municipio, Puerto Rico",2000,2023
+72101,"Morovis Municipio, Puerto Rico",2000,2023
+72103,"Naguabo Municipio, Puerto Rico",2000,2023
+72105,"Naranjito Municipio, Puerto Rico",2000,2023
+72107,"Orocovis Municipio, Puerto Rico",2000,2023
+72109,"Patillas Municipio, Puerto Rico",2000,2023
+72111,"Peñuelas Municipio, Puerto Rico",2000,2023
+72113,"Ponce Municipio, Puerto Rico",2000,2023
+72115,"Quebradillas Municipio, Puerto Rico",2000,2023
+72117,"Rincón Municipio, Puerto Rico",2000,2023
+72119,"Río Grande Municipio, Puerto Rico",2000,2023
+72121,"Sabana Grande Municipio, Puerto Rico",2000,2023
+72123,"Salinas Municipio, Puerto Rico",2000,2023
+72125,"San Germán Municipio, Puerto Rico",2000,2023
+72127,"San Juan Municipio, Puerto Rico",2000,2023
+72129,"San Lorenzo Municipio, Puerto Rico",2000,2023
+72131,"San Sebastián Municipio, Puerto Rico",2000,2023
+72133,"Santa Isabel Municipio, Puerto Rico",2000,2023
+72135,"Toa Alta Municipio, Puerto Rico",2000,2023
+72137,"Toa Baja Municipio, Puerto Rico",2000,2023
+72139,"Trujillo Alto Municipio, Puerto Rico",2000,2023
+72141,"Utuado Municipio, Puerto Rico",2000,2023
+72143,"Vega Alta Municipio, Puerto Rico",2000,2023
+72145,"Vega Baja Municipio, Puerto Rico",2000,2023
+72147,"Vieques Municipio, Puerto Rico",2000,2023
+72149,"Villalba Municipio, Puerto Rico",2000,2023
+72151,"Yabucoa Municipio, Puerto Rico",2000,2023
+72153,"Yauco Municipio, Puerto Rico",2000,2023

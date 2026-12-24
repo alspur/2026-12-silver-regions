@@ -19,6 +19,10 @@ plot_regions()                          # check map in Silver's colors
 
 # Population by region, ACS 5-year 2020-2024
 get_region_acs("B01003_001")
+get_region_acs("B01003_001", year = 2012)   # the 2008-2012 file
+
+# Any county data back to 2000: join on the all-years crosswalk
+all_years <- read_crosswalk(all_years = TRUE)
 
 # Medians, means and rates are refused under the default summary = "sum".
 # Pull counties and build your own ratio from counts:
@@ -35,15 +39,31 @@ get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 - `needs_confirmation` is TRUE for four by-eye calls made on almost no pixel
   evidence (listed below).
 
-## Vintage and coverage
+## Years covered
 
-- Counties are 2024 definitions (3,235 county equivalents), including
-  Connecticut's nine planning regions. Data on pre-2022 Connecticut counties
-  will not join.
-- `get_region_acs()` defaults to the ACS 5-year 2020-2024 file (`year = 2024`).
+- The crosswalk is built on 2024 county definitions (3,235 county
+  equivalents), including Connecticut's nine planning regions.
+- For data from earlier years, use `read_crosswalk(all_years = TRUE)` or
+  `data/county_region_crosswalk_all_years.csv`. It adds the 16 county codes
+  that Census used between the 2000 census and the 2019-2023 ACS and has since
+  retired: the eight old Connecticut counties, five Alaska census areas,
+  Shannon County SD, and the Virginia cities of Bedford and Clifton Forge.
+  Those rows have `retired = TRUE` and `last_year`. Every county code in the
+  2000, 2010 and 2020 censuses and every ACS 5-year file joins with nothing
+  left over (`data-raw/census_county_codes_2000_2023.csv` is the checklist).
+- Use the default (2024 only) for mapping or counting counties, so no place
+  appears twice.
+- `get_region_acs()` defaults to the ACS 5-year 2020-2024 file (`year = 2024`)
+  and works for any 5-year file back to 2005-2009 (`year = 2009`).
+- One seam to know about: Connecticut's old counties and new planning regions
+  do not nest. Old Fairfield County is Empire and the other seven are New
+  England, while from 2022 on the line follows planning regions. A few towns
+  near that line therefore change region between pre-2022 and later data.
 - The crosswalk covers the 50 states, DC, Puerto Rico, Guam, the Northern
   Mariana Islands, American Samoa and the U.S. Virgin Islands. ACS covers only
   the states, DC and Puerto Rico, and `get_region_acs()` says so each time.
+- Before 2000 is not covered. Counties changed then too (Dade County FL was
+  renumbered in 1997, for one), and those codes are not in the file.
 
 ## How each county was decided
 
