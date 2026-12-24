@@ -1,5 +1,8 @@
-# Working with the finished crosswalk: read it, get region shapes, pull ACS
-# data by region, and draw the map. Nothing here needs the article's images.
+# Using the finished crosswalk: read it, get region shapes, pull Census data
+# by region, and draw the map.
+#
+# This is the file most R users want. Nothing in it needs the article's map
+# images; it only reads the CSVs in data/ and downloads public Census files.
 
 #' Read the county-to-region crosswalk.
 #'
@@ -28,9 +31,6 @@ read_crosswalk <- function(path = NULL, all_years = FALSE) {
   }
   crosswalk
 }
-
-ISLAND_AREA_FIPS <- c("60", "66", "69", "78") # American Samoa, Guam, CNMI, USVI
-TERRITORY_FIPS <- c(ISLAND_AREA_FIPS, "72") # plus Puerto Rico
 
 #' Counties with their region attached, optionally moved for display.
 #'

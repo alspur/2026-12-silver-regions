@@ -1,6 +1,7 @@
-# Run from the project root: Rscript tests/testthat.R
+# Run all tests from the project root: Rscript tests/testthat.R
+#
+# Tests that read the map images need source/img/ (see README); tests that
+# call the Census API need a CENSUS_API_KEY and are skipped without one.
 library(testthat)
-for (f in list.files("R", pattern = "\\.R$", full.names = TRUE)) {
-  if (basename(f) != "build_crosswalk.R") source(f)
-}
+source("load.R")
 test_dir("tests/testthat", stop_on_failure = TRUE)

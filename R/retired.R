@@ -1,4 +1,4 @@
-# County codes that Census used in earlier years but that no longer exist.
+# Step 6 of the build: county codes from earlier years.
 #
 # The crosswalk is built on 2024 counties. Data from earlier years carries a
 # few codes that have since been renamed, merged or replaced (16 between the

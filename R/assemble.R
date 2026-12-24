@@ -1,13 +1,27 @@
-# Assembling the crosswalk from the image read, the text rules and manual overrides.
+# Step 5 of the build: putting the pieces together.
+#
+# Each county's region comes from the first of these that applies:
+#   1. a manual override (data-raw/manual_overrides.csv), for counties the
+#      maps cannot settle;
+#   2. a rule the article states outright (R/text_rules.R);
+#   3. the color read off the maps (R/sample_colors.R), including weak reads
+#      settled by their neighbors (R/neighbors.R);
+#   4. a state-wide default from the article, for counties with no read.
+# The `method` column of the crosswalk records which one it was.
 
+#' By-eye decisions for counties the maps cannot settle.
+#'
+#' Columns: geoid, region_id, note (the evidence for the call), reviewed
+#' (TRUE once a person has confirmed it) and low_confidence (TRUE when the
+#' maps show almost nothing there, so the call is closer to a guess).
 read_manual_overrides <- function(path = file.path(project_root(), "data-raw", "manual_overrides.csv")) {
   if (!file.exists(path)) {
     return(tibble::tibble(
       geoid = character(), region_id = integer(), note = character(),
-      decided_by = character(), low_confidence = logical()
+      reviewed = logical(), low_confidence = logical()
     ))
   }
-  readr::read_csv(path, col_types = "ciccl")
+  readr::read_csv(path, col_types = "cicll")
 }
 
 #' Stop if an override names a county or region that does not exist, or
@@ -28,8 +42,12 @@ validate_overrides <- function(overrides, counties, regions) {
   invisible(overrides)
 }
 
-#' Precedence: manual override, text override, image, text default.
-#' @return tibble with one row per county, including needs_review and conflict.
+#' Build the crosswalk from the pixel votes and the three rule files.
+#'
+#' @param votes stacked pixel votes from sample_all_maps()
+#' @return tibble with one row per county. Besides the crosswalk columns it
+#'   carries needs_review (TRUE while a county is still unsettled) and
+#'   conflict (TRUE when a trusted color read contradicts a text rule).
 assemble_crosswalk <- function(votes, counties, regions, rules, overrides) {
   validate_overrides(overrides, counties, regions)
   frame <- tibble::as_tibble(sf::st_drop_geometry(counties))
@@ -37,30 +55,31 @@ assemble_crosswalk <- function(votes, counties, regions, rules, overrides) {
   apply_text_rules(classify_county(votes), frame, rules) |>
     resolve_by_neighbors(tally_votes(votes), county_neighbors(counties)) |>
     dplyr::left_join(
-      dplyr::select(overrides, geoid, manual_region = region_id, low_confidence),
+      dplyr::select(overrides, geoid, manual_region = region_id, reviewed, low_confidence),
       by = "geoid"
     ) |>
     dplyr::mutate(
-      image_or_text_region = region_id,
       region_id = dplyr::coalesce(manual_region, region_id),
       method = dplyr::if_else(!is.na(manual_region), "manual", method),
       needs_review = needs_review & is.na(manual_region),
       # confidence is the share of the county's colored pixels that agree
       # with its region. It only means something where those pixels decided.
       confidence = dplyr::if_else(method == "image", confidence, NA_real_),
-      # A by-eye call made on almost no evidence, awaiting a second look.
-      needs_confirmation = dplyr::coalesce(low_confidence, FALSE)
+      # A by-eye call made on almost no evidence that nobody has confirmed.
+      needs_confirmation = dplyr::coalesce(low_confidence & !reviewed, FALSE)
     ) |>
     dplyr::left_join(dplyr::select(frame, geoid, county_name), by = "geoid") |>
     dplyr::left_join(dplyr::select(regions, region_id, region_name, group, capital), by = "region_id") |>
     dplyr::arrange(geoid)
 }
 
-#' Counties that still need a human look, with the evidence for each.
+#' Counties that still need a human look, with the evidence for each:
+#' the two leading colors, the pixel counts, and why the county was flagged.
+#' Written to data-raw/review.csv by the build; empty when all are settled.
 review_list <- function(assembled, votes, regions) {
   tallies <- tally_votes(votes)
   second <- votes |>
-    dplyr::filter(!is.na(region_id), region_id > 0) |>
+    dplyr::filter(is_region_color(region_id)) |>
     dplyr::summarise(n = sum(n), .by = c(geoid, region_id)) |>
     dplyr::arrange(geoid, dplyr::desc(n)) |>
     dplyr::summarise(second_region = if (dplyr::n() > 1) region_id[2] else NA_integer_, .by = geoid)

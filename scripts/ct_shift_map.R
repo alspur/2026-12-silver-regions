@@ -1,6 +1,6 @@
 # Map of the Connecticut towns whose region changes when Census data moves
 # from the eight old counties to the nine planning regions (2022).
-# Run from the project root: Rscript R/ct_shift_map.R
+# Run from the project root: Rscript scripts/ct_shift_map.R
 # Writes output/ct_region_shift.png.
 
 suppressPackageStartupMessages({
@@ -8,7 +8,7 @@ suppressPackageStartupMessages({
   library(sf)
   library(ggplot2)
 })
-for (f in setdiff(list.files("R", pattern = "\\.R$", full.names = TRUE), c("R/build_crosswalk.R", "R/ct_shift_map.R"))) source(f)
+source("load.R")
 options(tigris_use_cache = TRUE)
 
 # Town codes (COUSUBFP) are stable across the switch; only the county part of

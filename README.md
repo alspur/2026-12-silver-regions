@@ -1,112 +1,292 @@
-# Silver's 18 regions of the United States, as data
+# Nate Silver's 18 regions of the United States, as a county crosswalk
 
-A county-to-region crosswalk reconstructing the map in Nate Silver's
-"The 18 regions of the United States" (Silver Bulletin, 2026-12-23,
-https://www.natesilver.net/p/the-18-regions-of-the-united-states), plus R
-helpers for pulling Census data and mapping by region.
+In ["The 18 regions of the United States"](https://www.natesilver.net/p/the-18-regions-of-the-united-states)
+(Silver Bulletin, December 23, 2026), Nate Silver divides the country into 18
+regions built from whole counties. He published the map and his reasoning but
+not a list of which county is in which region.
 
-Silver published the map and his reasoning but no county list. This crosswalk
-is a reconstruction, not his data. Where it and his map disagree, his map wins.
+This repository is that list: every U.S. county matched to one of the 18
+regions, as a CSV you can join to any county-level data.
 
-## Use it
+**This is a reconstruction, not Silver's own data.** It was read off his
+published maps and checked against his text. Where it and his map disagree,
+his map is right. See [How reliable is it?](#how-reliable-is-it) before using
+it in published work.
+
+## The 18 regions
+
+| # | Region | Group | Proposed capital | Counties |
+|---|---|---|---|---|
+| 1 | Hawaii & Pacific Islands | The West Coast | Honolulu | 15 |
+| 2 | Alaska | The West Coast | Anchorage | 30 |
+| 3 | California | The West Coast | Sacramento | 58 |
+| 4 | Pacific Northwest | The West Coast | Seattle | 84 |
+| 5 | Mountain West | The Interior West | Denver | 266 |
+| 6 | Southwest | The Interior West | Phoenix | 54 |
+| 7 | Texas | The Interior West | Austin | 252 |
+| 8 | New England | The East | Boston | 66 |
+| 9 | Empire | The East | New York | 49 |
+| 10 | Mid-Atlantic | The East | Baltimore | 137 |
+| 11 | Appalachia | The South | Charleston | 251 |
+| 12 | South Florida & Puerto Rico | The South | Miami | 85 |
+| 13 | Gulf & Delta | The South | New Orleans | 260 |
+| 14 | Southeast | The South | Atlanta | 435 |
+| 15 | Rust Belt | The Great Lakes | Detroit | 189 |
+| 16 | Upper Midwest | The Great Lakes | Minneapolis | 294 |
+| 17 | Prairie | The Midwest/South Boundary Zone | Kansas City | 473 |
+| 18 | Crossroads | The Midwest/South Boundary Zone | Louisville | 237 |
+
+Counts are 2024 county equivalents. Alaska and California are the only
+regions that match a single state exactly; 29 states are split between two or
+more regions.
+
+## Which file do I want?
+
+Both files are in [`data/`](data/). You do not need to run any code to use them.
+
+| If your data is... | Use | Rows |
+|---|---|---|
+| From 2022 or later, or you are mapping or counting counties | [`county_region_crosswalk.csv`](data/county_region_crosswalk.csv) | 3,235 |
+| From any year back to 2000, or a mix of years | [`county_region_crosswalk_all_years.csv`](data/county_region_crosswalk_all_years.csv) | 3,251 |
+
+The second file is the first plus 16 county codes that existed in earlier
+years and have since been retired (see [Older data](#older-data)). If you are
+unsure, use the all-years file for joining and the first file for anything
+that counts or draws counties, so no place appears twice.
+
+## How to use it
+
+Join on the five-digit county FIPS code, which is the `geoid` column.
+
+**Keep the county code as text.** Codes for Alabama through Connecticut start
+with a zero (Autauga County, Alabama is `01001`). Software that reads the
+column as a number turns that into `1001`, and those counties then fail to
+match. This is the most common way a join on this file goes wrong.
+
+### R
 
 ```r
-for (f in setdiff(list.files("R", full.names = TRUE), "R/build_crosswalk.R")) source(f)
+library(readr)
+library(dplyr)
 
-crosswalk <- read_crosswalk()           # one row per county
-regions <- region_sf()                  # one polygon per region (sf)
-plot_regions()                          # check map in Silver's colors
+crosswalk <- read_csv(
+  "data/county_region_crosswalk_all_years.csv",
+  col_types = cols(geoid = col_character())
+)
 
-# Population by region, ACS 5-year 2020-2024
-get_region_acs("B01003_001")
-get_region_acs("B01003_001", year = 2012)   # the 2008-2012 file
+# your_data needs a five-character county FIPS column, here called county_fips
+your_data |>
+  left_join(select(crosswalk, geoid, region_id, region_name), by = c("county_fips" = "geoid")) |>
+  summarise(total = sum(value), .by = c(region_id, region_name))
+```
 
-# Any county data back to 2000: join on the all-years crosswalk
-all_years <- read_crosswalk(all_years = TRUE)
+### Python
 
-# Medians, means and rates are refused under the default summary = "sum".
-# Pull counties and build your own ratio from counts:
+```python
+import pandas as pd
+
+crosswalk = pd.read_csv("data/county_region_crosswalk_all_years.csv", dtype={"geoid": str})
+
+# your_data needs a five-character county FIPS column, here called county_fips
+merged = your_data.merge(
+    crosswalk[["geoid", "region_id", "region_name"]],
+    left_on="county_fips", right_on="geoid", how="left",
+)
+by_region = merged.groupby(["region_id", "region_name"])["value"].sum()
+```
+
+### Excel or Google Sheets
+
+Do not open the CSV by double-clicking it, because that drops the leading
+zeros. Import it instead (Excel: Data > From Text/CSV, then set the `geoid`
+column type to Text; Sheets: File > Import, and untick "Convert text to
+numbers"). Then use `XLOOKUP` or `VLOOKUP` on the county code. If your own
+county codes have already lost their zeros, rebuild them with
+`=TEXT(A2, "00000")`.
+
+### Check your join
+
+After joining, look for rows with no region. There should be none for any
+county-level Census data from 2000 on. If some are missing, the usual causes
+are county codes stored as numbers, or state and county codes held in separate
+columns that need to be combined (two digits for the state, three for the
+county).
+
+### Adding things up by region
+
+Counts (people, households, dollars) can be summed across a region's counties.
+Medians, averages and rates cannot: a region's median household income is not
+the average of its counties' medians. Build those from counts instead, such as
+total income divided by total households.
+
+## What the columns mean
+
+| Column | Meaning |
+|---|---|
+| `geoid` | Five-digit county FIPS code: two digits for the state, three for the county. Text, with leading zeros. |
+| `county_name` | County name as the Census Bureau writes it, such as "Cook County" or "Baltimore city". |
+| `state_abbr` | Two-letter postal abbreviation. Includes DC, PR, GU, MP, AS and VI. |
+| `region_id` | Region number, 1 to 18, in the order Silver presents them. |
+| `region_name` | Region name. |
+| `group` | Which of Silver's six groups the region belongs to. |
+| `capital` | Silver's proposed capital city for the region. |
+| `method` | How this county's region was decided. See the next section. |
+| `confidence` | For `method = image` only: the share of the county's colored map pixels that match its region, from 0.9 to 1. Blank for every other method. It is not a general quality score, so do not filter on it across methods. |
+| `needs_confirmation` | TRUE for four counties where the maps show almost nothing and the assignment is a judgment call nobody has confirmed. |
+| `retired` | All-years file only. TRUE for a county code that no longer exists. |
+| `last_year` | All-years file only. For a retired code, the last year it appears in Census data. |
+
+## How reliable is it?
+
+Silver's maps were lined up with real county boundaries, and each county's
+region was read from the color of the pixels inside it. The rules he states
+in the text were then applied on top. The `method` column says which of these
+settled each county:
+
+| `method` | Counties | What it means |
+|---|---|---|
+| `text_rule` | 719 | The article says so directly: whole states such as California, Minnesota and West Virginia, and named counties such as El Paso County, Texas. |
+| `image` | 2,228 | Read from the map color, with at least 90 percent of the county's colored pixels agreeing. |
+| `image_neighbors` | 191 | Too small or too hidden to read with confidence, but surrounded by a single region and not contradicted by its own pixels. |
+| `manual` | 97 | Decided by looking closely at the maps, usually because a city label or capital star covers the county. |
+| `retired_code` | 16 | All-years file only. A county code from an earlier year, given the region of the place it covered. |
+
+Reasons to trust it:
+
+- The color read alone, with no help from the text, puts exactly seven
+  Wisconsin counties in the Rust Belt, which is the number Silver gives. The
+  Kansas counties it puts in the Mountain West are exactly the four on
+  Mountain time, the rule he describes.
+- About 40 cities and counties he names land in the regions he names for them.
+- Every region comes out as one connected piece, apart from offshore islands.
+
+Reasons for caution:
+
+- **The 97 manual decisions were made with AI assistance, and only one has
+  been confirmed by a person.** Most are not close calls: they are counties
+  under the star marking a region's own capital, such as the five boroughs of
+  New York. The reasoning for each is in
+  [`data-raw/manual_overrides.csv`](data-raw/manual_overrides.csv).
+- **Four are real judgment calls**, flagged `needs_confirmation = TRUE`:
+  Middlesex County, New Jersey; Fulton County, Kentucky; Garrard County,
+  Kentucky; and Sequatchie County, Tennessee. Each sits on a region line where
+  the maps are hard to read.
+- Counties along region lines carry the most risk generally. Silver's maps
+  are about 3.4 km per pixel, so a small border county may be judged on a
+  handful of pixels.
+
+If you find a county that looks wrong against his map, the fix is one row in
+`data-raw/manual_overrides.csv`.
+
+## Older data
+
+The crosswalk is built on 2024 county definitions. A few county codes have
+changed since 2000, and the all-years file adds the 16 that were retired:
+
+- **Connecticut (2022).** The Census Bureau replaced the state's eight
+  counties with nine planning regions. The old Fairfield County is Empire and
+  the other seven are New England.
+- **Alaska.** Five census areas were split or renamed between 2007 and 2019.
+  All of Alaska is one region, so nothing moves.
+- **South Dakota (2015).** Shannon County became Oglala Lakota County.
+- **Virginia.** The cities of Clifton Forge (2001) and Bedford (2013) became
+  towns inside their surrounding counties.
+
+Dates and sources for each are in
+[`data-raw/retired_counties.csv`](data-raw/retired_counties.csv). They come
+from the Census Bureau's
+["Substantial Changes to Counties and County Equivalent Entities: 1970-Present"](https://www.census.gov/programs-surveys/geography/technical-documentation/county-changes.html)
+and its notice on the
+[Connecticut change](https://www2.census.gov/geo/pdfs/reference/ct_county_equiv_change.pdf).
+
+Every county code in the 2000, 2010 and 2020 censuses and in every American
+Community Survey 5-year file from 2005-2009 through 2020-2024 is in the
+all-years file.
+
+Two limits:
+
+- **One real break, in Connecticut.** Old counties and planning regions do not
+  line up exactly, so three towns change region when data switches from one to
+  the other: Shelton moves from Empire to New England, and New Milford and
+  Bridgewater move from New England to Empire. The net effect is about 12,000
+  people leaving Empire, around 0.05 percent of its population.
+  `scripts/ct_shift_map.R` draws a map of it.
+- **Nothing before 2000.** Codes retired in the 1990s are not included: Dade
+  County, Florida (12025, renumbered as Miami-Dade 12086 in 1997); South
+  Boston city, Virginia (51780); Yellowstone National Park, Montana (30113);
+  and Skagway-Yakutat-Angoon, Alaska (02231).
+
+## Territories
+
+The crosswalk covers the 50 states, DC, Puerto Rico, Guam, the Northern
+Mariana Islands, American Samoa and the U.S. Virgin Islands, because Silver
+places all of them. Many federal datasets do not. The American Community
+Survey covers the states, DC and Puerto Rico only, so a regional total built
+from it leaves out the island areas in Hawaii & Pacific Islands and the Virgin
+Islands in South Florida & Puerto Rico.
+
+## R helpers
+
+For R users who want more than the CSV, `source("load.R")` from the project
+folder loads a few functions (needs `dplyr`, `readr`, `sf`, `tigris`,
+`tidycensus` and `ggplot2`; the Census functions need a free
+[Census API key](https://api.census.gov/data/key_signup.html)).
+
+```r
+source("load.R")
+
+read_crosswalk()                   # 2024 counties
+read_crosswalk(all_years = TRUE)   # plus retired county codes
+
+region_sf()       # one polygon per region, as an sf object
+plot_regions()    # the map, in Silver's colors
+
+# Population by region from the American Community Survey
+get_region_acs("B01003_001")                 # 2020-2024 file
+get_region_acs("B01003_001", year = 2012)    # 2008-2012 file
+
+# Medians and rates are refused under the default summing. Pull county rows
+# and build the figure from counts:
 get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 ```
 
-`data/county_region_crosswalk.csv` works on its own in any tool. Columns:
-`geoid`, `county_name`, `state_abbr`, `region_id` (1 to 18), `region_name`,
-`group`, `capital`, `method`, `confidence`, `needs_confirmation`.
+## Rebuilding it
 
-- `confidence` is the share of a county's colored map pixels that agree with
-  its region. It is filled only where `method` is `image`, and blank elsewhere.
-  It is not a general quality score, so do not filter on it across methods.
-- `needs_confirmation` is TRUE for four by-eye calls made on almost no pixel
-  evidence (listed below).
+Most people will never need this. The build reads the map images from the
+article, which is subscriber content and is not included here.
 
-## Years covered
+1. Save the article as a PDF to `source/silver-18-regions.pdf`.
+2. Extract its images (needs [poppler](https://poppler.freedesktop.org/)):
 
-- The crosswalk is built on 2024 county definitions (3,235 county
-  equivalents), including Connecticut's nine planning regions.
-- For data from earlier years, use `read_crosswalk(all_years = TRUE)` or
-  `data/county_region_crosswalk_all_years.csv`. It adds the 16 county codes
-  that Census used between the 2000 census and the 2019-2023 ACS and has since
-  retired: the eight old Connecticut counties, five Alaska census areas,
-  Shannon County SD, and the Virginia cities of Bedford and Clifton Forge.
-  Those rows have `retired = TRUE` and `last_year`. Every county code in the
-  2000, 2010 and 2020 censuses and every ACS 5-year file joins with nothing
-  left over (`data-raw/census_county_codes_2000_2023.csv` is the checklist).
-- Use the default (2024 only) for mapping or counting counties, so no place
-  appears twice.
-- `get_region_acs()` defaults to the ACS 5-year 2020-2024 file (`year = 2024`)
-  and works for any 5-year file back to 2005-2009 (`year = 2009`).
-- One seam to know about: Connecticut's old counties and new planning regions
-  do not nest. Old Fairfield County is Empire and the other seven are New
-  England, while from 2022 on the line follows planning regions. A few towns
-  near that line therefore change region between pre-2022 and later data.
-- The crosswalk covers the 50 states, DC, Puerto Rico, Guam, the Northern
-  Mariana Islands, American Samoa and the U.S. Virgin Islands. ACS covers only
-  the states, DC and Puerto Rico, and `get_region_acs()` says so each time.
-- Before 2000 is not covered. Codes retired in the 1990s are not in the file:
-  Dade County FL (12025, renamed Miami-Dade 12086 in 1997), South Boston city
-  VA (51780, 1995), Yellowstone National Park MT (30113, 1997) and
-  Skagway-Yakutat-Angoon AK (02231, 1992).
-- Dates and reasons for each retired code are in `data-raw/retired_counties.csv`
-  with a source link, taken from the Census Bureau's "Substantial Changes to
-  Counties and County Equivalent Entities: 1970-Present" pages (last revised
-  October 8, 2021) and its Connecticut county-equivalent notice.
+   ```bash
+   pdfimages -png source/silver-18-regions.pdf source/img/m
+   ```
 
-## How each county was decided
+3. Build:
 
-The `method` column records which of these settled a county:
+   ```bash
+   Rscript scripts/build_crosswalk.R --resample
+   ```
 
-| method | counties | meaning |
+To change one county, add a row to `data-raw/manual_overrides.csv` and run
+`Rscript scripts/build_crosswalk.R` (without `--resample`, it reuses the
+earlier read of the images and takes a few seconds).
+
+How the build works, in the order the code runs:
+
+| Step | File | What it does |
 |---|---|---|
-| `text_rule` | 719 | The article states it (whole states, Malheur OR, Clark NV, El Paso and Hudspeth TX, Union SD). Rules and citations are in `data-raw/text_rules.csv`. |
-| `image` | 2,228 | Fill color read off Silver's maps after fitting them to county boundaries. Trusted when the top color holds at least 90 percent of colored pixels, with at least 10 pixels, and labels hide no more than half the county. |
-| `image_neighbors` | 191 | A weak read (usually a tiny county) where every readable neighbor is one region and the county's own pixels do not disagree. A county with no pixels of its own is only settled this way when all its neighbors are readable. |
-| `manual` | 97 | Resolved by eye from zoomed overlays. Reasons are in `data-raw/manual_overrides.csv`. |
+| 1 | `R/georef.R` | Lines each map image up with real county boundaries. |
+| 2 | `R/sample_colors.R` | Reads the fill color inside every county and decides whether the read can be trusted. |
+| 3 | `R/text_rules.R` | Applies the rules the article states outright (`data-raw/text_rules.csv`). |
+| 4 | `R/neighbors.R` | Settles weak reads that are surrounded by a single region. |
+| 5 | `R/assemble.R` | Applies manual decisions and assembles the crosswalk. |
+| 6 | `R/retired.R` | Adds county codes from earlier years. |
 
-Of the 97 manual calls, 96 were made by Claude and have not been checked by a
-person; Alex confirmed Greater Bridgeport CT as Empire. Four are flagged
-`needs_confirmation` because the maps show almost nothing there: Middlesex NJ,
-Fulton KY, Garrard KY and Sequatchie TN. Confirm those before using the
-crosswalk in published work.
+`R/regions.R` holds the helpers above, `R/overlay.R` draws county lines over
+the maps for checking by eye, and `R/project.R` holds shared basics.
 
-Checks that the reconstruction matches the article: exactly seven Wisconsin
-counties are Rust Belt, the Kansas counties in the Mountain West are the four
-on Mountain time, and about 40 named cities and counties land where the text
-puts them (`tests/testthat/test-crosswalk.R`).
-
-## Rebuild the crosswalk
-
-The build reads the article's map images, which are subscriber content and
-are not in this repository. Save the article as a PDF to
-`source/silver-18-regions.pdf`, then:
-
-```bash
-pdfimages -png source/silver-18-regions.pdf source/img/m
-```
-
-```bash
-Rscript R/build_crosswalk.R --resample
-```
-
-To change a county, add a row to `data-raw/manual_overrides.csv` and rerun
-`Rscript R/build_crosswalk.R`. Run the tests with `Rscript tests/testthat.R`
-(some need the images and a Census API key).
+Tests: `Rscript tests/testthat.R`. They check the crosswalk against the
+article's stated rules, confirm the committed files match what the build
+produces, and confirm every Census county code since 2000 joins. Some need the
+map images and a Census API key.

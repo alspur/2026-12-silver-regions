@@ -1,11 +1,20 @@
-# Rules Silver states outright in the article, applied on top of the image read.
+# Step 3 of the build: rules the article states outright.
 #
-# override: the text is authoritative; a disagreeing image read is a conflict
-#   worth looking at (it usually means a georeferencing or sampling problem).
-# default: the image decides; the rule only fills counties with no image read.
+# Silver names some assignments in the text ("literally all of Minnesota",
+# Malheur County, El Paso). Those are kept in data-raw/text_rules.csv, each
+# with a citation, and come in two strengths:
+#
+#   override: the text is authoritative. If a trusted color read disagrees,
+#     that is recorded as a conflict, because it usually means the image was
+#     georeferenced or sampled wrongly.
+#   default: the image decides. The rule only fills in counties that have no
+#     color read at all.
+#
+# A rule covers either one county (scope "county") or a whole state.
 
 read_text_rules <- function(path = file.path(project_root(), "data-raw", "text_rules.csv")) {
   readr::read_csv(path, col_types = "ccdicc") |>
+    # County codes are read as numbers; restore the five-digit text form.
     dplyr::mutate(geoid = dplyr::if_else(is.na(geoid), NA_character_, sprintf("%05d", as.integer(geoid))))
 }
 

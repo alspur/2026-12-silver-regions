@@ -75,13 +75,13 @@ test_that("each lower-48 region is one contiguous piece", {
 
 test_that("a manual override naming an unknown county stops the build", {
   counties <- tibble::tibble(geoid = c("06001", "06003"), state_abbr = "CA", county_name = c("A", "B"))
-  overrides <- tibble::tibble(geoid = "99999", region_id = 3L, note = "typo", decided_by = "test", low_confidence = FALSE)
+  overrides <- tibble::tibble(geoid = "99999", region_id = 3L, note = "typo", reviewed = FALSE, low_confidence = FALSE)
   expect_error(validate_overrides(overrides, counties, read_regions()), "99999")
 })
 
 test_that("a manual override naming an unknown region stops the build", {
   counties <- tibble::tibble(geoid = "06001", state_abbr = "CA", county_name = "A")
-  overrides <- tibble::tibble(geoid = "06001", region_id = 19L, note = "typo", decided_by = "test", low_confidence = FALSE)
+  overrides <- tibble::tibble(geoid = "06001", region_id = 19L, note = "typo", reviewed = FALSE, low_confidence = FALSE)
   expect_error(validate_overrides(overrides, counties, read_regions()), "19")
 })
 
@@ -104,7 +104,7 @@ test_that("low-confidence manual calls are flagged in the crosswalk", {
   cw <- read_cw()
   expect_type(cw$needs_confirmation, "logical")
   expect_true(all(cw$method[cw$needs_confirmation] == "manual"))
-  # Greater Bridgeport (09120) was confirmed by Alex and is no longer flagged.
+  # Greater Bridgeport (09120) was confirmed on review and is no longer flagged.
   expect_setequal(cw$geoid[cw$needs_confirmation], c("34023", "21075", "21079", "47153"))
   expect_equal(cw$region_name[cw$geoid == "09120"], "Empire")
 })

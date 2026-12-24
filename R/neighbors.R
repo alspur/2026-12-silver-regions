@@ -1,4 +1,4 @@
-# Settling weak color reads from their surroundings.
+# Step 4 of the build: settling weak color reads from their surroundings.
 #
 # Silver's regions are contiguous blocks of whole counties. A county whose
 # every neighbor is in one region, and whose own pixels do not say otherwise,
