@@ -8,9 +8,11 @@ not a list of which county is in which region.
 This repository is that list: every U.S. county matched to one of the 18
 regions, as a CSV you can join to any county-level data.
 
-**This is a reconstruction, not Silver's own data.** It was read off his
-published maps and checked against his text. Where it and his map disagree,
-his map is right. See [How reliable is it?](#how-reliable-is-it) before using
+**This is an unofficial reconstruction, not Silver's own data.** It is not
+affiliated with or endorsed by Nate Silver or Silver Bulletin. It was read off
+his published maps and checked against his text. Where it and his map
+disagree, his map is right, and if he publishes his own county list, use that
+instead. See [How reliable is it?](#how-reliable-is-it) before using
 it in published work.
 
 Built by Alex Spurrier with [Claude](https://claude.com/claude-code),
@@ -299,6 +301,22 @@ article's stated rules, confirm the committed files match what the build
 produces, and confirm every Census county code since 2000 joins. Some need the
 map images and a Census API key.
 
+## How to cite
+
+Please cite both the source of the regions and the source of the county
+assignments.
+
+For the regions:
+
+> Nate Silver, "The 18 regions of the United States," Silver Bulletin,
+> December 23, 2026. https://www.natesilver.net/p/the-18-regions-of-the-united-states
+
+For the county crosswalk:
+
+> Alex Spurrier, "County crosswalk for Nate Silver's 18 regions of the United
+> States" (unofficial reconstruction), 2026.
+> https://github.com/alspur/2026-12-silver-regions
+
 ## License
 
 - **Code** (everything in `R/`, `scripts/`, `tests/` and `load.R`) is released
@@ -306,9 +324,8 @@ map images and a Census API key.
 - **Data and documentation** (the files in `data/` and `data-raw/`, and this
   README) are released under
   [Creative Commons Attribution 4.0 International](LICENSE-DATA) (CC BY 4.0).
-  Use and adapt them for anything, with credit. A suggested credit line:
-  "County crosswalk for Nate Silver's 18 regions of the United States, by Alex
-  Spurrier, https://github.com/alspur/2026-12-silver-regions".
+  Use and adapt them for anything, with credit (see
+  [How to cite](#how-to-cite)).
 
 Both licenses cover this repository's own work. Neither makes any claim on
 Nate Silver's article, his maps, or the regional scheme itself, which are his.
