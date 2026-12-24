@@ -10,14 +10,14 @@ regions, as a CSV you can join to any county-level data.
 
 **This is an unofficial reconstruction, not Silver's own data.** It is not
 affiliated with or endorsed by Nate Silver or Silver Bulletin. It was read off
-his published maps and checked against his text. Where it and his map
+his published maps and checked against the text in his piece. Where it and his map
 disagree, his map is right, and if he publishes his own county list, use that
 instead. See [How reliable is it?](#how-reliable-is-it) before using
 it in published work.
 
-Built by Alex Spurrier with [Claude](https://claude.com/claude-code),
+This was built by Alex Spurrier with [Claude](https://claude.com/claude-code),
 Anthropic's AI model. Claude wrote the code and made the first pass at every
-county assignment; the judgment calls were reviewed by a person. The regional
+county assignment; the judgment calls were reviewed by a Alex. The regional
 scheme itself is Nate Silver's.
 
 ## The 18 regions
@@ -103,23 +103,6 @@ merged = your_data.merge(
 by_region = merged.groupby(["region_id", "region_name"])["value"].sum()
 ```
 
-### Excel or Google Sheets
-
-Do not open the CSV by double-clicking it, because that drops the leading
-zeros. Import it instead (Excel: Data > From Text/CSV, then set the `geoid`
-column type to Text; Sheets: File > Import, and untick "Convert text to
-numbers"). Then use `XLOOKUP` or `VLOOKUP` on the county code. If your own
-county codes have already lost their zeros, rebuild them with
-`=TEXT(A2, "00000")`.
-
-### Check your join
-
-After joining, look for rows with no region. There should be none for any
-county-level Census data from 2000 on. If some are missing, the usual causes
-are county codes stored as numbers, or state and county codes held in separate
-columns that need to be combined (two digits for the state, three for the
-county).
-
 ### Adding things up by region
 
 Counts (people, households, dollars) can be summed across a region's counties.
@@ -169,7 +152,7 @@ Reasons to trust it:
 
 Reasons for caution:
 
-- **The 97 manual decisions were made with AI assistance, and a person has
+- **The 97 manual decisions were made with AI assistance, and a person (Alex) has
   confirmed only five of them.** Most of the rest are not close calls: they
   are counties under the star marking a region's own capital, such as the five
   boroughs of New York. The reasoning for each is in
@@ -184,9 +167,6 @@ Reasons for caution:
 - Counties along region lines carry the most risk generally. Silver's maps
   are about 3.4 km per pixel, so a small border county may be judged on a
   handful of pixels.
-
-If you find a county that looks wrong against his map, the fix is one row in
-`data-raw/manual_overrides.csv`.
 
 ## Older data
 
@@ -259,47 +239,6 @@ get_region_acs("B01003_001", year = 2012)    # 2008-2012 file
 # and build the figure from counts:
 get_region_acs(c("B19025_001", "B11001_001"), summary = "none")
 ```
-
-## Rebuilding it
-
-Most people will never need this. The build reads the map images from the
-article, which is subscriber content and is not included here.
-
-1. Save the article as a PDF to `source/silver-18-regions.pdf`.
-2. Extract its images (needs [poppler](https://poppler.freedesktop.org/)):
-
-   ```bash
-   pdfimages -png source/silver-18-regions.pdf source/img/m
-   ```
-
-3. Build:
-
-   ```bash
-   Rscript scripts/build_crosswalk.R --resample
-   ```
-
-To change one county, add a row to `data-raw/manual_overrides.csv` and run
-`Rscript scripts/build_crosswalk.R` (without `--resample`, it reuses the
-earlier read of the images and takes a few seconds).
-
-How the build works, in the order the code runs:
-
-| Step | File | What it does |
-|---|---|---|
-| 1 | `R/georef.R` | Lines each map image up with real county boundaries. |
-| 2 | `R/sample_colors.R` | Reads the fill color inside every county and decides whether the read can be trusted. |
-| 3 | `R/text_rules.R` | Applies the rules the article states outright (`data-raw/text_rules.csv`). |
-| 4 | `R/neighbors.R` | Settles weak reads that are surrounded by a single region. |
-| 5 | `R/assemble.R` | Applies manual decisions and assembles the crosswalk. |
-| 6 | `R/retired.R` | Adds county codes from earlier years. |
-
-`R/regions.R` holds the helpers above, `R/overlay.R` draws county lines over
-the maps for checking by eye, and `R/project.R` holds shared basics.
-
-Tests: `Rscript tests/testthat.R`. They check the crosswalk against the
-article's stated rules, confirm the committed files match what the build
-produces, and confirm every Census county code since 2000 joins. Some need the
-map images and a Census API key.
 
 ## How to cite
 
