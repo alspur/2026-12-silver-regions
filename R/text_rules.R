@@ -41,7 +41,10 @@ apply_text_rules <- function(image_result, counties, rules) {
         !is.na(default_region) ~ "text_default",
         .default = NA_character_
       ),
-      conflict = !is.na(text_region) & !is.na(image_region) & text_region != image_region,
+      # Only a trusted image read can contradict the text; a handful of
+      # noise pixels under a star or label is not evidence of anything.
+      conflict = !is.na(text_region) & !is.na(image_region) & text_region != image_region &
+        !dplyr::coalesce(needs_review, TRUE),
       # A text override settles the county. Otherwise keep the image's flag;
       # a county with no image read at all always needs a look.
       needs_review = dplyr::case_when(

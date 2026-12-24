@@ -22,9 +22,11 @@ write_overlay <- function(img_path, counties, georef, out_path, xlim = NULL, yli
     plot(sf::st_geometry(hl), add = TRUE, border = "#FF00FF", lwd = 2)
   }
   if (labels) {
-    pts <- sf::st_coordinates(suppressWarnings(sf::st_point_on_surface(sf::st_geometry(counties_px))))
-    graphics::text(pts[, 1], pts[, 2], sub(" (County|Parish|city|Planning Region)$", "", counties_px$county_name),
-      cex = 0.55 * scale / 3, col = "black"
+    # Label only the highlighted counties when there are any, else all.
+    to_label <- if (is.null(highlight)) counties_px else counties_px[counties_px$geoid %in% highlight, ]
+    pts <- sf::st_coordinates(suppressWarnings(sf::st_point_on_surface(sf::st_geometry(to_label))))
+    graphics::text(pts[, 1], pts[, 2], sub(" (County|Parish|Planning Region)$", "", to_label$county_name),
+      cex = 0.3 * scale, col = "#FF00FF", font = 2
     )
   }
   invisible(out_path)

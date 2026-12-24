@@ -49,3 +49,10 @@ test_that("every rule cites the article and names a real region", {
   expect_true(all(rules$strength %in% c("override", "default")))
   expect_false(anyDuplicated(rules[rules$scope == "state", ]$state_abbr) > 0)
 })
+
+test_that("an override over an untrusted image read is not a conflict", {
+  # e.g. Sacramento, where the only colored pixels are noise around the star
+  out <- apply_text_rules(image("06001", 17, confidence = 0.6, needs_review = TRUE), frame, rules)
+  expect_equal(out$region_id[out$geoid == "06001"], 3L)
+  expect_false(out$conflict[out$geoid == "06001"])
+})

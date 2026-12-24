@@ -49,6 +49,9 @@ sample_county_votes <- function(img_path, counties_px, regions, erode_px = 2) {
   maps <- map_images(dirname(img_path))
   info <- maps[basename(maps$path) == basename(img_path), ]
   palette <- if (is.na(info$group_id)) regions else regions[regions$group_id == info$group_id, ]
+  # Only the lower 48 is sampled, so Hawaii's and Alaska's fills cannot occur
+  # there. Leaving them in lets Alaska's gray-blue match antialiased coastline.
+  palette <- palette[!palette$region_id %in% c(1L, 2L), ]
 
   img <- png::readPNG(img_path)
   pixel_class <- classify_pixels(img, palette)
