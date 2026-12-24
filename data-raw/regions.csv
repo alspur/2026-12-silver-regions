@@ -1,0 +1,19 @@
+region_id,region_name,group,capital,capital_geoid,fill_hex,group_id
+1,Hawaii & Pacific Islands,The West Coast,Honolulu,15003,#FF883C,1
+2,Alaska,The West Coast,Anchorage,02020,#90ACC7,1
+3,California,The West Coast,Sacramento,06067,#FFC535,1
+4,Pacific Northwest,The West Coast,Seattle,53033,#23B689,1
+5,Mountain West,The Interior West,Denver,08031,#A18ADF,2
+6,Southwest,The Interior West,Phoenix,04013,#FF8B80,2
+7,Texas,The Interior West,Austin,48453,#82AE6F,2
+8,New England,The East,Boston,25025,#66D88D,3
+9,Empire,The East,New York,36061,#FFA822,3
+10,Mid-Atlantic,The East,Baltimore,24510,#FC9AC9,3
+11,Appalachia,The South,Charleston,54039,#548BCF,4
+12,South Florida & Puerto Rico,The South,Miami,12086,#06AFBC,4
+13,Gulf & Delta,The South,New Orleans,22071,#BB8054,4
+14,Southeast,The South,Atlanta,13121,#CCE970,4
+15,Rust Belt,The Great Lakes,Detroit,26163,#E95E4F,5
+16,Upper Midwest,The Great Lakes,Minneapolis,27053,#80D5FD,5
+17,Prairie,The Midwest/South Boundary Zone,Kansas City,29095,#F8E172,6
+18,Crossroads,The Midwest/South Boundary Zone,Louisville,21111,#FEA96B,6
