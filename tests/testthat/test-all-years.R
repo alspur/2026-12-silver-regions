@@ -75,6 +75,9 @@ test_that("the 2000 census joins to regions with nothing left over", {
 
 test_that("every retired county cites when it changed and where that is documented", {
   retired <- read_retired_counties()
+  # Checked first: a missing column would make the checks below pass on nothing.
+  expect_true(all(c("effective_date", "source") %in% names(retired)))
+  expect_false(anyNA(retired$effective_date) || anyNA(retired$source))
   expect_true(all(grepl("^(19|20)[0-9]{2}", retired$effective_date)))
   expect_true(all(grepl("^https://www2?\\.census\\.gov/", retired$source)))
   # A code cannot appear in data long after it was retired (ACS 5-year files
